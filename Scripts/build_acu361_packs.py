@@ -144,10 +144,32 @@ def tissue(layer, name, group):
     return "organ"
 
 
-def geometry_kind(layer, tissue_kind):
+def open_edge_length(vertices, indices):
+    """Total length (mm) of edges used by only one triangle, once coincident vertices are welded (0.001 mm)."""
+    rounded = np.round(vertices, 3)
+    welded, weld = np.unique(rounded, axis=0, return_inverse=True)
+    t = weld.reshape(-1)[indices.reshape(-1, 3)]
+    edges = np.sort(np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]), axis=1)
+    unique, counts = np.unique(edges, axis=0, return_counts=True)
+    border = unique[counts == 1]
+    return float(np.linalg.norm(welded[border[:, 0]] - welded[border[:, 1]], axis=1).sum())
+
+
+# A solid with small gaps (Humerus 4 mm, Mandible 3 mm, Sacrum 27 mm) still fills almost everywhere; a sheet
+# such as Fascia lata (2,300 mm of open edge) or the antebrachial fascia (350 mm) does not.
+MAX_OPEN_EDGE_MM = 40
+
+
+def geometry_kind(layer, tissue_kind, closed):
+    """The echo section fills a structure between pairs of surface crossings, which only works for a closed
+    surface. Z-Anatomy's fasciae, retinacula and most tendon sheaths are open sheets that wrap a limb, so they
+    would fill over the muscles: they are drawn as outlines ("sheet"). Vessel and nerve tubes are open only at
+    their ends, so a cut across them still closes."""
     if layer == "skin":
         return "contactSurface"
-    return "tubeSurface" if layer in ("vessel", "nerve") and tissue_kind in ("artery", "vein", "nerve") else "solid"
+    if layer in ("vessel", "nerve") and tissue_kind in ("artery", "vein", "nerve"):
+        return "tubeSurface"
+    return "solid" if closed else "sheet"
 
 
 def previous_packs():
@@ -174,7 +196,7 @@ def main():
             kind = tissue(layer, name, group)
             v = to_app_frame(positions)
             structures.append({"id": SKIN_ID if layer == "skin" else f"a361:{name}", "name": name, "group": group, "layer": layer,
-                               "tissue": kind, "vertices": v, "indices": indices.astype("<u4"),
+                               "tissue": kind, "vertices": v, "indices": indices.astype("<u4"), "closed": open_edge_length(v, indices) <= MAX_OPEN_EDGE_MM,
                                "min": v.min(axis=0), "max": v.max(axis=0)})
     by_key = {}
     for s in structures:
@@ -225,7 +247,7 @@ def main():
                 name_ja, ja_status = "皮膚", "manual"
             records.append({"structureID": s["id"], "sourceID": "acu361", "sourceAssetIDs": [s["name"]], "nameEN": s["name"],
                             "nameJA": name_ja, "nameJAStatus": ja_status, "tissueKind": s["tissue"], "tissueJA": TISSUE_JA[s["tissue"]],
-                            "geometryKind": geometry_kind(s["layer"], s["tissue"]), "laterality": laterality(s["name"]),
+                            "geometryKind": geometry_kind(s["layer"], s["tissue"], s["closed"]), "laterality": laterality(s["name"]),
                             "positionStatus": "source", "geometrySource": "acu361", "zAnatomyGroup": s["group"],
                             "compute": ref, "display": dict(ref),
                             "boundsMM": {"min": [round(float(x), 2) for x in s["min"]], "max": [round(float(x), 2) for x in s["max"]]}})
@@ -233,13 +255,21 @@ def main():
         # Presets: same landmark structure by English name, landmark moved by the region offset.
         kept_by_key = {english_key(r["nameEN"]): r["structureID"] for r in records}
         old_names = {o["structureID"]: o["nameEN"] for o in old["structures"]}
+        old_bounds = {o["structureID"]: o["boundsMM"] for o in old["structures"]}
+        new_bounds = {r["structureID"]: r["boundsMM"] for r in records}
         presets, dropped = [], []
         for p in old["presets"]:
             target = kept_by_key.get(english_key(old_names.get(p["landmarkStructureID"], "")))
             if target is None:
                 dropped.append(p["id"])
                 continue
-            preset = dict(p, landmarkStructureID=target, landmarkMM=[round(float(x), 3) for x in np.array(p["landmarkMM"]) + offset])
+            # Keep the landmark at the same place within its structure: the bodies differ in posture (neck, hips), so a
+            # single shift per region can put a neck preset onto the clavicle.
+            o_lo, o_hi = (np.array(old_bounds[p["landmarkStructureID"]][k]) for k in ("min", "max"))
+            n_lo, n_hi = (np.array(new_bounds[target][k]) for k in ("min", "max"))
+            fraction = np.clip((np.array(p["landmarkMM"]) - o_lo) / np.maximum(o_hi - o_lo, 1e-6), 0, 1)
+            landmark = n_lo + fraction * (n_hi - n_lo)
+            preset = dict(p, landmarkStructureID=target, landmarkMM=[round(float(x), 3) for x in landmark])
             if p["id"] in STEEPER_RAY:
                 # Acu361's thighs sit closer together: a 45° medial ray from the femur crosses the groin to the other side.
                 x = STEEPER_RAY[p["id"]] * np.sign(p["rayDirection"][0])

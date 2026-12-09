@@ -131,8 +131,10 @@ public enum SectionFrameBuilder {
                         if k % 4 != 0 { inside[y * columns + x] = true }
                     }
                 }
-                if fillable {
-                    if depths.count % 2 == 1 { unpaired += 1 }
+                // An odd count means the column passed through a gap in the surface; pairing the crossings would fill
+                // from the wrong one down to the bottom of the image, so the column keeps only the outline.
+                if fillable && depths.count % 2 == 1 { unpaired += 1 }
+                if fillable && depths.count % 2 == 0 {
                     var p = 0
                     while p + 1 < depths.count {
                         let y0 = max(0, Int(ceil(depths[p] / mmPerPixel - 0.5)))

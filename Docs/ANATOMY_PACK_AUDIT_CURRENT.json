@@ -46,7 +46,7 @@
     {
       "packID": "abdomen_pelvis",
       "packVersion": "a361-f9ad61bfdb9d",
-      "manifestSHA256": "cd13b6b93d3874868321ca385ce2c1ef5305e23458e644ed0314b8ef4f5bff3a",
+      "manifestSHA256": "cc02fc223396da3fd0e90ac7c0c627cbcf2cec03b466ba97d43ac2d0e9b9e4a5",
       "computeSHA256": "f9ad61bfdb9d3fa1f4568a55f2841d9e3dd6ba4fdb0d4b02bf747cda3d2c1b41",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 508,
@@ -76,7 +76,7 @@
     {
       "packID": "head_neck",
       "packVersion": "a361-cd70cc17ef9e",
-      "manifestSHA256": "4c63816ba8382dfe2f985d733cb5829e763a6388ff350a0c2da08162782c0c21",
+      "manifestSHA256": "1007197852e500bf5d651a09d33654be7636f2dc20ec8013e2abfef155c1690f",
       "computeSHA256": "cd70cc17ef9ec98d34c8541f04b7f61f1ec45ce38d87cd7cc7590051159a10a6",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 1072,
@@ -106,7 +106,7 @@
     {
       "packID": "left_lower_leg",
       "packVersion": "a361-56f736c66e09",
-      "manifestSHA256": "f1bc15cec616f3be30196ada38ef44bb158fd9fc386a0030cc43fa7a016eb199",
+      "manifestSHA256": "3d5c7597f3fbb95229b188f6e69aedc32089d752bc5b2b8b0e14a7b8c89e29cb",
       "computeSHA256": "56f736c66e09f6bd10de042500d52bf5650c4da79289487acad8e42ab4115756",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 366,
@@ -136,7 +136,7 @@
     {
       "packID": "left_upper_limb",
       "packVersion": "a361-3ff4a3f52e0d",
-      "manifestSHA256": "9bbf70fb19abfc6a30fceff12a2df2837a85c3ba18f06590dd88751e3fe81013",
+      "manifestSHA256": "ad2bb5a04f04110edf773926052908ed881d3571fa8cc21205a6d026cfdf1e44",
       "computeSHA256": "3ff4a3f52e0d925a1c2b6d7ac718d633fa5dbbe3dc3b1a89cfce8cc2e8485d25",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 552,
@@ -166,7 +166,7 @@
     {
       "packID": "right_lower_leg",
       "packVersion": "a361-019101c5e404",
-      "manifestSHA256": "5c5d155ef3c8294d137bfb76bbbc51671bd0a57a715c50aa38ce2a8c73345367",
+      "manifestSHA256": "8a35b1bf323d052acfb19e1ce79290dce5c48a9c5c954716e786555c24d80956",
       "computeSHA256": "019101c5e4044d35bf6b93104a3efe068c286cc059837999d3d5496e7b8c8086",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 365,
@@ -196,7 +196,7 @@
     {
       "packID": "right_upper_limb",
       "packVersion": "a361-eeb57fad9ff0",
-      "manifestSHA256": "4229264bca70205ed01ac8ab376f9196578b3f092a11048a8c603cbdfd3a066e",
+      "manifestSHA256": "aaf41037a9a2f47733421c99f0c284bdd6d1625a0654863deedb18e202b25047",
       "computeSHA256": "eeb57fad9ff0b0233b8ee0212c53f4da6eb99c1d904586257842dbec54e9e85b",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 557,
@@ -226,7 +226,7 @@
     {
       "packID": "thorax_back",
       "packVersion": "a361-e349697d2a41",
-      "manifestSHA256": "b265a064a9ac82a1ed2abd9e21ab1dece1342fa4d285bcee77424fcfeae6b3f9",
+      "manifestSHA256": "0bc36596d60893582fac60bfbed86cab12590c2cf5a0c2752c1dfb8d1425542d",
       "computeSHA256": "e349697d2a418a0a405dfdfa969a4cb5d0fa25da433506790acf33a0097e33e9",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 837,
