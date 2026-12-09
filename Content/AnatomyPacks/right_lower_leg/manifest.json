@@ -1,0 +1,8016 @@
+{
+ "schemaVersion": 2,
+ "packID": "right_lower_leg",
+ "packVersion": "v2-49123495521a",
+ "title": "右下肢",
+ "group": "下肢",
+ "side": "right",
+ "axisMode": "limb",
+ "status": "commercial candidate; BodyParts3D geometry only; not medically reviewed",
+ "coordinateFrameID": "bodyparts3d_obj_mm",
+ "axes": {
+  "anterior": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "lateral": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "superior": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "derivation": "anterior: skin directly over the right tibial crest is 12.6 mm from the mid-shaft tibia centre along -Y vs 69.3 mm along +Y (calf), so -Y is anterior (build_region_pack v1 measurement, 2026-10-07). superior: +Z (tibia/humerus long axes, head at max Z). lateral: right structures have negative X (right tibia, humerus), so right lateral = -X."
+ },
+ "regionBoxMM": {
+  "min": [
+   -192.3,
+   -232.2,
+   -109.8
+  ],
+  "max": [
+   8.1,
+   16.0,
+   873.7
+  ]
+ },
+ "computeFile": "compute.bin",
+ "computeSHA256": "49123495521a75585b05ae0b6583cd796d83e7e5787accc44dc942a5749c1710",
+ "displayFile": "compute.bin",
+ "displaySHA256": "49123495521a75585b05ae0b6583cd796d83e7e5787accc44dc942a5749c1710",
+ "geometryPolicy": "human_atlas_fixed",
+ "humanAtlasReference": {
+  "repository": "https://github.com/ashemag/human-atlas",
+  "commit": "1c38bf35c254a891200d3cedecfd57abebe83d8d",
+  "atlasSHA256": "c359f4bcd2cba90b7411d66d5e9fc04dc81294d46cd5c1e8b212c824f2e5bbee",
+  "license": "BodyParts3D 4.0 CC BY 4.0 (geometry); MIT (viewer code, not used)",
+  "transform": "x_mm = X*1000, y_mm = -(Z+0.1)*1000, z_mm = (Y-0.0781112)*1000",
+  "rule": "BodyParts3D structures are Human Atlas meshes, unmodified; skin differs only by the neutral genital membrane"
+ },
+ "encoding": "float32 LE xyz vertices, uint32 LE triangle indices, per structure offsets",
+ "contactSurfaceStructureID": "fma-7163",
+ "presets": [
+  {
+   "id": "femoral-triangle",
+   "title": "右鼠径部・大腿三角（大腿動静脈）短軸",
+   "heightFraction": 0.82,
+   "approach": "anteromedial",
+   "orientation": "short",
+   "depthMM": 60,
+   "landmarkStructureID": "fma-24474",
+   "landmarkMM": [
+    -104.687,
+    -67.836,
+    747.342
+   ],
+   "rayDirection": [
+    0.707107,
+    -0.707107,
+    0.0
+   ]
+  },
+  {
+   "id": "quadriceps-short",
+   "title": "右大腿前面・大腿四頭筋短軸",
+   "heightFraction": 0.5,
+   "approach": "anterior",
+   "orientation": "short",
+   "depthMM": 60,
+   "landmarkStructureID": "fma-24474",
+   "landmarkMM": [
+    -93.427,
+    -88.473,
+    601.281
+   ],
+   "rayDirection": [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  },
+  {
+   "id": "rectus-femoris-long",
+   "title": "右大腿前面・大腿直筋長軸",
+   "heightFraction": 0.55,
+   "approach": "anterior",
+   "orientation": "long",
+   "depthMM": 50,
+   "landmarkStructureID": "fma-24474",
+   "landmarkMM": [
+    -103.389,
+    -91.761,
+    626.58
+   ],
+   "rayDirection": [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  },
+  {
+   "id": "adductor-canal",
+   "title": "右大腿内側・内転筋管短軸",
+   "heightFraction": 0.35,
+   "approach": "anteromedial",
+   "orientation": "short",
+   "depthMM": 60,
+   "landmarkStructureID": "fma-24474",
+   "landmarkMM": [
+    -85.291,
+    -86.143,
+    526.478
+   ],
+   "rayDirection": [
+    0.707107,
+    -0.707107,
+    0.0
+   ]
+  },
+  {
+   "id": "sciatic-thigh",
+   "title": "右大腿後面・ハムストリング短軸",
+   "heightFraction": 0.5,
+   "approach": "posterior",
+   "orientation": "short",
+   "depthMM": 80,
+   "landmarkStructureID": "fma-24474",
+   "landmarkMM": [
+    -93.427,
+    -88.473,
+    601.281
+   ],
+   "rayDirection": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "popliteal-fossa",
+   "title": "右膝窩・短軸",
+   "heightFraction": 0.05,
+   "approach": "posterior",
+   "orientation": "short",
+   "depthMM": 50,
+   "landmarkStructureID": "fma-24474",
+   "landmarkMM": [
+    -74.636,
+    -76.714,
+    389.594
+   ],
+   "rayDirection": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "ta-short",
+   "title": "右下腿前面・前脛骨筋短軸",
+   "heightFraction": 0.6,
+   "approach": "anterior",
+   "orientation": "short",
+   "landmarkStructureID": "fma-22544",
+   "landmarkMM": [
+    -98.477,
+    -87.442,
+    195.429
+   ],
+   "rayDirection": [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  },
+  {
+   "id": "ta-long",
+   "title": "右下腿前面・前脛骨筋長軸",
+   "heightFraction": 0.6,
+   "approach": "anterior",
+   "orientation": "long",
+   "landmarkStructureID": "fma-22544",
+   "landmarkMM": [
+    -98.477,
+    -87.442,
+    195.429
+   ],
+   "rayDirection": [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tibia-mid-short",
+   "title": "右脛骨前面・中央短軸",
+   "heightFraction": 0.4,
+   "approach": "anterior",
+   "orientation": "short",
+   "landmarkStructureID": "fma-24477",
+   "landmarkMM": [
+    -73.112,
+    -84.085,
+    142.571
+   ],
+   "rayDirection": [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  },
+  {
+   "id": "fibular-short",
+   "title": "右下腿外側・腓骨筋短軸",
+   "heightFraction": 0.6,
+   "approach": "lateral",
+   "orientation": "short",
+   "landmarkStructureID": "fma-24480",
+   "landmarkMM": [
+    -107.162,
+    -56.62,
+    207.384
+   ],
+   "rayDirection": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "calf-short",
+   "title": "右下腿後面・下腿三頭筋短軸",
+   "heightFraction": 0.7,
+   "approach": "posterior",
+   "orientation": "short",
+   "landmarkStructureID": "fma-24477",
+   "landmarkMM": [
+    -70.145,
+    -88.119,
+    254.829
+   ],
+   "rayDirection": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "medial-malleolus",
+   "title": "右内果後方・短軸",
+   "heightFraction": 0.15,
+   "approach": "posteromedial",
+   "orientation": "short",
+   "landmarkStructureID": "fma-24477",
+   "landmarkMM": [
+    -75.36,
+    -78.073,
+    48.318
+   ],
+   "rayDirection": [
+    0.707107,
+    0.707107,
+    -0.0
+   ]
+  }
+ ],
+ "tissueCounts": {
+  "bone": 32,
+  "artery": 25,
+  "vein": 18,
+  "muscle": 59,
+  "tendon": 3,
+  "fascia": 2,
+  "skin": 1
+ },
+ "excluded": [
+  {
+   "sourceAssetID": "FJ2127",
+   "concept": "FMA70815",
+   "name": "set of perforating arteries",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2138",
+   "concept": "FMA70922",
+   "name": "set of perforating veins",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2174",
+   "concept": "FMA70922",
+   "name": "set of perforating veins",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2175",
+   "concept": "FMA70919",
+   "name": "set of plantar digital veins",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2192",
+   "concept": "FMA70922",
+   "name": "set of perforating veins",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2195",
+   "concept": "FMA71562",
+   "name": "set of calcaneal branches of posterior tibial artery",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2196",
+   "concept": "FMA70821",
+   "name": "set of common plantar digital arteries",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2197",
+   "concept": "FMA70801",
+   "name": "set of dorsal digital arteries",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2198",
+   "concept": "FMA70917",
+   "name": "set of dorsal digital veins",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2203",
+   "concept": "FMA70815",
+   "name": "set of perforating arteries",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2204",
+   "concept": "FMA71564",
+   "name": "set of plantar digital arteries proper",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2205",
+   "concept": "FMA71564",
+   "name": "set of plantar digital arteries proper",
+   "reason": "anatomical set (aggregate)"
+  },
+  {
+   "sourceAssetID": "FJ2597",
+   "concept": "FMA14966",
+   "name": "distal part of ileum",
+   "reason": "outside region scope: name"
+  },
+  {
+   "sourceAssetID": "FJ3143",
+   "concept": "FMA19387",
+   "name": "right seminal vesicle",
+   "reason": "non-tissue region / genital structure (neutral model)"
+  },
+  {
+   "sourceAssetID": "FJ3610",
+   "concept": "FMA18918",
+   "name": "right internal pudendal vein",
+   "reason": "outside region scope: name"
+  }
+ ],
+ "knownGaps": [
+  "Only BodyParts3D structures are included. Most peripheral nerves, the whole liver, thyroid, parotid glands, sigmoid colon and some muscles (for example rectus abdominis, latissimus dorsi, masseter, temporalis) are not in the model.",
+  "BodyParts3D does not include the heart or brain as whole organs.",
+  "The BodyParts3D skin has no eyelid surface (open at the eyes), so the eyeball cannot be scanned from the skin; eye presets are omitted."
+ ],
+ "structures": [
+  {
+   "structureID": "fma-16586",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3152"
+   ],
+   "sourceSHA256": {
+    "FJ3152": "99de26e5435a8397b6f39b44ada75319d5e8fa1433e1ea38fdd8de9e079ed9a9"
+   },
+   "nameEN": "right hip bone",
+   "nameJA": "右寛骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3152",
+     "triangleStart": 0,
+     "triangleCount": 1898
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1036,
+    "triangleCount": 1898,
+    "vertexByteOffset": 0,
+    "indexByteOffset": 12432
+   },
+   "display": {
+    "vertexCount": 1036,
+    "triangleCount": 1898,
+    "vertexByteOffset": 0,
+    "indexByteOffset": 12432
+   },
+   "boundsMM": {
+    "min": [
+     -144.87,
+     -139.02,
+     752.15
+    ],
+    "max": [
+     -2.79,
+     -1.12,
+     957.87
+    ]
+   }
+  },
+  {
+   "structureID": "fma-18806",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3567"
+   ],
+   "sourceSHA256": {
+    "FJ3567": "6be9a8fa7f67d5ce6638daf7deacd7d4953c258e920b2ba21575be47edde8fe6"
+   },
+   "nameEN": "right external iliac artery",
+   "nameJA": "右外腸骨動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3567",
+     "triangleStart": 0,
+     "triangleCount": 376
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 204,
+    "triangleCount": 376,
+    "vertexByteOffset": 35208,
+    "indexByteOffset": 37656
+   },
+   "display": {
+    "vertexCount": 204,
+    "triangleCount": 376,
+    "vertexByteOffset": 35208,
+    "indexByteOffset": 37656
+   },
+   "boundsMM": {
+    "min": [
+     -61.29,
+     -144.5,
+     803.61
+    ],
+    "max": [
+     -27.46,
+     -77.8,
+     913.54
+    ]
+   }
+  },
+  {
+   "structureID": "fma-18885",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3568"
+   ],
+   "sourceSHA256": {
+    "FJ3568": "503cc199a945ab1c061deacdc32165ac413f7c2d362375f17d576a3b2f235023"
+   },
+   "nameEN": "right external iliac vein",
+   "nameJA": "右外腸骨静脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3568",
+     "triangleStart": 0,
+     "triangleCount": 594
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 329,
+    "triangleCount": 594,
+    "vertexByteOffset": 42168,
+    "indexByteOffset": 46116
+   },
+   "display": {
+    "vertexCount": 329,
+    "triangleCount": 594,
+    "vertexByteOffset": 42168,
+    "indexByteOffset": 46116
+   },
+   "boundsMM": {
+    "min": [
+     -52.09,
+     -151.59,
+     795.72
+    ],
+    "max": [
+     -24.81,
+     -62.44,
+     905.55
+    ]
+   }
+  },
+  {
+   "structureID": "fma-18915",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3612"
+   ],
+   "sourceSHA256": {
+    "FJ3612": "2a76779335098634c2bb9a643233f44fda922088015c1bbec90eb453513edee2"
+   },
+   "nameEN": "right obturator vein",
+   "nameJA": "右閉鎖静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3612",
+     "triangleStart": 0,
+     "triangleCount": 1056
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 575,
+    "triangleCount": 1056,
+    "vertexByteOffset": 53244,
+    "indexByteOffset": 60144
+   },
+   "display": {
+    "vertexCount": 575,
+    "triangleCount": 1056,
+    "vertexByteOffset": 53244,
+    "indexByteOffset": 60144
+   },
+   "boundsMM": {
+    "min": [
+     -60.63,
+     -101.99,
+     802.04
+    ],
+    "max": [
+     -26.49,
+     -61.16,
+     867.41
+    ]
+   }
+  },
+  {
+   "structureID": "fma-20801",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2158"
+   ],
+   "sourceSHA256": {
+    "FJ2158": "1f8a97a4d0624c081ab2f274e4f8c6a967a411a48b4dba37fb436fba3bb2b6fd"
+   },
+   "nameEN": "right lateral circumflex femoral artery",
+   "nameJA": "右外側大腿回旋動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2158",
+     "triangleStart": 0,
+     "triangleCount": 292
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 158,
+    "triangleCount": 292,
+    "vertexByteOffset": 72816,
+    "indexByteOffset": 74712
+   },
+   "display": {
+    "vertexCount": 158,
+    "triangleCount": 292,
+    "vertexByteOffset": 72816,
+    "indexByteOffset": 74712
+   },
+   "boundsMM": {
+    "min": [
+     -120.52,
+     -124.58,
+     769.06
+    ],
+    "max": [
+     -76.05,
+     -61.51,
+     794.79
+    ]
+   }
+  },
+  {
+   "structureID": "fma-21188",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2144"
+   ],
+   "sourceSHA256": {
+    "FJ2144": "16f9661f23ad65a5856cf50be867e5ef282ea73fae50b853d44d9ab22676b1ab"
+   },
+   "nameEN": "right femoral vein",
+   "nameJA": "右大腿静脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2144",
+     "triangleStart": 0,
+     "triangleCount": 212
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 112,
+    "triangleCount": 212,
+    "vertexByteOffset": 78216,
+    "indexByteOffset": 79560
+   },
+   "display": {
+    "vertexCount": 112,
+    "triangleCount": 212,
+    "vertexByteOffset": 78216,
+    "indexByteOffset": 79560
+   },
+   "boundsMM": {
+    "min": [
+     -73.78,
+     -154.69,
+     483.74
+    ],
+    "max": [
+     -32.18,
+     -84.06,
+     806.83
+    ]
+   }
+  },
+  {
+   "structureID": "fma-21379",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2145"
+   ],
+   "sourceSHA256": {
+    "FJ2145": "dee8dea4b9f286f40abec150d46f04bc1a1bb2f1a78c91c2431c4d225c33f925"
+   },
+   "nameEN": "right great saphenous vein",
+   "nameJA": "右大伏在静脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2145",
+     "triangleStart": 0,
+     "triangleCount": 6606
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 3392,
+    "triangleCount": 6606,
+    "vertexByteOffset": 82104,
+    "indexByteOffset": 122808
+   },
+   "display": {
+    "vertexCount": 3392,
+    "triangleCount": 6606,
+    "vertexByteOffset": 82104,
+    "indexByteOffset": 122808
+   },
+   "boundsMM": {
+    "min": [
+     -94.89,
+     -153.91,
+     -26.39
+    ],
+    "max": [
+     -13.43,
+     -48.09,
+     795.85
+    ]
+   }
+  },
+  {
+   "structureID": "fma-21422",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2057"
+   ],
+   "sourceSHA256": {
+    "FJ2057": "b9a4618409103711ee922dac578f542734951f4bc65fa1368b12bdec331bc930"
+   },
+   "nameEN": "descending branch of right lateral circumflex femoral artery",
+   "nameJA": "右外側大腿回旋動脈の下行枝",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2057",
+     "triangleStart": 0,
+     "triangleCount": 1150
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 577,
+    "triangleCount": 1150,
+    "vertexByteOffset": 202080,
+    "indexByteOffset": 209004
+   },
+   "display": {
+    "vertexCount": 577,
+    "triangleCount": 1150,
+    "vertexByteOffset": 202080,
+    "indexByteOffset": 209004
+   },
+   "boundsMM": {
+    "min": [
+     -121.24,
+     -122.33,
+     411.27
+    ],
+    "max": [
+     -75.23,
+     -91.33,
+     772.94
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22322",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1422"
+   ],
+   "sourceSHA256": {
+    "FJ1422": "e7201ed4264a06a3689592625a20abcc9aed26435f0797a1e8e41b68335d1e24"
+   },
+   "nameEN": "right iliacus",
+   "nameJA": "右腸骨筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1422",
+     "triangleStart": 0,
+     "triangleCount": 1322
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1475,
+    "triangleCount": 1322,
+    "vertexByteOffset": 222804,
+    "indexByteOffset": 240504
+   },
+   "display": {
+    "vertexCount": 1475,
+    "triangleCount": 1322,
+    "vertexByteOffset": 222804,
+    "indexByteOffset": 240504
+   },
+   "boundsMM": {
+    "min": [
+     -127.25,
+     -129.45,
+     733.98
+    ],
+    "max": [
+     -72.75,
+     -46.47,
+     957.99
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22324",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1426"
+   ],
+   "sourceSHA256": {
+    "FJ1426": "977a261dc98ce11a53282b2400b4b1f89160000c5e254bbd1755b26bbbab8ed4"
+   },
+   "nameEN": "right obturator internus",
+   "nameJA": "右内閉鎖筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1426",
+     "triangleStart": 0,
+     "triangleCount": 1250
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1084,
+    "triangleCount": 1250,
+    "vertexByteOffset": 256368,
+    "indexByteOffset": 269376
+   },
+   "display": {
+    "vertexCount": 1084,
+    "triangleCount": 1250,
+    "vertexByteOffset": 256368,
+    "indexByteOffset": 269376
+   },
+   "boundsMM": {
+    "min": [
+     -119.05,
+     -107.1,
+     770.37
+    ],
+    "max": [
+     -21.53,
+     -29.34,
+     827.49
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22326",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1425"
+   ],
+   "sourceSHA256": {
+    "FJ1425": "ccf94b03dc0f4c669c2ac96441127c17ad9287edc0001b5923879df99c75f3ae"
+   },
+   "nameEN": "right obturator externus",
+   "nameJA": "右外閉鎖筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1425",
+     "triangleStart": 0,
+     "triangleCount": 562
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 498,
+    "triangleCount": 562,
+    "vertexByteOffset": 284376,
+    "indexByteOffset": 290352
+   },
+   "display": {
+    "vertexCount": 498,
+    "triangleCount": 562,
+    "vertexByteOffset": 284376,
+    "indexByteOffset": 290352
+   },
+   "boundsMM": {
+    "min": [
+     -128.39,
+     -109.51,
+     767.38
+    ],
+    "max": [
+     -24.43,
+     -55.47,
+     796.61
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22328",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1418"
+   ],
+   "sourceSHA256": {
+    "FJ1418": "e576dd907b8bb9b373beda7ba9cb14cce4c958def4b782ad6563b6e2fbe71d46"
+   },
+   "nameEN": "right gluteus maximus",
+   "nameJA": "右大殿筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1418",
+     "triangleStart": 0,
+     "triangleCount": 1236
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1328,
+    "triangleCount": 1236,
+    "vertexByteOffset": 297096,
+    "indexByteOffset": 313032
+   },
+   "display": {
+    "vertexCount": 1328,
+    "triangleCount": 1236,
+    "vertexByteOffset": 297096,
+    "indexByteOffset": 313032
+   },
+   "boundsMM": {
+    "min": [
+     -145.4,
+     -78.01,
+     667.75
+    ],
+    "max": [
+     1.52,
+     19.87,
+     932.56
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22330",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1419"
+   ],
+   "sourceSHA256": {
+    "FJ1419": "e2e06899b8a61640b32086432ec4b577b2bf2db6f044d469c01bdceb38bd3831"
+   },
+   "nameEN": "right gluteus medius",
+   "nameJA": "右中殿筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1419",
+     "triangleStart": 0,
+     "triangleCount": 1370
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1129,
+    "triangleCount": 1370,
+    "vertexByteOffset": 327864,
+    "indexByteOffset": 341412
+   },
+   "display": {
+    "vertexCount": 1129,
+    "triangleCount": 1370,
+    "vertexByteOffset": 327864,
+    "indexByteOffset": 341412
+   },
+   "boundsMM": {
+    "min": [
+     -149.74,
+     -102.0,
+     788.74
+    ],
+    "max": [
+     -59.7,
+     -16.93,
+     950.9
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22332",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1420"
+   ],
+   "sourceSHA256": {
+    "FJ1420": "61ebd1c4cd97adb69324aa74325c05425dbf37f83862a34c6a2f7400c3c017cd"
+   },
+   "nameEN": "right gluteus minimus",
+   "nameJA": "右小殿筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1420",
+     "triangleStart": 0,
+     "triangleCount": 1432
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1346,
+    "triangleCount": 1432,
+    "vertexByteOffset": 357852,
+    "indexByteOffset": 374004
+   },
+   "display": {
+    "vertexCount": 1346,
+    "triangleCount": 1432,
+    "vertexByteOffset": 357852,
+    "indexByteOffset": 374004
+   },
+   "boundsMM": {
+    "min": [
+     -145.08,
+     -102.28,
+     783.32
+    ],
+    "max": [
+     -67.71,
+     -46.37,
+     923.26
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22334",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1417"
+   ],
+   "sourceSHA256": {
+    "FJ1417": "57a2cec17f38fe60323d68942a7458512f0fe836a6e9ace69cf5fe6535e64365"
+   },
+   "nameEN": "right gemellus superior",
+   "nameJA": "右上双子筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1417",
+     "triangleStart": 0,
+     "triangleCount": 306
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 409,
+    "triangleCount": 306,
+    "vertexByteOffset": 391188,
+    "indexByteOffset": 396096
+   },
+   "display": {
+    "vertexCount": 409,
+    "triangleCount": 306,
+    "vertexByteOffset": 391188,
+    "indexByteOffset": 396096
+   },
+   "boundsMM": {
+    "min": [
+     -125.19,
+     -78.04,
+     798.18
+    ],
+    "max": [
+     -45.33,
+     -33.17,
+     825.19
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22336",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1416"
+   ],
+   "sourceSHA256": {
+    "FJ1416": "4479931f789d919fe352532a1b377f88c48914d461d5bd68ffd008082e7e92c7"
+   },
+   "nameEN": "right gemellus inferior",
+   "nameJA": "右下双子筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1416",
+     "triangleStart": 0,
+     "triangleCount": 460
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 393,
+    "triangleCount": 460,
+    "vertexByteOffset": 399768,
+    "indexByteOffset": 404484
+   },
+   "display": {
+    "vertexCount": 393,
+    "triangleCount": 460,
+    "vertexByteOffset": 399768,
+    "indexByteOffset": 404484
+   },
+   "boundsMM": {
+    "min": [
+     -125.86,
+     -77.83,
+     780.9
+    ],
+    "max": [
+     -55.53,
+     -23.88,
+     802.88
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22338",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1432"
+   ],
+   "sourceSHA256": {
+    "FJ1432": "3c1121d358ea50cfb88fe829c5128ecc3470309e3de5d7f642bc8cf35555fdb1"
+   },
+   "nameEN": "right quadratus femoris",
+   "nameJA": "右大腿方形筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1432",
+     "triangleStart": 0,
+     "triangleCount": 780
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 743,
+    "triangleCount": 780,
+    "vertexByteOffset": 410004,
+    "indexByteOffset": 418920
+   },
+   "display": {
+    "vertexCount": 743,
+    "triangleCount": 780,
+    "vertexByteOffset": 410004,
+    "indexByteOffset": 418920
+   },
+   "boundsMM": {
+    "min": [
+     -127.19,
+     -57.87,
+     743.65
+    ],
+    "max": [
+     -56.57,
+     -42.66,
+     789.85
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22340",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1428"
+   ],
+   "sourceSHA256": {
+    "FJ1428": "b5420d081245d8f0dd276625a3c96fb5180dd2fcc4c0dc6a3f7990869090a23f"
+   },
+   "nameEN": "right piriformis",
+   "nameJA": "右梨状筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1428",
+     "triangleStart": 0,
+     "triangleCount": 614
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 511,
+    "triangleCount": 614,
+    "vertexByteOffset": 428280,
+    "indexByteOffset": 434412
+   },
+   "display": {
+    "vertexCount": 511,
+    "triangleCount": 614,
+    "vertexByteOffset": 428280,
+    "indexByteOffset": 434412
+   },
+   "boundsMM": {
+    "min": [
+     -137.06,
+     -72.02,
+     806.06
+    ],
+    "max": [
+     -25.73,
+     -12.08,
+     872.4
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22354",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1434"
+   ],
+   "sourceSHA256": {
+    "FJ1434": "670d0351a8f017d4792ee7c5780557b5468a298e128cf44da9443d2712d24eb7"
+   },
+   "nameEN": "right sartorius",
+   "nameJA": "右縫工筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1434",
+     "triangleStart": 0,
+     "triangleCount": 756
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1020,
+    "triangleCount": 756,
+    "vertexByteOffset": 441780,
+    "indexByteOffset": 454020
+   },
+   "display": {
+    "vertexCount": 1020,
+    "triangleCount": 756,
+    "vertexByteOffset": 441780,
+    "indexByteOffset": 454020
+   },
+   "boundsMM": {
+    "min": [
+     -131.19,
+     -140.93,
+     274.19
+    ],
+    "max": [
+     -20.66,
+     -83.99,
+     901.79
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22358",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1436"
+   ],
+   "sourceSHA256": {
+    "FJ1436": "a9351992df5093e761784b73ca3f4a7d09d0c997e3cef2f840a45b863eb7097d"
+   },
+   "nameEN": "right semitendinosus",
+   "nameJA": "右半腱様筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1436",
+     "triangleStart": 0,
+     "triangleCount": 596
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 638,
+    "triangleCount": 596,
+    "vertexByteOffset": 463092,
+    "indexByteOffset": 470748
+   },
+   "display": {
+    "vertexCount": 638,
+    "triangleCount": 596,
+    "vertexByteOffset": 463092,
+    "indexByteOffset": 470748
+   },
+   "boundsMM": {
+    "min": [
+     -68.29,
+     -98.59,
+     283.13
+    ],
+    "max": [
+     -27.23,
+     -24.78,
+     763.7
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22425",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1438"
+   ],
+   "sourceSHA256": {
+    "FJ1438": "181553f080c8fad285e54ebca81432a691442a44d2e23d2dde6c21e000bc9ab0"
+   },
+   "nameEN": "right tensor fasciae latae",
+   "nameJA": "右大腿筋膜張筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1438",
+     "triangleStart": 0,
+     "triangleCount": 626
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 678,
+    "triangleCount": 626,
+    "vertexByteOffset": 477900,
+    "indexByteOffset": 486036
+   },
+   "display": {
+    "vertexCount": 678,
+    "triangleCount": 626,
+    "vertexByteOffset": 477900,
+    "indexByteOffset": 486036
+   },
+   "boundsMM": {
+    "min": [
+     -160.03,
+     -133.31,
+     759.85
+    ],
+    "max": [
+     -128.2,
+     -93.89,
+     918.71
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22448",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1435"
+   ],
+   "sourceSHA256": {
+    "FJ1435": "1fdce0f7db538e4731207af06a293e41037c2474192f61ca2cb5b0d663b16894"
+   },
+   "nameEN": "right semimembranosus",
+   "nameJA": "右半膜様筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1435",
+     "triangleStart": 0,
+     "triangleCount": 1014
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 664,
+    "triangleCount": 1014,
+    "vertexByteOffset": 493548,
+    "indexByteOffset": 501516
+   },
+   "display": {
+    "vertexCount": 664,
+    "triangleCount": 1014,
+    "vertexByteOffset": 493548,
+    "indexByteOffset": 501516
+   },
+   "boundsMM": {
+    "min": [
+     -71.0,
+     -103.5,
+     316.02
+    ],
+    "max": [
+     -13.39,
+     -37.33,
+     754.42
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22450",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1427"
+   ],
+   "sourceSHA256": {
+    "FJ1427": "8dfb6a8868ddbf1e72679a821fb79ed49573ed6ceab40108bd0d5b8c109171ba"
+   },
+   "nameEN": "right pectineus",
+   "nameJA": "右恥骨筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1427",
+     "triangleStart": 0,
+     "triangleCount": 678
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 525,
+    "triangleCount": 678,
+    "vertexByteOffset": 513684,
+    "indexByteOffset": 519984
+   },
+   "display": {
+    "vertexCount": 525,
+    "triangleCount": 678,
+    "vertexByteOffset": 513684,
+    "indexByteOffset": 519984
+   },
+   "boundsMM": {
+    "min": [
+     -98.5,
+     -136.0,
+     675.11
+    ],
+    "max": [
+     -22.74,
+     -79.22,
+     815.69
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22452",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1401"
+   ],
+   "sourceSHA256": {
+    "FJ1401": "388e7598162d73b22c18d198b9fa4abb5359eb95ffbbfbf0941740df85e0a4f6"
+   },
+   "nameEN": "right adductor brevis",
+   "nameJA": "右短内転筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1401",
+     "triangleStart": 0,
+     "triangleCount": 528
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 503,
+    "triangleCount": 528,
+    "vertexByteOffset": 528120,
+    "indexByteOffset": 534156
+   },
+   "display": {
+    "vertexCount": 503,
+    "triangleCount": 528,
+    "vertexByteOffset": 528120,
+    "indexByteOffset": 534156
+   },
+   "boundsMM": {
+    "min": [
+     -98.46,
+     -126.52,
+     601.72
+    ],
+    "max": [
+     -23.1,
+     -79.71,
+     798.54
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22456",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1402"
+   ],
+   "sourceSHA256": {
+    "FJ1402": "f5165be945dbae2a81a1261b5f5c169c9ba677e80c70af263a08efc2f57f3f53"
+   },
+   "nameEN": "right adductor longus",
+   "nameJA": "右長内転筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1402",
+     "triangleStart": 0,
+     "triangleCount": 574
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 408,
+    "triangleCount": 574,
+    "vertexByteOffset": 540492,
+    "indexByteOffset": 545388
+   },
+   "display": {
+    "vertexCount": 408,
+    "triangleCount": 574,
+    "vertexByteOffset": 540492,
+    "indexByteOffset": 545388
+   },
+   "boundsMM": {
+    "min": [
+     -94.1,
+     -136.97,
+     510.29
+    ],
+    "max": [
+     -17.04,
+     -89.81,
+     799.67
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22459",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1403"
+   ],
+   "sourceSHA256": {
+    "FJ1403": "e9a3ed2907b10d8f4d93c78f04eb0c4b3b96a44230958b90979a0d7142695fdd"
+   },
+   "nameEN": "right adductor magnus",
+   "nameJA": "右大内転筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1403",
+     "triangleStart": 0,
+     "triangleCount": 1648
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1786,
+    "triangleCount": 1648,
+    "vertexByteOffset": 552276,
+    "indexByteOffset": 573708
+   },
+   "display": {
+    "vertexCount": 1786,
+    "triangleCount": 1648,
+    "vertexByteOffset": 552276,
+    "indexByteOffset": 573708
+   },
+   "boundsMM": {
+    "min": [
+     -111.76,
+     -113.02,
+     379.97
+    ],
+    "max": [
+     -13.7,
+     -54.81,
+     777.33
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22507",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2137"
+   ],
+   "sourceSHA256": {
+    "FJ2137": "9fcd0cd8b83dde9441e35c9bcb8fdc963644bb2ae8ca4cd5c283a9b564bfed50"
+   },
+   "nameEN": "right descending genicular artery",
+   "nameJA": "右下行膝動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2137",
+     "triangleStart": 0,
+     "triangleCount": 1436
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 774,
+    "triangleCount": 1436,
+    "vertexByteOffset": 593484,
+    "indexByteOffset": 602772
+   },
+   "display": {
+    "vertexCount": 774,
+    "triangleCount": 1436,
+    "vertexByteOffset": 593484,
+    "indexByteOffset": 602772
+   },
+   "boundsMM": {
+    "min": [
+     -63.29,
+     -112.12,
+     360.33
+    ],
+    "max": [
+     -32.85,
+     -88.92,
+     482.6
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22544",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1439"
+   ],
+   "sourceSHA256": {
+    "FJ1439": "b03d2f54644969d153d3dfe4025ee629858e72c1e5ee3b0e7d5f16f54dc505b3"
+   },
+   "nameEN": "right tibialis anterior",
+   "nameJA": "右前脛骨筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1439",
+     "triangleStart": 0,
+     "triangleCount": 766
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1116,
+    "triangleCount": 766,
+    "vertexByteOffset": 620004,
+    "indexByteOffset": 633396
+   },
+   "display": {
+    "vertexCount": 1116,
+    "triangleCount": 766,
+    "vertexByteOffset": 620004,
+    "indexByteOffset": 633396
+   },
+   "boundsMM": {
+    "min": [
+     -116.74,
+     -149.6,
+     -37.51
+    ],
+    "max": [
+     -66.97,
+     -72.82,
+     355.27
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22546",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1408"
+   ],
+   "sourceSHA256": {
+    "FJ1408": "5d04387c23d30f567bd43765a7eb860bb5844bd67a16e8ddf3c571eaaad9facc"
+   },
+   "nameEN": "right extensor hallucis longus",
+   "nameJA": "右長母趾伸筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1408",
+     "triangleStart": 0,
+     "triangleCount": 526
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 618,
+    "triangleCount": 526,
+    "vertexByteOffset": 642588,
+    "indexByteOffset": 650004
+   },
+   "display": {
+    "vertexCount": 618,
+    "triangleCount": 526,
+    "vertexByteOffset": 642588,
+    "indexByteOffset": 650004
+   },
+   "boundsMM": {
+    "min": [
+     -107.6,
+     -209.48,
+     -56.64
+    ],
+    "max": [
+     -79.95,
+     -65.62,
+     215.83
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22548",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1406"
+   ],
+   "sourceSHA256": {
+    "FJ1406": "cb5acc498691b7718bb7de1bada794e789687f2d91de9717c53e27cbeacceef8"
+   },
+   "nameEN": "right extensor digitorum longus",
+   "nameJA": "右長趾伸筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1406",
+     "triangleStart": 0,
+     "triangleCount": 1326
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1859,
+    "triangleCount": 1326,
+    "vertexByteOffset": 656316,
+    "indexByteOffset": 678624
+   },
+   "display": {
+    "vertexCount": 1859,
+    "triangleCount": 1326,
+    "vertexByteOffset": 656316,
+    "indexByteOffset": 678624
+   },
+   "boundsMM": {
+    "min": [
+     -166.07,
+     -223.66,
+     -67.06
+    ],
+    "max": [
+     -89.35,
+     -58.32,
+     359.36
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22550",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1411"
+   ],
+   "sourceSHA256": {
+    "FJ1411": "e6e64e705d75002d677c0483c9c39a80ea3759ff1408e730ab9a5abc2d28e4cb"
+   },
+   "nameEN": "right fibularis tertius",
+   "nameJA": "右第三腓骨筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1411",
+     "triangleStart": 0,
+     "triangleCount": 716
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1017,
+    "triangleCount": 716,
+    "vertexByteOffset": 694536,
+    "indexByteOffset": 706740
+   },
+   "display": {
+    "vertexCount": 1017,
+    "triangleCount": 716,
+    "vertexByteOffset": 694536,
+    "indexByteOffset": 706740
+   },
+   "boundsMM": {
+    "min": [
+     -119.98,
+     -102.77,
+     -53.97
+    ],
+    "max": [
+     -89.92,
+     -62.96,
+     78.81
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22552",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1410"
+   ],
+   "sourceSHA256": {
+    "FJ1410": "40c36bc4dc24e161c84daf6e96017f9d78b4cf964579a873e267d2619be4aa2c"
+   },
+   "nameEN": "right fibularis longus",
+   "nameJA": "右長腓骨筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1410",
+     "triangleStart": 0,
+     "triangleCount": 892
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1083,
+    "triangleCount": 892,
+    "vertexByteOffset": 715332,
+    "indexByteOffset": 728328
+   },
+   "display": {
+    "vertexCount": 1083,
+    "triangleCount": 892,
+    "vertexByteOffset": 715332,
+    "indexByteOffset": 728328
+   },
+   "boundsMM": {
+    "min": [
+     -126.02,
+     -136.53,
+     -52.8
+    ],
+    "max": [
+     -82.85,
+     -40.97,
+     351.77
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22554",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1409"
+   ],
+   "sourceSHA256": {
+    "FJ1409": "ba330adc0128b26a50b4a5bd0a0cedcd3f32dbf09ae25f4e0587949dbd9d3d11"
+   },
+   "nameEN": "right fibularis brevis",
+   "nameJA": "右短腓骨筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1409",
+     "triangleStart": 0,
+     "triangleCount": 632
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 802,
+    "triangleCount": 632,
+    "vertexByteOffset": 739032,
+    "indexByteOffset": 748656
+   },
+   "display": {
+    "vertexCount": 802,
+    "triangleCount": 632,
+    "vertexByteOffset": 739032,
+    "indexByteOffset": 748656
+   },
+   "boundsMM": {
+    "min": [
+     -117.74,
+     -95.23,
+     -55.9
+    ],
+    "max": [
+     -82.45,
+     -42.72,
+     188.8
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22558",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1437"
+   ],
+   "sourceSHA256": {
+    "FJ1437": "c9c62b720ffe375a8eddf390608684a796f1ea54880a5c34fa440404addc399e"
+   },
+   "nameEN": "right soleus",
+   "nameJA": "右ヒラメ筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1437",
+     "triangleStart": 0,
+     "triangleCount": 1004
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 792,
+    "triangleCount": 1004,
+    "vertexByteOffset": 756240,
+    "indexByteOffset": 765744
+   },
+   "display": {
+    "vertexCount": 792,
+    "triangleCount": 1004,
+    "vertexByteOffset": 756240,
+    "indexByteOffset": 765744
+   },
+   "boundsMM": {
+    "min": [
+     -115.79,
+     -91.12,
+     32.54
+    ],
+    "max": [
+     -35.71,
+     -32.43,
+     358.52
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22560",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1429"
+   ],
+   "sourceSHA256": {
+    "FJ1429": "49fdbe0ba556419a9c29efca287a944630275fb55b75f93168af254efaa777b7"
+   },
+   "nameEN": "right plantaris",
+   "nameJA": "右足底筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1429",
+     "triangleStart": 0,
+     "triangleCount": 552
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 376,
+    "triangleCount": 552,
+    "vertexByteOffset": 777792,
+    "indexByteOffset": 782304
+   },
+   "display": {
+    "vertexCount": 376,
+    "triangleCount": 552,
+    "vertexByteOffset": 777792,
+    "indexByteOffset": 782304
+   },
+   "boundsMM": {
+    "min": [
+     -100.57,
+     -98.78,
+     -53.24
+    ],
+    "max": [
+     -39.08,
+     -35.75,
+     455.81
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22562",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2167"
+   ],
+   "sourceSHA256": {
+    "FJ2167": "8ab69c1b57bc47e6d2f5a06885808fbdae84a0453d037549de7ae99193fcf469"
+   },
+   "nameEN": "right middle genicular artery",
+   "nameJA": "右中膝動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2167",
+     "triangleStart": 0,
+     "triangleCount": 754
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 469,
+    "triangleCount": 754,
+    "vertexByteOffset": 788928,
+    "indexByteOffset": 794556
+   },
+   "display": {
+    "vertexCount": 469,
+    "triangleCount": 754,
+    "vertexByteOffset": 788928,
+    "indexByteOffset": 794556
+   },
+   "boundsMM": {
+    "min": [
+     -109.81,
+     -65.32,
+     374.57
+    ],
+    "max": [
+     -42.68,
+     -51.53,
+     401.62
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22586",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2166"
+   ],
+   "sourceSHA256": {
+    "FJ2166": "3898b8e1fe2a48c8e1e54a6e538e0a9d8665df30299c53942fb953b9838bca35"
+   },
+   "nameEN": "right medial superior genicular artery",
+   "nameJA": "右内側上膝動脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2166",
+     "triangleStart": 0,
+     "triangleCount": 506
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 256,
+    "triangleCount": 506,
+    "vertexByteOffset": 803604,
+    "indexByteOffset": 806676
+   },
+   "display": {
+    "vertexCount": 256,
+    "triangleCount": 506,
+    "vertexByteOffset": 803604,
+    "indexByteOffset": 806676
+   },
+   "boundsMM": {
+    "min": [
+     -74.17,
+     -110.91,
+     382.47
+    ],
+    "max": [
+     -32.68,
+     -63.24,
+     423.02
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22588",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2162"
+   ],
+   "sourceSHA256": {
+    "FJ2162": "839d8b65347f04461e87767555736e2768cc5c8d8c5b366dd0badf957bae0d10"
+   },
+   "nameEN": "right lateral superior genicular artery",
+   "nameJA": "右外側上膝動脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2162",
+     "triangleStart": 0,
+     "triangleCount": 554
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 279,
+    "triangleCount": 554,
+    "vertexByteOffset": 812748,
+    "indexByteOffset": 816096
+   },
+   "display": {
+    "vertexCount": 279,
+    "triangleCount": 554,
+    "vertexByteOffset": 812748,
+    "indexByteOffset": 816096
+   },
+   "boundsMM": {
+    "min": [
+     -111.9,
+     -103.4,
+     389.91
+    ],
+    "max": [
+     -70.74,
+     -64.01,
+     430.41
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22591",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1430"
+   ],
+   "sourceSHA256": {
+    "FJ1430": "78f5d5b80867116a0bbf59575efb8de3ed681030875a577bc00d310012df80fd"
+   },
+   "nameEN": "right popliteus",
+   "nameJA": "右膝窩筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1430",
+     "triangleStart": 0,
+     "triangleCount": 468
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 357,
+    "triangleCount": 468,
+    "vertexByteOffset": 822744,
+    "indexByteOffset": 827028
+   },
+   "display": {
+    "vertexCount": 357,
+    "triangleCount": 468,
+    "vertexByteOffset": 822744,
+    "indexByteOffset": 827028
+   },
+   "boundsMM": {
+    "min": [
+     -109.49,
+     -93.2,
+     261.92
+    ],
+    "max": [
+     -56.63,
+     -47.58,
+     406.55
+    ]
+   }
+  },
+  {
+   "structureID": "fma-22954",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2199"
+   ],
+   "sourceSHA256": {
+    "FJ2199": "44189190cd9bd3049b86822f6de63ea7d31c5c751798653e8c58675d4c5b7931"
+   },
+   "nameEN": "dorsal metacarpal vein",
+   "nameJA": "右背側中手静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA86188",
+    "isAAncestorName": "segment of venous tree organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2199",
+     "triangleStart": 0,
+     "triangleCount": 942
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 483,
+    "triangleCount": 942,
+    "vertexByteOffset": 832644,
+    "indexByteOffset": 838440
+   },
+   "display": {
+    "vertexCount": 483,
+    "triangleCount": 942,
+    "vertexByteOffset": 832644,
+    "indexByteOffset": 838440
+   },
+   "boundsMM": {
+    "min": [
+     -153.36,
+     -189.27,
+     -59.64
+    ],
+    "max": [
+     -91.94,
+     -122.73,
+     -21.61
+    ]
+   }
+  },
+  {
+   "structureID": "fma-230986",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3305"
+   ],
+   "sourceSHA256": {
+    "FJ3305": "e1a4698c0de159b1851711084ddb96ccaf85022d941f305d670789444d6395bf"
+   },
+   "nameEN": "middle phalanx of right little toe",
+   "nameJA": "右第5趾の中節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3305",
+     "triangleStart": 0,
+     "triangleCount": 136
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 102,
+    "triangleCount": 136,
+    "vertexByteOffset": 849744,
+    "indexByteOffset": 850968
+   },
+   "display": {
+    "vertexCount": 102,
+    "triangleCount": 136,
+    "vertexByteOffset": 849744,
+    "indexByteOffset": 850968
+   },
+   "boundsMM": {
+    "min": [
+     -166.69,
+     -178.82,
+     -70.09
+    ],
+    "max": [
+     -158.08,
+     -171.45,
+     -63.74
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24474",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3365"
+   ],
+   "sourceSHA256": {
+    "FJ3365": "5eff0f92905dd45bd0e79b1de0144dc15988c73c683468163255ba1452d58037"
+   },
+   "nameEN": "right femur",
+   "nameJA": "右大腿骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3365",
+     "triangleStart": 0,
+     "triangleCount": 930
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 480,
+    "triangleCount": 930,
+    "vertexByteOffset": 852600,
+    "indexByteOffset": 858360
+   },
+   "display": {
+    "vertexCount": 480,
+    "triangleCount": 930,
+    "vertexByteOffset": 852600,
+    "indexByteOffset": 858360
+   },
+   "boundsMM": {
+    "min": [
+     -149.96,
+     -111.94,
+     368.15
+    ],
+    "max": [
+     -31.89,
+     -49.53,
+     833.74
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24477",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3387"
+   ],
+   "sourceSHA256": {
+    "FJ3387": "01879d7310938e82eecc02e1115332497e94085ff5cc1fa8eeee47ad1f5d3578"
+   },
+   "nameEN": "right tibia",
+   "nameJA": "右脛骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3387",
+     "triangleStart": 0,
+     "triangleCount": 634
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 334,
+    "triangleCount": 634,
+    "vertexByteOffset": 869520,
+    "indexByteOffset": 873528
+   },
+   "display": {
+    "vertexCount": 334,
+    "triangleCount": 634,
+    "vertexByteOffset": 869520,
+    "indexByteOffset": 873528
+   },
+   "boundsMM": {
+    "min": [
+     -109.19,
+     -114.84,
+     -6.02
+    ],
+    "max": [
+     -35.22,
+     -52.07,
+     373.92
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24480",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3366"
+   ],
+   "sourceSHA256": {
+    "FJ3366": "d03fee02cf8eefad1ecfcb9246e3f43ad3c4615c21ce08dc5e2b6901c6395a86"
+   },
+   "nameEN": "right fibula",
+   "nameJA": "右腓骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3366",
+     "triangleStart": 0,
+     "triangleCount": 298
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 162,
+    "triangleCount": 298,
+    "vertexByteOffset": 881136,
+    "indexByteOffset": 883080
+   },
+   "display": {
+    "vertexCount": 162,
+    "triangleCount": 298,
+    "vertexByteOffset": 881136,
+    "indexByteOffset": 883080
+   },
+   "boundsMM": {
+    "min": [
+     -120.16,
+     -77.84,
+     -25.28
+    ],
+    "max": [
+     -84.36,
+     -48.49,
+     358.84
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24482",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3385"
+   ],
+   "sourceSHA256": {
+    "FJ3385": "8b35f0132c1a05b64f26746fdd0496a2495280cd0c2ac90dbf637fd74f79f54f"
+   },
+   "nameEN": "right talus",
+   "nameJA": "右距骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3385",
+     "triangleStart": 0,
+     "triangleCount": 1184
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 709,
+    "triangleCount": 1184,
+    "vertexByteOffset": 886656,
+    "indexByteOffset": 895164
+   },
+   "display": {
+    "vertexCount": 709,
+    "triangleCount": 1184,
+    "vertexByteOffset": 886656,
+    "indexByteOffset": 895164
+   },
+   "boundsMM": {
+    "min": [
+     -90.11,
+     -105.57,
+     -31.16
+    ],
+    "max": [
+     -49.63,
+     -48.75,
+     3.11
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24486",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3381"
+   ],
+   "sourceSHA256": {
+    "FJ3381": "b513b8cb6b37e3eb4211fd35a4469efdf79de37887a0af8c582efc836a6f6307"
+   },
+   "nameEN": "right patella",
+   "nameJA": "右膝蓋骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3381",
+     "triangleStart": 0,
+     "triangleCount": 304
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 176,
+    "triangleCount": 304,
+    "vertexByteOffset": 909372,
+    "indexByteOffset": 911484
+   },
+   "display": {
+    "vertexCount": 176,
+    "triangleCount": 304,
+    "vertexByteOffset": 909372,
+    "indexByteOffset": 911484
+   },
+   "boundsMM": {
+    "min": [
+     -102.29,
+     -122.73,
+     361.49
+    ],
+    "max": [
+     -60.62,
+     -100.99,
+     400.8
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24497",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3360"
+   ],
+   "sourceSHA256": {
+    "FJ3360": "b53e7970e822e997e1b05f94f42514d07a3f98edcc63ec7dd7219354ce1d8176"
+   },
+   "nameEN": "right calcaneus",
+   "nameJA": "右踵骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3360",
+     "triangleStart": 0,
+     "triangleCount": 1076
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 641,
+    "triangleCount": 1076,
+    "vertexByteOffset": 915132,
+    "indexByteOffset": 922824
+   },
+   "display": {
+    "vertexCount": 641,
+    "triangleCount": 1076,
+    "vertexByteOffset": 915132,
+    "indexByteOffset": 922824
+   },
+   "boundsMM": {
+    "min": [
+     -100.78,
+     -94.15,
+     -68.49
+    ],
+    "max": [
+     -44.88,
+     -24.01,
+     -19.15
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24500",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3308"
+   ],
+   "sourceSHA256": {
+    "FJ3308": "0e08f1570755a9675e2556013eda861f00f31fe7ae2139e24584129dfe78d2c2"
+   },
+   "nameEN": "navicular bone of right foot",
+   "nameJA": "右舟状骨［足の］",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3308",
+     "triangleStart": 0,
+     "triangleCount": 618
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 404,
+    "triangleCount": 618,
+    "vertexByteOffset": 935736,
+    "indexByteOffset": 940584
+   },
+   "display": {
+    "vertexCount": 404,
+    "triangleCount": 618,
+    "vertexByteOffset": 935736,
+    "indexByteOffset": 940584
+   },
+   "boundsMM": {
+    "min": [
+     -96.75,
+     -120.99,
+     -30.78
+    ],
+    "max": [
+     -58.19,
+     -94.33,
+     -6.16
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24507",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3351"
+   ],
+   "sourceSHA256": {
+    "FJ3351": "b70e565ec8ad8c09264ae66159415ca4f0cf639598812aac6fcf7b761c3758d3"
+   },
+   "nameEN": "right first metatarsal bone",
+   "nameJA": "右第1中足骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3351",
+     "triangleStart": 0,
+     "triangleCount": 908
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 492,
+    "triangleCount": 908,
+    "vertexByteOffset": 948000,
+    "indexByteOffset": 953904
+   },
+   "display": {
+    "vertexCount": 492,
+    "triangleCount": 908,
+    "vertexByteOffset": 948000,
+    "indexByteOffset": 953904
+   },
+   "boundsMM": {
+    "min": [
+     -104.36,
+     -192.18,
+     -65.33
+    ],
+    "max": [
+     -74.81,
+     -129.94,
+     -22.12
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24509",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3353"
+   ],
+   "sourceSHA256": {
+    "FJ3353": "f6c034b6b18aee623f510ee40e4171346c084e8bdd092354d634c87fc9af6acf"
+   },
+   "nameEN": "right second metatarsal bone",
+   "nameJA": "右第2中足骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3353",
+     "triangleStart": 0,
+     "triangleCount": 612
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 434,
+    "triangleCount": 612,
+    "vertexByteOffset": 964800,
+    "indexByteOffset": 970008
+   },
+   "display": {
+    "vertexCount": 434,
+    "triangleCount": 612,
+    "vertexByteOffset": 964800,
+    "indexByteOffset": 970008
+   },
+   "boundsMM": {
+    "min": [
+     -121.27,
+     -187.41,
+     -66.32
+    ],
+    "max": [
+     -90.66,
+     -122.45,
+     -18.32
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24511",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3355"
+   ],
+   "sourceSHA256": {
+    "FJ3355": "90b28dbcd11e3d3a6f253adb1ddaa33f30040a08c71bb3a86242372ea9b6170e"
+   },
+   "nameEN": "right third metatarsal bone",
+   "nameJA": "右第3中足骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3355",
+     "triangleStart": 0,
+     "triangleCount": 620
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 381,
+    "triangleCount": 620,
+    "vertexByteOffset": 977352,
+    "indexByteOffset": 981924
+   },
+   "display": {
+    "vertexCount": 381,
+    "triangleCount": 620,
+    "vertexByteOffset": 977352,
+    "indexByteOffset": 981924
+   },
+   "boundsMM": {
+    "min": [
+     -133.6,
+     -180.86,
+     -66.38
+    ],
+    "max": [
+     -98.32,
+     -118.36,
+     -23.67
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24513",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3357"
+   ],
+   "sourceSHA256": {
+    "FJ3357": "a5fd57a36b7525de383809bbbb37ff6a56a08ed0fb25af1684085418cc6e8202"
+   },
+   "nameEN": "right fourth metatarsal bone",
+   "nameJA": "右第4中足骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3357",
+     "triangleStart": 0,
+     "triangleCount": 554
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 333,
+    "triangleCount": 554,
+    "vertexByteOffset": 989364,
+    "indexByteOffset": 993360
+   },
+   "display": {
+    "vertexCount": 333,
+    "triangleCount": 554,
+    "vertexByteOffset": 989364,
+    "indexByteOffset": 993360
+   },
+   "boundsMM": {
+    "min": [
+     -142.67,
+     -169.68,
+     -67.34
+    ],
+    "max": [
+     -101.87,
+     -106.98,
+     -31.96
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24515",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3359"
+   ],
+   "sourceSHA256": {
+    "FJ3359": "cc75b866a2d5ac0317eb3a1d64cef41a65231fab975613d108a4fcdcbc2c58b1"
+   },
+   "nameEN": "right fifth metatarsal bone",
+   "nameJA": "右第5中足骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3359",
+     "triangleStart": 0,
+     "triangleCount": 670
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 371,
+    "triangleCount": 670,
+    "vertexByteOffset": 1000008,
+    "indexByteOffset": 1004460
+   },
+   "display": {
+    "vertexCount": 371,
+    "triangleCount": 670,
+    "vertexByteOffset": 1000008,
+    "indexByteOffset": 1004460
+   },
+   "boundsMM": {
+    "min": [
+     -152.33,
+     -155.08,
+     -69.82
+    ],
+    "max": [
+     -106.46,
+     -89.38,
+     -39.88
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24521",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3377"
+   ],
+   "sourceSHA256": {
+    "FJ3377": "7ae757be0a8a55129816045c2e92b32576e2c96fe3b047f7841807092b5bf8f4"
+   },
+   "nameEN": "right medial cuneiform bone",
+   "nameJA": "右内側楔状骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3377",
+     "triangleStart": 0,
+     "triangleCount": 838
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 553,
+    "triangleCount": 838,
+    "vertexByteOffset": 1012500,
+    "indexByteOffset": 1019136
+   },
+   "display": {
+    "vertexCount": 553,
+    "triangleCount": 838,
+    "vertexByteOffset": 1012500,
+    "indexByteOffset": 1019136
+   },
+   "boundsMM": {
+    "min": [
+     -94.13,
+     -140.51,
+     -45.27
+    ],
+    "max": [
+     -66.0,
+     -111.98,
+     -14.23
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24523",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3370"
+   ],
+   "sourceSHA256": {
+    "FJ3370": "3501e34aec7f81bd12b237c9bdccf2c8185d05895637427a92b210edc8423c33"
+   },
+   "nameEN": "right intermediate cuneiform bone",
+   "nameJA": "右中間楔状骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3370",
+     "triangleStart": 0,
+     "triangleCount": 430
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 278,
+    "triangleCount": 430,
+    "vertexByteOffset": 1029192,
+    "indexByteOffset": 1032528
+   },
+   "display": {
+    "vertexCount": 278,
+    "triangleCount": 430,
+    "vertexByteOffset": 1029192,
+    "indexByteOffset": 1032528
+   },
+   "boundsMM": {
+    "min": [
+     -102.01,
+     -130.53,
+     -34.44
+    ],
+    "max": [
+     -81.86,
+     -109.58,
+     -11.39
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24525",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3373"
+   ],
+   "sourceSHA256": {
+    "FJ3373": "628c8da7294f477a1c8c50d6445159bbff0ecda91d35dde48f780eec9eb9657c"
+   },
+   "nameEN": "right lateral cuneiform bone",
+   "nameJA": "右外側楔状骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3373",
+     "triangleStart": 0,
+     "triangleCount": 600
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 380,
+    "triangleCount": 600,
+    "vertexByteOffset": 1037688,
+    "indexByteOffset": 1042248
+   },
+   "display": {
+    "vertexCount": 380,
+    "triangleCount": 600,
+    "vertexByteOffset": 1037688,
+    "indexByteOffset": 1042248
+   },
+   "boundsMM": {
+    "min": [
+     -112.87,
+     -125.23,
+     -40.56
+    ],
+    "max": [
+     -87.2,
+     -100.84,
+     -14.86
+    ]
+   }
+  },
+  {
+   "structureID": "fma-24528",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3364"
+   ],
+   "sourceSHA256": {
+    "FJ3364": "d5ac55e9aa466b0e14d8d7760f7ef2a6edb0d95cfea56205557f647c451a8079"
+   },
+   "nameEN": "right cuboid bone",
+   "nameJA": "右立方骨",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3364",
+     "triangleStart": 0,
+     "triangleCount": 822
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 488,
+    "triangleCount": 822,
+    "vertexByteOffset": 1049448,
+    "indexByteOffset": 1055304
+   },
+   "display": {
+    "vertexCount": 488,
+    "triangleCount": 822,
+    "vertexByteOffset": 1049448,
+    "indexByteOffset": 1055304
+   },
+   "boundsMM": {
+    "min": [
+     -115.08,
+     -116.77,
+     -51.12
+    ],
+    "max": [
+     -82.37,
+     -83.73,
+     -22.09
+    ]
+   }
+  },
+  {
+   "structureID": "fma-258847",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1405"
+   ],
+   "sourceSHA256": {
+    "FJ1405": "64696f68cd961e4dfb7809ab9899a6777e994ea3bf696213da7a0ac1a507bed9"
+   },
+   "nameEN": "right calcaneal tendon",
+   "nameJA": "右踵骨腱",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "tendon",
+   "tissueJA": "腱・靭帯",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA21496",
+    "isAAncestorName": "ligament organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1405",
+     "triangleStart": 0,
+     "triangleCount": 1442
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1937,
+    "triangleCount": 1442,
+    "vertexByteOffset": 1065168,
+    "indexByteOffset": 1088412
+   },
+   "display": {
+    "vertexCount": 1937,
+    "triangleCount": 1442,
+    "vertexByteOffset": 1065168,
+    "indexByteOffset": 1088412
+   },
+   "boundsMM": {
+    "min": [
+     -97.71,
+     -55.28,
+     -56.15
+    ],
+    "max": [
+     -40.82,
+     -24.66,
+     157.82
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32634",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3319"
+   ],
+   "sourceSHA256": {
+    "FJ3319": "f8f7d8f026953233fd9412b80ba897fdd329a48108cbfd11578b56dcf9edcc1e"
+   },
+   "nameEN": "proximal phalanx of right second toe",
+   "nameJA": "右第2趾の基節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3319",
+     "triangleStart": 0,
+     "triangleCount": 392
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 225,
+    "triangleCount": 392,
+    "vertexByteOffset": 1105716,
+    "indexByteOffset": 1108416
+   },
+   "display": {
+    "vertexCount": 225,
+    "triangleCount": 392,
+    "vertexByteOffset": 1105716,
+    "indexByteOffset": 1108416
+   },
+   "boundsMM": {
+    "min": [
+     -133.56,
+     -211.68,
+     -66.87
+    ],
+    "max": [
+     -111.35,
+     -183.55,
+     -54.55
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32636",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3320"
+   ],
+   "sourceSHA256": {
+    "FJ3320": "49b6fc5fe03ba23422e852d1fcd419b94bafbdf69fd20552eca0620e1ed62e6e"
+   },
+   "nameEN": "proximal phalanx of right third toe",
+   "nameJA": "右第3趾の基節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3320",
+     "triangleStart": 0,
+     "triangleCount": 398
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 264,
+    "triangleCount": 398,
+    "vertexByteOffset": 1113120,
+    "indexByteOffset": 1116288
+   },
+   "display": {
+    "vertexCount": 264,
+    "triangleCount": 398,
+    "vertexByteOffset": 1113120,
+    "indexByteOffset": 1116288
+   },
+   "boundsMM": {
+    "min": [
+     -145.9,
+     -202.84,
+     -67.64
+    ],
+    "max": [
+     -125.08,
+     -174.44,
+     -56.2
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32638",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3321"
+   ],
+   "sourceSHA256": {
+    "FJ3321": "87949e88d498df13a376db05c0b094bae55ade09d5dec4ebd1557a5022d4f8ea"
+   },
+   "nameEN": "proximal phalanx of right fourth toe",
+   "nameJA": "右第4趾の基節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3321",
+     "triangleStart": 0,
+     "triangleCount": 418
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 244,
+    "triangleCount": 418,
+    "vertexByteOffset": 1121064,
+    "indexByteOffset": 1123992
+   },
+   "display": {
+    "vertexCount": 244,
+    "triangleCount": 418,
+    "vertexByteOffset": 1121064,
+    "indexByteOffset": 1123992
+   },
+   "boundsMM": {
+    "min": [
+     -155.93,
+     -188.43,
+     -69.74
+    ],
+    "max": [
+     -134.34,
+     -164.38,
+     -56.5
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32640",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3324"
+   ],
+   "sourceSHA256": {
+    "FJ3324": "deeabcf2bf83d7b9f77acf1c1634650805d467188f05505a6898aa3cbbdcea2b"
+   },
+   "nameEN": "proximal phalanx of right little toe",
+   "nameJA": "右第5趾の基節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3324",
+     "triangleStart": 0,
+     "triangleCount": 386
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 228,
+    "triangleCount": 386,
+    "vertexByteOffset": 1129008,
+    "indexByteOffset": 1131744
+   },
+   "display": {
+    "vertexCount": 228,
+    "triangleCount": 386,
+    "vertexByteOffset": 1129008,
+    "indexByteOffset": 1131744
+   },
+   "boundsMM": {
+    "min": [
+     -164.84,
+     -174.08,
+     -69.89
+    ],
+    "max": [
+     -142.88,
+     -148.71,
+     -60.05
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32642",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3300"
+   ],
+   "sourceSHA256": {
+    "FJ3300": "505ff6d5185c0cec018be5a18206a2ccbcc8822f09b9282b9ad2586716d3a3d9"
+   },
+   "nameEN": "middle phalanx of right second toe",
+   "nameJA": "右第2趾の中節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3300",
+     "triangleStart": 0,
+     "triangleCount": 258
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 189,
+    "triangleCount": 258,
+    "vertexByteOffset": 1136376,
+    "indexByteOffset": 1138644
+   },
+   "display": {
+    "vertexCount": 189,
+    "triangleCount": 258,
+    "vertexByteOffset": 1136376,
+    "indexByteOffset": 1138644
+   },
+   "boundsMM": {
+    "min": [
+     -139.36,
+     -224.69,
+     -68.01
+    ],
+    "max": [
+     -125.24,
+     -207.65,
+     -59.4
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32644",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3301"
+   ],
+   "sourceSHA256": {
+    "FJ3301": "1da31f6465a4767ab9dc18df433e5e0df0da4e9578d2864b02e5a71e785b5d8c"
+   },
+   "nameEN": "middle phalanx of right third toe",
+   "nameJA": "右第3趾の中節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3301",
+     "triangleStart": 0,
+     "triangleCount": 292
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 190,
+    "triangleCount": 292,
+    "vertexByteOffset": 1141740,
+    "indexByteOffset": 1144020
+   },
+   "display": {
+    "vertexCount": 190,
+    "triangleCount": 292,
+    "vertexByteOffset": 1141740,
+    "indexByteOffset": 1144020
+   },
+   "boundsMM": {
+    "min": [
+     -151.73,
+     -215.75,
+     -68.83
+    ],
+    "max": [
+     -138.89,
+     -198.87,
+     -60.91
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32646",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3302"
+   ],
+   "sourceSHA256": {
+    "FJ3302": "dd69a8df55e8ff34f55fe2b906507aac2659be0d2784833b6a0c2046258929e3"
+   },
+   "nameEN": "middle phalanx of right fourth toe",
+   "nameJA": "右第4趾の中節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3302",
+     "triangleStart": 0,
+     "triangleCount": 342
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 216,
+    "triangleCount": 342,
+    "vertexByteOffset": 1147524,
+    "indexByteOffset": 1150116
+   },
+   "display": {
+    "vertexCount": 216,
+    "triangleCount": 342,
+    "vertexByteOffset": 1147524,
+    "indexByteOffset": 1150116
+   },
+   "boundsMM": {
+    "min": [
+     -161.34,
+     -198.81,
+     -69.89
+    ],
+    "max": [
+     -149.07,
+     -185.44,
+     -61.94
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32650",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3192"
+   ],
+   "sourceSHA256": {
+    "FJ3192": "aa15fa88eb0a4643efca0763a8088091f970ae510003dcc78c63e9a3dece5b03"
+   },
+   "nameEN": "distal phalanx of right big toe",
+   "nameJA": "右母趾の末節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3192",
+     "triangleStart": 0,
+     "triangleCount": 404
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 271,
+    "triangleCount": 404,
+    "vertexByteOffset": 1154220,
+    "indexByteOffset": 1157472
+   },
+   "display": {
+    "vertexCount": 271,
+    "triangleCount": 404,
+    "vertexByteOffset": 1154220,
+    "indexByteOffset": 1157472
+   },
+   "boundsMM": {
+    "min": [
+     -125.12,
+     -236.04,
+     -69.9
+    ],
+    "max": [
+     -102.4,
+     -210.78,
+     -59.01
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32652",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3189"
+   ],
+   "sourceSHA256": {
+    "FJ3189": "82657ea63694cff41a774da0ad28110e80ea4951e0ddaafcb2e2646275a22702"
+   },
+   "nameEN": "distal phalanx of right second toe",
+   "nameJA": "右第2趾の末節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3189",
+     "triangleStart": 0,
+     "triangleCount": 196
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 168,
+    "triangleCount": 196,
+    "vertexByteOffset": 1162320,
+    "indexByteOffset": 1164336
+   },
+   "display": {
+    "vertexCount": 168,
+    "triangleCount": 196,
+    "vertexByteOffset": 1162320,
+    "indexByteOffset": 1164336
+   },
+   "boundsMM": {
+    "min": [
+     -143.35,
+     -234.1,
+     -70.29
+    ],
+    "max": [
+     -132.35,
+     -221.01,
+     -63.05
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32654",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3190"
+   ],
+   "sourceSHA256": {
+    "FJ3190": "b31499b63bc1798909b2c8cec77b7ebbb422cf2e0f715381601aa7c136b32aa9"
+   },
+   "nameEN": "distal phalanx of right third toe",
+   "nameJA": "右第3趾の末節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3190",
+     "triangleStart": 0,
+     "triangleCount": 258
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 161,
+    "triangleCount": 258,
+    "vertexByteOffset": 1166688,
+    "indexByteOffset": 1168620
+   },
+   "display": {
+    "vertexCount": 161,
+    "triangleCount": 258,
+    "vertexByteOffset": 1166688,
+    "indexByteOffset": 1168620
+   },
+   "boundsMM": {
+    "min": [
+     -154.83,
+     -223.67,
+     -70.2
+    ],
+    "max": [
+     -145.89,
+     -212.26,
+     -64.39
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32656",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3191"
+   ],
+   "sourceSHA256": {
+    "FJ3191": "24a38431aa67546c25d938f7c5a572fb1206ffcf6bb6a14281c0322fc3d03bac"
+   },
+   "nameEN": "distal phalanx of right fourth toe",
+   "nameJA": "右第4趾の末節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3191",
+     "triangleStart": 0,
+     "triangleCount": 240
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 142,
+    "triangleCount": 240,
+    "vertexByteOffset": 1171716,
+    "indexByteOffset": 1173420
+   },
+   "display": {
+    "vertexCount": 142,
+    "triangleCount": 240,
+    "vertexByteOffset": 1171716,
+    "indexByteOffset": 1173420
+   },
+   "boundsMM": {
+    "min": [
+     -164.13,
+     -206.54,
+     -70.39
+    ],
+    "max": [
+     -155.33,
+     -195.37,
+     -63.4
+    ]
+   }
+  },
+  {
+   "structureID": "fma-32658",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3195"
+   ],
+   "sourceSHA256": {
+    "FJ3195": "8053dcba2724d596cd66546934df05d04e5019b3b95ed6ec46795dff1b9abfde"
+   },
+   "nameEN": "distal phalanx of right little toe",
+   "nameJA": "右第5趾の末節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3195",
+     "triangleStart": 0,
+     "triangleCount": 210
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 178,
+    "triangleCount": 210,
+    "vertexByteOffset": 1176300,
+    "indexByteOffset": 1178436
+   },
+   "display": {
+    "vertexCount": 178,
+    "triangleCount": 210,
+    "vertexByteOffset": 1176300,
+    "indexByteOffset": 1178436
+   },
+   "boundsMM": {
+    "min": [
+     -169.33,
+     -186.58,
+     -70.35
+    ],
+    "max": [
+     -161.17,
+     -176.2,
+     -65.14
+    ]
+   }
+  },
+  {
+   "structureID": "fma-35192",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1392"
+   ],
+   "sourceSHA256": {
+    "FJ1392": "5e096412b0b74f19d32080170b9cd6598d62bf9ba5add6bd2adf41b487f17d8f"
+   },
+   "nameEN": "interosseous membrane of right leg",
+   "nameJA": "右下腿骨間膜",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "fascia",
+   "tissueJA": "膜",
+   "geometryKind": "sheet",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA7145",
+    "isAAncestorName": "membrane organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1392",
+     "triangleStart": 0,
+     "triangleCount": 1240
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1320,
+    "triangleCount": 1240,
+    "vertexByteOffset": 1180956,
+    "indexByteOffset": 1196796
+   },
+   "display": {
+    "vertexCount": 1320,
+    "triangleCount": 1240,
+    "vertexByteOffset": 1180956,
+    "indexByteOffset": 1196796
+   },
+   "boundsMM": {
+    "min": [
+     -103.68,
+     -86.89,
+     17.85
+    ],
+    "max": [
+     -85.02,
+     -62.98,
+     336.4
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37459",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1400"
+   ],
+   "sourceSHA256": {
+    "FJ1400": "e09959b4180b40e4272430e9cd7bd1fbfce954cd9c39236a3acca1a4fc495553"
+   },
+   "nameEN": "right abductor hallucis",
+   "nameJA": "右母趾外転筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1400",
+     "triangleStart": 0,
+     "triangleCount": 554
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 628,
+    "triangleCount": 554,
+    "vertexByteOffset": 1211676,
+    "indexByteOffset": 1219212
+   },
+   "display": {
+    "vertexCount": 628,
+    "triangleCount": 554,
+    "vertexByteOffset": 1211676,
+    "indexByteOffset": 1219212
+   },
+   "boundsMM": {
+    "min": [
+     -89.03,
+     -193.43,
+     -65.68
+    ],
+    "max": [
+     -53.99,
+     -57.2,
+     -39.65
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37461",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1413"
+   ],
+   "sourceSHA256": {
+    "FJ1413": "4910cc83a0e1558971c95ce4b73a4845e3ab63a19cd3e92769aaf46f0bd41333"
+   },
+   "nameEN": "right flexor digitorum brevis",
+   "nameJA": "右短趾屈筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1413",
+     "triangleStart": 0,
+     "triangleCount": 1254
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1662,
+    "triangleCount": 1254,
+    "vertexByteOffset": 1225860,
+    "indexByteOffset": 1245804
+   },
+   "display": {
+    "vertexCount": 1662,
+    "triangleCount": 1254,
+    "vertexByteOffset": 1225860,
+    "indexByteOffset": 1245804
+   },
+   "boundsMM": {
+    "min": [
+     -164.33,
+     -218.19,
+     -72.8
+    ],
+    "max": [
+     -58.6,
+     -45.63,
+     -53.93
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37463",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1390"
+   ],
+   "sourceSHA256": {
+    "FJ1390": "3053f68fa151832744775c9aa012e13ef575657ffc2638fcd466e49defcc86ad"
+   },
+   "nameEN": "abductor digiti minimi of right foot",
+   "nameJA": "右小趾外転筋",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1390",
+     "triangleStart": 0,
+     "triangleCount": 796
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1123,
+    "triangleCount": 796,
+    "vertexByteOffset": 1260852,
+    "indexByteOffset": 1274328
+   },
+   "display": {
+    "vertexCount": 1123,
+    "triangleCount": 796,
+    "vertexByteOffset": 1260852,
+    "indexByteOffset": 1274328
+   },
+   "boundsMM": {
+    "min": [
+     -154.6,
+     -152.8,
+     -69.71
+    ],
+    "max": [
+     -61.45,
+     -43.73,
+     -53.76
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37465",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1412"
+   ],
+   "sourceSHA256": {
+    "FJ1412": "861d6da24530c840934d94591e7f769d1b3298adb32ba7bb0ecbb78963cf6657"
+   },
+   "nameEN": "right flexor accessorius",
+   "nameJA": "右足底方形筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1412",
+     "triangleStart": 0,
+     "triangleCount": 576
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 555,
+    "triangleCount": 576,
+    "vertexByteOffset": 1283880,
+    "indexByteOffset": 1290540
+   },
+   "display": {
+    "vertexCount": 555,
+    "triangleCount": 576,
+    "vertexByteOffset": 1283880,
+    "indexByteOffset": 1290540
+   },
+   "boundsMM": {
+    "min": [
+     -109.16,
+     -118.94,
+     -62.44
+    ],
+    "max": [
+     -60.06,
+     -50.26,
+     -46.44
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37471",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1391"
+   ],
+   "sourceSHA256": {
+    "FJ1391": "82b364ba67142432c00427d87596e82fafa4524929273e20a75aa6062f553d52"
+   },
+   "nameEN": "flexor digiti minimi brevis of right foot",
+   "nameJA": "右短小趾屈筋",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1391",
+     "triangleStart": 0,
+     "triangleCount": 572
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 671,
+    "triangleCount": 572,
+    "vertexByteOffset": 1297452,
+    "indexByteOffset": 1305504
+   },
+   "display": {
+    "vertexCount": 671,
+    "triangleCount": 572,
+    "vertexByteOffset": 1297452,
+    "indexByteOffset": 1305504
+   },
+   "boundsMM": {
+    "min": [
+     -155.76,
+     -159.95,
+     -71.05
+    ],
+    "max": [
+     -109.22,
+     -98.19,
+     -53.25
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37483",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1389"
+   ],
+   "sourceSHA256": {
+    "FJ1389": "86b7a17497e4efde3030ec8e542178caba1c875a7af62d491ef8c89e42528444"
+   },
+   "nameEN": "fourth lumbrical of right foot",
+   "nameJA": "右第4虫様筋（足）",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1389",
+     "triangleStart": 0,
+     "triangleCount": 276
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 364,
+    "triangleCount": 276,
+    "vertexByteOffset": 1312368,
+    "indexByteOffset": 1316736
+   },
+   "display": {
+    "vertexCount": 364,
+    "triangleCount": 276,
+    "vertexByteOffset": 1312368,
+    "indexByteOffset": 1316736
+   },
+   "boundsMM": {
+    "min": [
+     -145.77,
+     -158.21,
+     -67.81
+    ],
+    "max": [
+     -99.75,
+     -117.54,
+     -53.73
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37485",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1387"
+   ],
+   "sourceSHA256": {
+    "FJ1387": "11b4051e92be3f915e1ca7be08be43f1d8fc360d391903e6b0a83cda69b0a00f"
+   },
+   "nameEN": "third lumbrical of right foot",
+   "nameJA": "右第3虫様筋（足）",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1387",
+     "triangleStart": 0,
+     "triangleCount": 304
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 457,
+    "triangleCount": 304,
+    "vertexByteOffset": 1320048,
+    "indexByteOffset": 1325532
+   },
+   "display": {
+    "vertexCount": 457,
+    "triangleCount": 304,
+    "vertexByteOffset": 1320048,
+    "indexByteOffset": 1325532
+   },
+   "boundsMM": {
+    "min": [
+     -137.81,
+     -173.33,
+     -68.04
+    ],
+    "max": [
+     -94.02,
+     -118.87,
+     -53.82
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37717",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1383"
+   ],
+   "sourceSHA256": {
+    "FJ1383": "d7bce4728ada3797b2ada290797ee98aeaf1d43d0279d83401c9d54ff72add3f"
+   },
+   "nameEN": "first lumbrical of right foot",
+   "nameJA": "右第1虫様筋（足）",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1383",
+     "triangleStart": 0,
+     "triangleCount": 474
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 676,
+    "triangleCount": 474,
+    "vertexByteOffset": 1329180,
+    "indexByteOffset": 1337292
+   },
+   "display": {
+    "vertexCount": 676,
+    "triangleCount": 474,
+    "vertexByteOffset": 1329180,
+    "indexByteOffset": 1337292
+   },
+   "boundsMM": {
+    "min": [
+     -113.09,
+     -191.44,
+     -67.07
+    ],
+    "max": [
+     -77.69,
+     -106.13,
+     -47.43
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37719",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1385"
+   ],
+   "sourceSHA256": {
+    "FJ1385": "76ad80b70d292c181e8947d623ddee8f373a20813e4d0fc8842c9b29800234a6"
+   },
+   "nameEN": "second lumbrical of right foot",
+   "nameJA": "右第2虫様筋（足）",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1385",
+     "triangleStart": 0,
+     "triangleCount": 194
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 208,
+    "triangleCount": 194,
+    "vertexByteOffset": 1342980,
+    "indexByteOffset": 1345476
+   },
+   "display": {
+    "vertexCount": 208,
+    "triangleCount": 194,
+    "vertexByteOffset": 1342980,
+    "indexByteOffset": 1345476
+   },
+   "boundsMM": {
+    "min": [
+     -129.19,
+     -184.4,
+     -67.59
+    ],
+    "max": [
+     -88.53,
+     -121.78,
+     -53.43
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37741",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1388"
+   ],
+   "sourceSHA256": {
+    "FJ1388": "9b38a442bc6c67ecf339aa16a98f0c1aa3b83ec0f664cd6a443eed3ce381b464"
+   },
+   "nameEN": "third plantar interosseous of right foot",
+   "nameJA": "右第3底側骨間筋",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1388",
+     "triangleStart": 0,
+     "triangleCount": 584
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 776,
+    "triangleCount": 584,
+    "vertexByteOffset": 1347804,
+    "indexByteOffset": 1357116
+   },
+   "display": {
+    "vertexCount": 776,
+    "triangleCount": 584,
+    "vertexByteOffset": 1347804,
+    "indexByteOffset": 1357116
+   },
+   "boundsMM": {
+    "min": [
+     -153.82,
+     -159.49,
+     -64.46
+    ],
+    "max": [
+     -113.55,
+     -115.48,
+     -50.32
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37743",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1386"
+   ],
+   "sourceSHA256": {
+    "FJ1386": "aa653c971e6d50e27f0b0aa90e5a6bdf453038bc4c63c51395425d4e0f4bfa26"
+   },
+   "nameEN": "second plantar interosseous of right foot",
+   "nameJA": "右第2底側骨間筋",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1386",
+     "triangleStart": 0,
+     "triangleCount": 380
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 366,
+    "triangleCount": 380,
+    "vertexByteOffset": 1364124,
+    "indexByteOffset": 1368516
+   },
+   "display": {
+    "vertexCount": 366,
+    "triangleCount": 380,
+    "vertexByteOffset": 1364124,
+    "indexByteOffset": 1368516
+   },
+   "boundsMM": {
+    "min": [
+     -138.43,
+     -173.39,
+     -62.31
+    ],
+    "max": [
+     -111.08,
+     -126.56,
+     -42.01
+    ]
+   }
+  },
+  {
+   "structureID": "fma-37745",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1384"
+   ],
+   "sourceSHA256": {
+    "FJ1384": "76db533b5ef8f3d4a85d142e0e5f7297c8996d0a75efcc4c5124d7643857e3a5"
+   },
+   "nameEN": "first plantar interosseous of right foot",
+   "nameJA": "右第1底側骨間筋",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1384",
+     "triangleStart": 0,
+     "triangleCount": 410
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 392,
+    "triangleCount": 410,
+    "vertexByteOffset": 1373076,
+    "indexByteOffset": 1377780
+   },
+   "display": {
+    "vertexCount": 392,
+    "triangleCount": 410,
+    "vertexByteOffset": 1373076,
+    "indexByteOffset": 1377780
+   },
+   "boundsMM": {
+    "min": [
+     -131.75,
+     -183.14,
+     -62.7
+    ],
+    "max": [
+     -104.79,
+     -133.6,
+     -39.14
+    ]
+   }
+  },
+  {
+   "structureID": "fma-38928",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1433"
+   ],
+   "sourceSHA256": {
+    "FJ1433": "a5f75907d784dd2a44d7efa96cb31009aba2afe43465336b105561751b19f8ef"
+   },
+   "nameEN": "right rectus femoris",
+   "nameJA": "右大腿直筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA10474",
+    "isAAncestorName": "zone of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1433",
+     "triangleStart": 0,
+     "triangleCount": 1250
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 910,
+    "triangleCount": 1250,
+    "vertexByteOffset": 1382700,
+    "indexByteOffset": 1393620
+   },
+   "display": {
+    "vertexCount": 910,
+    "triangleCount": 1250,
+    "vertexByteOffset": 1382700,
+    "indexByteOffset": 1393620
+   },
+   "boundsMM": {
+    "min": [
+     -154.45,
+     -152.47,
+     314.71
+    ],
+    "max": [
+     -63.01,
+     -83.9,
+     871.1
+    ]
+   }
+  },
+  {
+   "structureID": "fma-38930",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1442"
+   ],
+   "sourceSHA256": {
+    "FJ1442": "f67be78d7d0ddc6e78c0683ce4bd5be7492e4137f8661bc54039cbf535a88880"
+   },
+   "nameEN": "right vastus lateralis",
+   "nameJA": "右外側広筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA10474",
+    "isAAncestorName": "zone of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1442",
+     "triangleStart": 0,
+     "triangleCount": 1470
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1091,
+    "triangleCount": 1470,
+    "vertexByteOffset": 1408620,
+    "indexByteOffset": 1421712
+   },
+   "display": {
+    "vertexCount": 1091,
+    "triangleCount": 1470,
+    "vertexByteOffset": 1408620,
+    "indexByteOffset": 1421712
+   },
+   "boundsMM": {
+    "min": [
+     -159.63,
+     -137.05,
+     317.93
+    ],
+    "max": [
+     -84.06,
+     -57.5,
+     787.96
+    ]
+   }
+  },
+  {
+   "structureID": "fma-38932",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1443"
+   ],
+   "sourceSHA256": {
+    "FJ1443": "5bdb79f52849241e20ff2280332f20efd38f1b4bda1fb1337e10a5c3e466002b"
+   },
+   "nameEN": "right vastus medialis",
+   "nameJA": "右内側広筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA10474",
+    "isAAncestorName": "zone of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1443",
+     "triangleStart": 0,
+     "triangleCount": 1000
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 784,
+    "triangleCount": 1000,
+    "vertexByteOffset": 1439352,
+    "indexByteOffset": 1448760
+   },
+   "display": {
+    "vertexCount": 784,
+    "triangleCount": 1000,
+    "vertexByteOffset": 1439352,
+    "indexByteOffset": 1448760
+   },
+   "boundsMM": {
+    "min": [
+     -105.6,
+     -146.9,
+     340.55
+    ],
+    "max": [
+     -34.94,
+     -89.13,
+     738.18
+    ]
+   }
+  },
+  {
+   "structureID": "fma-38934",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1441"
+   ],
+   "sourceSHA256": {
+    "FJ1441": "c609da3e64f0fc6c295b66b575503e61cacc8bfd9a5e5ec9b79e4eb476da5bab"
+   },
+   "nameEN": "right vastus intermedius",
+   "nameJA": "右中間広筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA10474",
+    "isAAncestorName": "zone of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1441",
+     "triangleStart": 0,
+     "triangleCount": 936
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 840,
+    "triangleCount": 936,
+    "vertexByteOffset": 1460760,
+    "indexByteOffset": 1470840
+   },
+   "display": {
+    "vertexCount": 840,
+    "triangleCount": 936,
+    "vertexByteOffset": 1460760,
+    "indexByteOffset": 1470840
+   },
+   "boundsMM": {
+    "min": [
+     -132.89,
+     -135.14,
+     342.49
+    ],
+    "max": [
+     -76.21,
+     -76.26,
+     769.74
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43253",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3310"
+   ],
+   "sourceSHA256": {
+    "FJ3310": "bb72eb8ed4cedf8ad2ab9a0ee2de9c80232ab6bd0e8840259beb59b8bac3bd07"
+   },
+   "nameEN": "proximal phalanx of right big toe",
+   "nameJA": "右母趾の基節骨",
+   "nameJAStatus": "rule_built_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3310",
+     "triangleStart": 0,
+     "triangleCount": 468
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 272,
+    "triangleCount": 468,
+    "vertexByteOffset": 1482072,
+    "indexByteOffset": 1485336
+   },
+   "display": {
+    "vertexCount": 272,
+    "triangleCount": 468,
+    "vertexByteOffset": 1482072,
+    "indexByteOffset": 1485336
+   },
+   "boundsMM": {
+    "min": [
+     -117.2,
+     -219.29,
+     -68.64
+    ],
+    "max": [
+     -86.66,
+     -186.07,
+     -51.41
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43883",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1421"
+   ],
+   "sourceSHA256": {
+    "FJ1421": "82d12d8359e66303a7e5a21c2b9b24b26d33b8bbeab55f8f97c87881e25e5fa7"
+   },
+   "nameEN": "right gracilis",
+   "nameJA": "右薄筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1421",
+     "triangleStart": 0,
+     "triangleCount": 696
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 657,
+    "triangleCount": 696,
+    "vertexByteOffset": 1490952,
+    "indexByteOffset": 1498836
+   },
+   "display": {
+    "vertexCount": 657,
+    "triangleCount": 696,
+    "vertexByteOffset": 1490952,
+    "indexByteOffset": 1498836
+   },
+   "boundsMM": {
+    "min": [
+     -70.42,
+     -132.49,
+     283.28
+    ],
+    "max": [
+     -12.1,
+     -65.35,
+     797.43
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43886",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1404"
+   ],
+   "sourceSHA256": {
+    "FJ1404": "04351a6f38fcadfe953f5e4bc7ab2c0bf568363bfc5f7985bfa51ea24bb85ee2"
+   },
+   "nameEN": "right adductor minimus",
+   "nameJA": "右小内転筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1404",
+     "triangleStart": 0,
+     "triangleCount": 794
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 825,
+    "triangleCount": 794,
+    "vertexByteOffset": 1507188,
+    "indexByteOffset": 1517088
+   },
+   "display": {
+    "vertexCount": 825,
+    "triangleCount": 794,
+    "vertexByteOffset": 1507188,
+    "indexByteOffset": 1517088
+   },
+   "boundsMM": {
+    "min": [
+     -101.26,
+     -115.57,
+     664.73
+    ],
+    "max": [
+     -15.84,
+     -70.47,
+     786.03
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43890",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2152"
+   ],
+   "sourceSHA256": {
+    "FJ2152": "73b7e6d3d0a244e966419c8f8b7a6213efd41bb39866f0f88de25ff8752c37d4"
+   },
+   "nameEN": "right inferior medial genicular artery",
+   "nameJA": "右内側下膝動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2152",
+     "triangleStart": 0,
+     "triangleCount": 784
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 394,
+    "triangleCount": 784,
+    "vertexByteOffset": 1526616,
+    "indexByteOffset": 1531344
+   },
+   "display": {
+    "vertexCount": 394,
+    "triangleCount": 784,
+    "vertexByteOffset": 1526616,
+    "indexByteOffset": 1531344
+   },
+   "boundsMM": {
+    "min": [
+     -81.54,
+     -106.59,
+     334.09
+    ],
+    "max": [
+     -44.66,
+     -59.28,
+     352.41
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43892",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2150"
+   ],
+   "sourceSHA256": {
+    "FJ2150": "7a2e9fc70cca1ac7fe5a94fb48a2e105710e7f89fc63f18d7f492dcba961401e"
+   },
+   "nameEN": "right inferior lateral genicular artery",
+   "nameJA": "右外側下膝動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2150",
+     "triangleStart": 0,
+     "triangleCount": 776
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 391,
+    "triangleCount": 776,
+    "vertexByteOffset": 1540752,
+    "indexByteOffset": 1545444
+   },
+   "display": {
+    "vertexCount": 391,
+    "triangleCount": 776,
+    "vertexByteOffset": 1540752,
+    "indexByteOffset": 1545444
+   },
+   "boundsMM": {
+    "min": [
+     -115.94,
+     -101.55,
+     340.4
+    ],
+    "max": [
+     -79.44,
+     -53.83,
+     382.12
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43896",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2130"
+   ],
+   "sourceSHA256": {
+    "FJ2130": "56de59319a67eb9a3fbc9815d9dc66f371b3f116b211c2b03abfbb84ae21568c"
+   },
+   "nameEN": "right anterior tibial artery",
+   "nameJA": "右前脛骨動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2130",
+     "triangleStart": 0,
+     "triangleCount": 3812
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1908,
+    "triangleCount": 3812,
+    "vertexByteOffset": 1554756,
+    "indexByteOffset": 1577652
+   },
+   "display": {
+    "vertexCount": 1908,
+    "triangleCount": 3812,
+    "vertexByteOffset": 1554756,
+    "indexByteOffset": 1577652
+   },
+   "boundsMM": {
+    "min": [
+     -105.54,
+     -98.07,
+     4.32
+    ],
+    "max": [
+     -68.14,
+     -70.11,
+     321.82
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43898",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2172"
+   ],
+   "sourceSHA256": {
+    "FJ2172": "4e82371d5860733555c3b4c096134586128646ad31fb58cdcb6ee97df0849f08"
+   },
+   "nameEN": "right posterior tibial artery",
+   "nameJA": "右後脛骨動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2172",
+     "triangleStart": 0,
+     "triangleCount": 2888
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1466,
+    "triangleCount": 2888,
+    "vertexByteOffset": 1623396,
+    "indexByteOffset": 1640988
+   },
+   "display": {
+    "vertexCount": 1466,
+    "triangleCount": 2888,
+    "vertexByteOffset": 1623396,
+    "indexByteOffset": 1640988
+   },
+   "boundsMM": {
+    "min": [
+     -91.11,
+     -86.78,
+     -41.33
+    ],
+    "max": [
+     -44.5,
+     -50.37,
+     289.77
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43907",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2131"
+   ],
+   "sourceSHA256": {
+    "FJ2131": "23b75315a955162b26d754722f364c75073b52fdd7c4d7c079f94f74aba9ca2d"
+   },
+   "nameEN": "right anterior tibial recurrent artery",
+   "nameJA": "右前脛骨反回動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2131",
+     "triangleStart": 0,
+     "triangleCount": 1332
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 850,
+    "triangleCount": 1332,
+    "vertexByteOffset": 1675644,
+    "indexByteOffset": 1685844
+   },
+   "display": {
+    "vertexCount": 850,
+    "triangleCount": 1332,
+    "vertexByteOffset": 1675644,
+    "indexByteOffset": 1685844
+   },
+   "boundsMM": {
+    "min": [
+     -111.89,
+     -123.61,
+     294.28
+    ],
+    "max": [
+     -50.06,
+     -74.82,
+     413.44
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43916",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2055"
+   ],
+   "sourceSHA256": {
+    "FJ2055": "7b48b7cc6862bea77bd497e456b837e6d99dfc39db267281b3b117924093b618"
+   },
+   "nameEN": "right dorsalis pedis artery",
+   "nameJA": "右足背動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA3711",
+    "isAAncestorName": "segment of artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2055",
+     "triangleStart": 0,
+     "triangleCount": 374
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 189,
+    "triangleCount": 374,
+    "vertexByteOffset": 1701828,
+    "indexByteOffset": 1704096
+   },
+   "display": {
+    "vertexCount": 189,
+    "triangleCount": 374,
+    "vertexByteOffset": 1701828,
+    "indexByteOffset": 1704096
+   },
+   "boundsMM": {
+    "min": [
+     -91.89,
+     -148.45,
+     -23.9
+    ],
+    "max": [
+     -67.78,
+     -88.33,
+     7.96
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43929",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2164"
+   ],
+   "sourceSHA256": {
+    "FJ2164": "85916deabe0b545bfccc268b5455dccb89c5d243e769cd91d55a2cd912d0bedc"
+   },
+   "nameEN": "right medial plantar artery",
+   "nameJA": "右内側足底動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2164",
+     "triangleStart": 0,
+     "triangleCount": 376
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 204,
+    "triangleCount": 376,
+    "vertexByteOffset": 1708584,
+    "indexByteOffset": 1711032
+   },
+   "display": {
+    "vertexCount": 204,
+    "triangleCount": 376,
+    "vertexByteOffset": 1708584,
+    "indexByteOffset": 1711032
+   },
+   "boundsMM": {
+    "min": [
+     -75.39,
+     -126.24,
+     -43.91
+    ],
+    "max": [
+     -66.82,
+     -86.37,
+     -37.09
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43931",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2159"
+   ],
+   "sourceSHA256": {
+    "FJ2159": "e9df02eb728daba8672b6974272c3a070b1d148e330b6be22985494465f387e7"
+   },
+   "nameEN": "right lateral plantar artery",
+   "nameJA": "右外側足底動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2159",
+     "triangleStart": 0,
+     "triangleCount": 282
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 143,
+    "triangleCount": 282,
+    "vertexByteOffset": 1715544,
+    "indexByteOffset": 1717260
+   },
+   "display": {
+    "vertexCount": 143,
+    "triangleCount": 282,
+    "vertexByteOffset": 1715544,
+    "indexByteOffset": 1717260
+   },
+   "boundsMM": {
+    "min": [
+     -113.59,
+     -103.26,
+     -59.83
+    ],
+    "max": [
+     -66.86,
+     -85.6,
+     -39.37
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43937",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2179"
+   ],
+   "sourceSHA256": {
+    "FJ2179": "77f3a27fd0d079e8334f4145d031b308b00e8660b8ad3a2a562fd0f0f632a5c7"
+   },
+   "nameEN": "right superficial medial plantar artery",
+   "nameJA": "右内側足底動脈の浅枝",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA86187",
+    "isAAncestorName": "segment of arterial tree organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2179",
+     "triangleStart": 0,
+     "triangleCount": 204
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 104,
+    "triangleCount": 204,
+    "vertexByteOffset": 1720644,
+    "indexByteOffset": 1721892
+   },
+   "display": {
+    "vertexCount": 104,
+    "triangleCount": 204,
+    "vertexByteOffset": 1720644,
+    "indexByteOffset": 1721892
+   },
+   "boundsMM": {
+    "min": [
+     -83.0,
+     -179.85,
+     -62.82
+    ],
+    "max": [
+     -68.74,
+     -124.51,
+     -42.16
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43940",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2058"
+   ],
+   "sourceSHA256": {
+    "FJ2058": "eb31654836e76ae0d263abd97613043435e204ccd08fc14170a08484a068dbbf"
+   },
+   "nameEN": "branch of lateral plantar artery",
+   "nameJA": "右外側足底動脈の枝",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA86187",
+    "isAAncestorName": "segment of arterial tree organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2058",
+     "triangleStart": 0,
+     "triangleCount": 412
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 218,
+    "triangleCount": 412,
+    "vertexByteOffset": 1724340,
+    "indexByteOffset": 1726956
+   },
+   "display": {
+    "vertexCount": 218,
+    "triangleCount": 412,
+    "vertexByteOffset": 1724340,
+    "indexByteOffset": 1726956
+   },
+   "boundsMM": {
+    "min": [
+     -138.92,
+     -177.78,
+     -63.88
+    ],
+    "max": [
+     -99.74,
+     -147.75,
+     -48.98
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43943",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2169"
+   ],
+   "sourceSHA256": {
+    "FJ2169": "9e02a211ef6b9c06c911892145c75ace55ed48bf8d4ed19eab11f19c3d1301a8"
+   },
+   "nameEN": "right plantar arch",
+   "nameJA": "右深足底動脈弓",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": null,
+    "isAAncestorName": "tissueOverride"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2169",
+     "triangleStart": 0,
+     "triangleCount": 412
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 211,
+    "triangleCount": 412,
+    "vertexByteOffset": 1731900,
+    "indexByteOffset": 1734432
+   },
+   "display": {
+    "vertexCount": 211,
+    "triangleCount": 412,
+    "vertexByteOffset": 1731900,
+    "indexByteOffset": 1734432
+   },
+   "boundsMM": {
+    "min": [
+     -113.6,
+     -130.92,
+     -59.84
+    ],
+    "max": [
+     -68.77,
+     -101.55,
+     -36.8
+    ]
+   }
+  },
+  {
+   "structureID": "fma-43956",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2206"
+   ],
+   "sourceSHA256": {
+    "FJ2206": "68e81bc6d5dd85530e99cc3d397eeb026c73ef5f13fdddef5453cb37d0146403"
+   },
+   "nameEN": "plantar metatarsal artery",
+   "nameJA": "右底側中足動脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2206",
+     "triangleStart": 0,
+     "triangleCount": 596
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 313,
+    "triangleCount": 596,
+    "vertexByteOffset": 1739376,
+    "indexByteOffset": 1743132
+   },
+   "display": {
+    "vertexCount": 313,
+    "triangleCount": 596,
+    "vertexByteOffset": 1739376,
+    "indexByteOffset": 1743132
+   },
+   "boundsMM": {
+    "min": [
+     -132.66,
+     -169.91,
+     -64.38
+    ],
+    "max": [
+     -97.99,
+     -111.56,
+     -36.78
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44249",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1424"
+   ],
+   "sourceSHA256": {
+    "FJ1424": "661b56c07f5a39362806f1c62d10497f42dbe1da37a680da0d4359c0c5079c9c"
+   },
+   "nameEN": "right long plantar ligament",
+   "nameJA": "右長足底靱帯",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "tendon",
+   "tissueJA": "腱・靭帯",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA21496",
+    "isAAncestorName": "ligament organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1424",
+     "triangleStart": 0,
+     "triangleCount": 1260
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1417,
+    "triangleCount": 1260,
+    "vertexByteOffset": 1750284,
+    "indexByteOffset": 1767288
+   },
+   "display": {
+    "vertexCount": 1417,
+    "triangleCount": 1260,
+    "vertexByteOffset": 1750284,
+    "indexByteOffset": 1767288
+   },
+   "boundsMM": {
+    "min": [
+     -117.83,
+     -142.54,
+     -61.04
+    ],
+    "max": [
+     -59.39,
+     -45.59,
+     -36.5
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44328",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2171"
+   ],
+   "sourceSHA256": {
+    "FJ2171": "b54fb1bed98c0159e1c8501d3211d43080a085fb498d5c992015afc49e1e3dbc"
+   },
+   "nameEN": "right popliteal vein",
+   "nameJA": "右膝窩静脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2171",
+     "triangleStart": 0,
+     "triangleCount": 3664
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1931,
+    "triangleCount": 3664,
+    "vertexByteOffset": 1782408,
+    "indexByteOffset": 1805580
+   },
+   "display": {
+    "vertexCount": 1931,
+    "triangleCount": 3664,
+    "vertexByteOffset": 1782408,
+    "indexByteOffset": 1805580
+   },
+   "boundsMM": {
+    "min": [
+     -101.77,
+     -94.25,
+     319.49
+    ],
+    "max": [
+     -64.17,
+     -55.06,
+     496.14
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44334",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2176"
+   ],
+   "sourceSHA256": {
+    "FJ2176": "400f2fe7647680e4e4e5ae842686644d9d84e71af30c2bb2e59bc0d81b5f6bb8"
+   },
+   "nameEN": "right small saphenous vein",
+   "nameJA": "右小伏在静脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2176",
+     "triangleStart": 0,
+     "triangleCount": 3592
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1798,
+    "triangleCount": 3592,
+    "vertexByteOffset": 1849548,
+    "indexByteOffset": 1871124
+   },
+   "display": {
+    "vertexCount": 1798,
+    "triangleCount": 3592,
+    "vertexByteOffset": 1849548,
+    "indexByteOffset": 1871124
+   },
+   "boundsMM": {
+    "min": [
+     -112.41,
+     -86.37,
+     -44.23
+    ],
+    "max": [
+     -62.31,
+     -11.09,
+     410.17
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44336",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2132",
+    "FJ2193"
+   ],
+   "sourceSHA256": {
+    "FJ2132": "882bc85f20f37456f27048340d2b431b26e9f1fa4e877b935adf984958384cae",
+    "FJ2193": "f21e0ec17c0a9366b40494fa34c893386301fba3099df0eb9f3a9476fbaeb770"
+   },
+   "nameEN": "right anterior tibial vein",
+   "nameJA": "右前脛骨静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2132",
+     "triangleStart": 0,
+     "triangleCount": 624
+    },
+    {
+     "componentID": "FJ2193",
+     "triangleStart": 624,
+     "triangleCount": 2806
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1721,
+    "triangleCount": 3430,
+    "vertexByteOffset": 1914228,
+    "indexByteOffset": 1934880
+   },
+   "display": {
+    "vertexCount": 1721,
+    "triangleCount": 3430,
+    "vertexByteOffset": 1914228,
+    "indexByteOffset": 1934880
+   },
+   "boundsMM": {
+    "min": [
+     -109.94,
+     -114.22,
+     40.31
+    ],
+    "max": [
+     -50.97,
+     -69.56,
+     405.73
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44338",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2173"
+   ],
+   "sourceSHA256": {
+    "FJ2173": "e2b3c5e3b353033d69a81457f4d55e9da6261399713600b5e200ae2e236c8b34"
+   },
+   "nameEN": "right posterior tibial vein",
+   "nameJA": "右後脛骨静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2173",
+     "triangleStart": 0,
+     "triangleCount": 3032
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1589,
+    "triangleCount": 3032,
+    "vertexByteOffset": 1976040,
+    "indexByteOffset": 1995108
+   },
+   "display": {
+    "vertexCount": 1589,
+    "triangleCount": 3032,
+    "vertexByteOffset": 1976040,
+    "indexByteOffset": 1995108
+   },
+   "boundsMM": {
+    "min": [
+     -102.37,
+     -87.94,
+     -45.65
+    ],
+    "max": [
+     -39.77,
+     -49.19,
+     283.85
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44499",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2160",
+    "FJ2165"
+   ],
+   "sourceSHA256": {
+    "FJ2160": "9b3b513b8e31be56fc42038dadf96b3a4cddeaeb07610337c4a83249faa4777e",
+    "FJ2165": "1679618d2450d89090dcbc1ea25a6d92b2f647ddf516426fd3b50ddf1ae0eb71"
+   },
+   "nameEN": "tributary of plantar venous arch",
+   "nameJA": "右足底静脈弓の流入枝",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2160",
+     "triangleStart": 0,
+     "triangleCount": 268
+    },
+    {
+     "componentID": "FJ2165",
+     "triangleStart": 268,
+     "triangleCount": 380
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 339,
+    "triangleCount": 648,
+    "vertexByteOffset": 2031492,
+    "indexByteOffset": 2035560
+   },
+   "display": {
+    "vertexCount": 339,
+    "triangleCount": 648,
+    "vertexByteOffset": 2031492,
+    "indexByteOffset": 2035560
+   },
+   "boundsMM": {
+    "min": [
+     -113.59,
+     -126.24,
+     -64.04
+    ],
+    "max": [
+     -66.8,
+     -85.61,
+     -41.31
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44504",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2207"
+   ],
+   "sourceSHA256": {
+    "FJ2207": "27f7097422f13e12ce73fddb405464ab929dec9c6a3c7134069d07f39a3be164"
+   },
+   "nameEN": "plantar metatarsal vein",
+   "nameJA": "右底側中足静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2207",
+     "triangleStart": 0,
+     "triangleCount": 792
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 469,
+    "triangleCount": 792,
+    "vertexByteOffset": 2043336,
+    "indexByteOffset": 2048964
+   },
+   "display": {
+    "vertexCount": 469,
+    "triangleCount": 792,
+    "vertexByteOffset": 2043336,
+    "indexByteOffset": 2048964
+   },
+   "boundsMM": {
+    "min": [
+     -142.54,
+     -185.82,
+     -72.56
+    ],
+    "max": [
+     -98.05,
+     -111.51,
+     -40.99
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44660",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2141"
+   ],
+   "sourceSHA256": {
+    "FJ2141": "5357f0de39e76e92a80f581a05d944992dc3261c68310ce00107701d6132ede4"
+   },
+   "nameEN": "dorsal digital artery of foot",
+   "nameJA": "右足の背側趾動脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2141",
+     "triangleStart": 0,
+     "triangleCount": 1094
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 679,
+    "triangleCount": 1094,
+    "vertexByteOffset": 2058468,
+    "indexByteOffset": 2066616
+   },
+   "display": {
+    "vertexCount": 679,
+    "triangleCount": 1094,
+    "vertexByteOffset": 2058468,
+    "indexByteOffset": 2066616
+   },
+   "boundsMM": {
+    "min": [
+     -170.47,
+     -229.06,
+     -69.26
+    ],
+    "max": [
+     -104.12,
+     -99.26,
+     -40.7
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44881",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2061",
+    "FJ2062"
+   ],
+   "sourceSHA256": {
+    "FJ2061": "2b349be398677b9dab660a07b4e038b35cb458883e350340ff53a2754aebcc41",
+    "FJ2062": "4c16febe531c5d2afacf9bb47a899602239f2424ebd6e6d97860691bc9a2669b"
+   },
+   "nameEN": "dorsal venous arch of right foot",
+   "nameJA": "右足背静脈弓",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2061",
+     "triangleStart": 0,
+     "triangleCount": 414
+    },
+    {
+     "componentID": "FJ2062",
+     "triangleStart": 414,
+     "triangleCount": 546
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 519,
+    "triangleCount": 960,
+    "vertexByteOffset": 2079744,
+    "indexByteOffset": 2085972
+   },
+   "display": {
+    "vertexCount": 519,
+    "triangleCount": 960,
+    "vertexByteOffset": 2079744,
+    "indexByteOffset": 2085972
+   },
+   "boundsMM": {
+    "min": [
+     -120.84,
+     -159.81,
+     -43.71
+    ],
+    "max": [
+     -92.21,
+     -83.19,
+     -21.27
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44883",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2129"
+   ],
+   "sourceSHA256": {
+    "FJ2129": "92481625802756875b17b8323c78f3c058a58b9f02832de79afe13fe3f439a04"
+   },
+   "nameEN": "plantar venous arch of right foot",
+   "nameJA": "右足底静脈弓",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2129",
+     "triangleStart": 0,
+     "triangleCount": 428
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 219,
+    "triangleCount": 428,
+    "vertexByteOffset": 2097492,
+    "indexByteOffset": 2100120
+   },
+   "display": {
+    "vertexCount": 219,
+    "triangleCount": 428,
+    "vertexByteOffset": 2097492,
+    "indexByteOffset": 2100120
+   },
+   "boundsMM": {
+    "min": [
+     -113.55,
+     -130.9,
+     -64.07
+    ],
+    "max": [
+     -68.77,
+     -101.5,
+     -41.02
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44885",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2194",
+    "FJ2200"
+   ],
+   "sourceSHA256": {
+    "FJ2194": "a7ea02f9a20652c13078085d42030600b5d3a81ec29ab900a4f6506c78909c3c",
+    "FJ2200": "24ff387bbecbffcbdd5c54e3fedb2b962e79cecc23966d4106b68eb4f9eafa18"
+   },
+   "nameEN": "right fibular vein",
+   "nameJA": "右腓骨静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2194",
+     "triangleStart": 0,
+     "triangleCount": 364
+    },
+    {
+     "componentID": "FJ2200",
+     "triangleStart": 364,
+     "triangleCount": 2324
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1477,
+    "triangleCount": 2688,
+    "vertexByteOffset": 2105256,
+    "indexByteOffset": 2122980
+   },
+   "display": {
+    "vertexCount": 1477,
+    "triangleCount": 2688,
+    "vertexByteOffset": 2105256,
+    "indexByteOffset": 2122980
+   },
+   "boundsMM": {
+    "min": [
+     -93.35,
+     -70.3,
+     -45.86
+    ],
+    "max": [
+     -38.93,
+     -39.78,
+     265.73
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44887",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2151",
+    "FJ2153",
+    "FJ2181",
+    "FJ2182"
+   ],
+   "sourceSHA256": {
+    "FJ2151": "23690e1548fbc76f8b0d0c31dd56c3d740f77f76cfdec28b18e014b1bbdf5bc3",
+    "FJ2153": "8847730e752909c1725ba4796ecc86105ddd0c6887c802e54aa4af7a933c8742",
+    "FJ2181": "6c8b13ff0f361a859b959348b2a2b054042a19a5b176a96bfc25980b828282bf",
+    "FJ2182": "71fc245d120b194d82d72ecfd5c208992397ba0b57642ae3ce4d9784f05ef79a"
+   },
+   "nameEN": "right genicular vein",
+   "nameJA": "右膝静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2151",
+     "triangleStart": 0,
+     "triangleCount": 470
+    },
+    {
+     "componentID": "FJ2153",
+     "triangleStart": 470,
+     "triangleCount": 490
+    },
+    {
+     "componentID": "FJ2181",
+     "triangleStart": 960,
+     "triangleCount": 686
+    },
+    {
+     "componentID": "FJ2182",
+     "triangleStart": 1646,
+     "triangleCount": 548
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1165,
+    "triangleCount": 2194,
+    "vertexByteOffset": 2155236,
+    "indexByteOffset": 2169216
+   },
+   "display": {
+    "vertexCount": 1165,
+    "triangleCount": 2194,
+    "vertexByteOffset": 2155236,
+    "indexByteOffset": 2169216
+   },
+   "boundsMM": {
+    "min": [
+     -117.5,
+     -114.79,
+     320.44
+    ],
+    "max": [
+     -33.87,
+     -52.99,
+     440.65
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44918",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2202"
+   ],
+   "sourceSHA256": {
+    "FJ2202": "721a14350bd7ed82e62a7ac3d785cb5f272b4786c514b086a080a77903456895"
+   },
+   "nameEN": "right medial circumflex femoral vein",
+   "nameJA": "右内側大腿回旋静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2202",
+     "triangleStart": 0,
+     "triangleCount": 298
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 167,
+    "triangleCount": 298,
+    "vertexByteOffset": 2195544,
+    "indexByteOffset": 2197548
+   },
+   "display": {
+    "vertexCount": 167,
+    "triangleCount": 298,
+    "vertexByteOffset": 2195544,
+    "indexByteOffset": 2197548
+   },
+   "boundsMM": {
+    "min": [
+     -103.83,
+     -125.01,
+     763.85
+    ],
+    "max": [
+     -59.28,
+     -61.99,
+     789.58
+    ]
+   }
+  },
+  {
+   "structureID": "fma-44920",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2201"
+   ],
+   "sourceSHA256": {
+    "FJ2201": "a94f2f4b3f0bfc81742e6483ef889ba9e920ac7d9c49ffbf76d404407446a811"
+   },
+   "nameEN": "right lateral circumflex femoral vein",
+   "nameJA": "右外側大腿回旋静脈",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2201",
+     "triangleStart": 0,
+     "triangleCount": 810
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 426,
+    "triangleCount": 810,
+    "vertexByteOffset": 2201124,
+    "indexByteOffset": 2206236
+   },
+   "display": {
+    "vertexCount": 426,
+    "triangleCount": 810,
+    "vertexByteOffset": 2201124,
+    "indexByteOffset": 2206236
+   },
+   "boundsMM": {
+    "min": [
+     -146.26,
+     -128.03,
+     760.59
+    ],
+    "max": [
+     -50.47,
+     -53.7,
+     811.46
+    ]
+   }
+  },
+  {
+   "structureID": "fma-45097",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ3372",
+    "FJ3376"
+   ],
+   "sourceSHA256": {
+    "FJ3372": "dc021f600274fc6dc6af862f213d0e8d61abb5822f44e3e4a2fe752781e1f16a",
+    "FJ3376": "d2d94ed0abef251d0d15ed0cc21814a4ea4810840e17d05488ae14bac68ac5a0"
+   },
+   "nameEN": "sesamoid bone of right foot",
+   "nameJA": "右足の種子骨",
+   "nameJAStatus": "curated_pending_review",
+   "tissueKind": "bone",
+   "tissueJA": "骨",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5018",
+    "isAAncestorName": "bone organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ3372",
+     "triangleStart": 0,
+     "triangleCount": 80
+    },
+    {
+     "componentID": "FJ3376",
+     "triangleStart": 80,
+     "triangleCount": 156
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 176,
+    "triangleCount": 236,
+    "vertexByteOffset": 2215956,
+    "indexByteOffset": 2218068
+   },
+   "display": {
+    "vertexCount": 176,
+    "triangleCount": 236,
+    "vertexByteOffset": 2215956,
+    "indexByteOffset": 2218068
+   },
+   "boundsMM": {
+    "min": [
+     -103.01,
+     -184.78,
+     -69.26
+    ],
+    "max": [
+     -87.06,
+     -170.74,
+     -61.59
+    ]
+   }
+  },
+  {
+   "structureID": "fma-45858",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2549"
+   ],
+   "sourceSHA256": {
+    "FJ2549": "b5733ded901a2785ed87a12451f77118f4ca3e72abba87d1900a5fd758f23ccc"
+   },
+   "nameEN": "right iliococcygeus",
+   "nameJA": "右腸骨尾骨筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA10474",
+    "isAAncestorName": "zone of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2549",
+     "triangleStart": 0,
+     "triangleCount": 1812
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 2045,
+    "triangleCount": 1812,
+    "vertexByteOffset": 2220900,
+    "indexByteOffset": 2245440
+   },
+   "display": {
+    "vertexCount": 2045,
+    "triangleCount": 1812,
+    "vertexByteOffset": 2220900,
+    "indexByteOffset": 2245440
+   },
+   "boundsMM": {
+    "min": [
+     -49.19,
+     -88.19,
+     776.09
+    ],
+    "max": [
+     43.85,
+     -15.05,
+     821.72
+    ]
+   }
+  },
+  {
+   "structureID": "fma-45888",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1395"
+   ],
+   "sourceSHA256": {
+    "FJ1395": "0c22806bfd2a0f8745023a7d438250411f9d013f3d966c5c75335f5b57f8e142"
+   },
+   "nameEN": "long head of right biceps femoris",
+   "nameJA": "右大腿二頭筋の長頭",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA85453",
+    "isAAncestorName": "head of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1395",
+     "triangleStart": 0,
+     "triangleCount": 1124
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 718,
+    "triangleCount": 1124,
+    "vertexByteOffset": 2267184,
+    "indexByteOffset": 2275800
+   },
+   "display": {
+    "vertexCount": 718,
+    "triangleCount": 1124,
+    "vertexByteOffset": 2267184,
+    "indexByteOffset": 2275800
+   },
+   "boundsMM": {
+    "min": [
+     -126.6,
+     -72.19,
+     327.91
+    ],
+    "max": [
+     -49.01,
+     -18.51,
+     764.75
+    ]
+   }
+  },
+  {
+   "structureID": "fma-45891",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1444"
+   ],
+   "sourceSHA256": {
+    "FJ1444": "c071097501796cee5ff2a011b3d84c7bea4cb153241fce0f8b0a73d070bd990f"
+   },
+   "nameEN": "short head of right biceps femoris",
+   "nameJA": "右大腿二頭筋の短頭",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA85453",
+    "isAAncestorName": "head of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1444",
+     "triangleStart": 0,
+     "triangleCount": 492
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 456,
+    "triangleCount": 492,
+    "vertexByteOffset": 2289288,
+    "indexByteOffset": 2294760
+   },
+   "display": {
+    "vertexCount": 456,
+    "triangleCount": 492,
+    "vertexByteOffset": 2289288,
+    "indexByteOffset": 2294760
+   },
+   "boundsMM": {
+    "min": [
+     -117.41,
+     -87.25,
+     328.19
+    ],
+    "max": [
+     -80.67,
+     -50.88,
+     646.62
+    ]
+   }
+  },
+  {
+   "structureID": "fma-45957",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1397"
+   ],
+   "sourceSHA256": {
+    "FJ1397": "d7f3aa44801171baade1a59c40a8f8bda72097bec07047f93f24ebaac4546cb4"
+   },
+   "nameEN": "medial head of right gastrocnemius",
+   "nameJA": "右腓腹筋の内側頭",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA85453",
+    "isAAncestorName": "head of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1397",
+     "triangleStart": 0,
+     "triangleCount": 882
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 647,
+    "triangleCount": 882,
+    "vertexByteOffset": 2300664,
+    "indexByteOffset": 2308428
+   },
+   "display": {
+    "vertexCount": 647,
+    "triangleCount": 882,
+    "vertexByteOffset": 2300664,
+    "indexByteOffset": 2308428
+   },
+   "boundsMM": {
+    "min": [
+     -74.2,
+     -92.69,
+     122.83
+    ],
+    "max": [
+     -21.76,
+     -13.78,
+     431.96
+    ]
+   }
+  },
+  {
+   "structureID": "fma-45960",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1394"
+   ],
+   "sourceSHA256": {
+    "FJ1394": "621dc10e974bcc1c53a8843bf1db3a1c322c8327d279010c58533bd28952bf08"
+   },
+   "nameEN": "lateral head of right gastrocnemius",
+   "nameJA": "右腓腹筋の外側頭",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA85453",
+    "isAAncestorName": "head of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1394",
+     "triangleStart": 0,
+     "triangleCount": 738
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 482,
+    "triangleCount": 738,
+    "vertexByteOffset": 2319012,
+    "indexByteOffset": 2324796
+   },
+   "display": {
+    "vertexCount": 482,
+    "triangleCount": 738,
+    "vertexByteOffset": 2319012,
+    "indexByteOffset": 2324796
+   },
+   "boundsMM": {
+    "min": [
+     -116.99,
+     -80.65,
+     132.8
+    ],
+    "max": [
+     -61.26,
+     -5.81,
+     423.26
+    ]
+   }
+  },
+  {
+   "structureID": "fma-45971",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1396"
+   ],
+   "sourceSHA256": {
+    "FJ1396": "778a43d6a1540626e4e13f29c75a4ec75d335abd37ee9c7fdee4eea8188116e1"
+   },
+   "nameEN": "medial head of right flexor hallucis brevis",
+   "nameJA": "右短母趾屈筋の内側頭",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA85453",
+    "isAAncestorName": "head of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1396",
+     "triangleStart": 0,
+     "triangleCount": 700
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 990,
+    "triangleCount": 700,
+    "vertexByteOffset": 2333652,
+    "indexByteOffset": 2345532
+   },
+   "display": {
+    "vertexCount": 990,
+    "triangleCount": 700,
+    "vertexByteOffset": 2333652,
+    "indexByteOffset": 2345532
+   },
+   "boundsMM": {
+    "min": [
+     -95.24,
+     -195.01,
+     -69.02
+    ],
+    "max": [
+     -68.15,
+     -118.08,
+     -31.3
+    ]
+   }
+  },
+  {
+   "structureID": "fma-45973",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1393"
+   ],
+   "sourceSHA256": {
+    "FJ1393": "4403ddd8a9fffab7fdf1cbb28fd9b90f461913bd9c28cfea23fc512844668985"
+   },
+   "nameEN": "lateral head of right flexor hallucis brevis",
+   "nameJA": "右短母趾屈筋の外側頭",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA85453",
+    "isAAncestorName": "head of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1393",
+     "triangleStart": 0,
+     "triangleCount": 1180
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1709,
+    "triangleCount": 1180,
+    "vertexByteOffset": 2353932,
+    "indexByteOffset": 2374440
+   },
+   "display": {
+    "vertexCount": 1709,
+    "triangleCount": 1180,
+    "vertexByteOffset": 2353932,
+    "indexByteOffset": 2374440
+   },
+   "boundsMM": {
+    "min": [
+     -105.09,
+     -195.23,
+     -71.05
+    ],
+    "max": [
+     -68.49,
+     -118.43,
+     -33.76
+    ]
+   }
+  },
+  {
+   "structureID": "fma-46018",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1398"
+   ],
+   "sourceSHA256": {
+    "FJ1398": "346020de3eb54e85a76fed52b2742fb86c596db4a413a717ce93d55a6d589b34"
+   },
+   "nameEN": "oblique head of right adductor hallucis",
+   "nameJA": "右母趾内転筋の斜頭",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA85453",
+    "isAAncestorName": "head of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1398",
+     "triangleStart": 0,
+     "triangleCount": 762
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 971,
+    "triangleCount": 762,
+    "vertexByteOffset": 2388600,
+    "indexByteOffset": 2400252
+   },
+   "display": {
+    "vertexCount": 971,
+    "triangleCount": 762,
+    "vertexByteOffset": 2388600,
+    "indexByteOffset": 2400252
+   },
+   "boundsMM": {
+    "min": [
+     -113.13,
+     -173.64,
+     -65.67
+    ],
+    "max": [
+     -95.3,
+     -107.24,
+     -36.75
+    ]
+   }
+  },
+  {
+   "structureID": "fma-46020",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1445"
+   ],
+   "sourceSHA256": {
+    "FJ1445": "b62f353790db0c2b504f502e6fadd1be4f951290dc76bd39a8019fe202ef36c9"
+   },
+   "nameEN": "transverse head of right adductor hallucis",
+   "nameJA": "右母趾内転筋の横頭",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA85453",
+    "isAAncestorName": "head of muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1445",
+     "triangleStart": 0,
+     "triangleCount": 654
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 950,
+    "triangleCount": 654,
+    "vertexByteOffset": 2409396,
+    "indexByteOffset": 2420796
+   },
+   "display": {
+    "vertexCount": 950,
+    "triangleCount": 654,
+    "vertexByteOffset": 2409396,
+    "indexByteOffset": 2420796
+   },
+   "boundsMM": {
+    "min": [
+     -140.13,
+     -178.95,
+     -65.58
+    ],
+    "max": [
+     -98.33,
+     -147.93,
+     -58.36
+    ]
+   }
+  },
+  {
+   "structureID": "fma-46442",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1465",
+    "FJ2553"
+   ],
+   "sourceSHA256": {
+    "FJ1465": "d708ce55831bbb0954e193439539f36f0055b1f46d73bfea23d238f68958a3cc",
+    "FJ2553": "16b089edb9ee8093de2d05ba3baa976d0c8e3fd38036b90d3bf89a3caf6489c8"
+   },
+   "nameEN": "tendinous arch of levator ani",
+   "nameJA": "右肛門挙筋腱弓",
+   "nameJAStatus": "source_kanji",
+   "tissueKind": "tendon",
+   "tissueJA": "腱・靭帯",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA9721",
+    "isAAncestorName": "tendon"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1465",
+     "triangleStart": 0,
+     "triangleCount": 368
+    },
+    {
+     "componentID": "FJ2553",
+     "triangleStart": 368,
+     "triangleCount": 344
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 480,
+    "triangleCount": 712,
+    "vertexByteOffset": 2428644,
+    "indexByteOffset": 2434404
+   },
+   "display": {
+    "vertexCount": 480,
+    "triangleCount": 712,
+    "vertexByteOffset": 2428644,
+    "indexByteOffset": 2434404
+   },
+   "boundsMM": {
+    "min": [
+     -49.11,
+     -102.46,
+     786.65
+    ],
+    "max": [
+     -23.76,
+     -36.29,
+     820.33
+    ]
+   }
+  },
+  {
+   "structureID": "fma-51042",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2135"
+   ],
+   "sourceSHA256": {
+    "FJ2135": "4e74f0301c15232ce6cb744bd0439d779a9a77eef51b3cf26bab15a632ad2a95"
+   },
+   "nameEN": "right deep femoral vein",
+   "nameJA": "右大腿深静脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "vein",
+   "tissueJA": "静脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50723",
+    "isAAncestorName": "vein"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2135",
+     "triangleStart": 0,
+     "triangleCount": 1396
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 700,
+    "triangleCount": 1396,
+    "vertexByteOffset": 2442948,
+    "indexByteOffset": 2451348
+   },
+   "display": {
+    "vertexCount": 700,
+    "triangleCount": 1396,
+    "vertexByteOffset": 2442948,
+    "indexByteOffset": 2451348
+   },
+   "boundsMM": {
+    "min": [
+     -78.7,
+     -143.44,
+     508.37
+    ],
+    "max": [
+     -32.93,
+     -105.05,
+     818.44
+    ]
+   }
+  },
+  {
+   "structureID": "fma-51144",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1407"
+   ],
+   "sourceSHA256": {
+    "FJ1407": "cbef129a1fd217b80efe9688ec6b4e0dbf7471d81b5f15a20e12ef7f04f42d17"
+   },
+   "nameEN": "right extensor hallucis brevis",
+   "nameJA": "右短母趾伸筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1407",
+     "triangleStart": 0,
+     "triangleCount": 662
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 870,
+    "triangleCount": 662,
+    "vertexByteOffset": 2468100,
+    "indexByteOffset": 2478540
+   },
+   "display": {
+    "vertexCount": 870,
+    "triangleCount": 662,
+    "vertexByteOffset": 2468100,
+    "indexByteOffset": 2478540
+   },
+   "boundsMM": {
+    "min": [
+     -104.34,
+     -198.04,
+     -53.36
+    ],
+    "max": [
+     -90.39,
+     -78.13,
+     -7.43
+    ]
+   }
+  },
+  {
+   "structureID": "fma-58776",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1423"
+   ],
+   "sourceSHA256": {
+    "FJ1423": "5be6b36001c18933694ec0871ed262da14c5b6c5f4d1f51b4cf5cd9b074bd76f"
+   },
+   "nameEN": "right iliotibial tract",
+   "nameJA": "右腸脛靱帯",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "fascia",
+   "tissueJA": "膜",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA57965",
+    "isAAncestorName": "zone of investing fascia"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1423",
+     "triangleStart": 0,
+     "triangleCount": 3776
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 2355,
+    "triangleCount": 3776,
+    "vertexByteOffset": 2486484,
+    "indexByteOffset": 2514744
+   },
+   "display": {
+    "vertexCount": 2355,
+    "triangleCount": 3776,
+    "vertexByteOffset": 2486484,
+    "indexByteOffset": 2514744
+   },
+   "boundsMM": {
+    "min": [
+     -162.52,
+     -113.32,
+     314.29
+    ],
+    "max": [
+     -91.8,
+     -32.72,
+     945.09
+    ]
+   }
+  },
+  {
+   "structureID": "fma-65014",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1415"
+   ],
+   "sourceSHA256": {
+    "FJ1415": "b00ad979e807617650ab158b609e9c2c1032a9483be5e9c9ec5a4796455c809c"
+   },
+   "nameEN": "right flexor hallucis longus",
+   "nameJA": "右長母趾屈筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1415",
+     "triangleStart": 0,
+     "triangleCount": 660
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 605,
+    "triangleCount": 660,
+    "vertexByteOffset": 2560056,
+    "indexByteOffset": 2567316
+   },
+   "display": {
+    "vertexCount": 605,
+    "triangleCount": 660,
+    "vertexByteOffset": 2560056,
+    "indexByteOffset": 2567316
+   },
+   "boundsMM": {
+    "min": [
+     -117.85,
+     -222.61,
+     -71.19
+    ],
+    "max": [
+     -52.2,
+     -44.88,
+     251.61
+    ]
+   }
+  },
+  {
+   "structureID": "fma-65016",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1414"
+   ],
+   "sourceSHA256": {
+    "FJ1414": "532d7f590f1997884f6307408173068414857a6d7d1a576cdb8828946bf427af"
+   },
+   "nameEN": "right flexor digitorum longus",
+   "nameJA": "右長趾屈筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1414",
+     "triangleStart": 0,
+     "triangleCount": 1006
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1081,
+    "triangleCount": 1006,
+    "vertexByteOffset": 2575236,
+    "indexByteOffset": 2588208
+   },
+   "display": {
+    "vertexCount": 1081,
+    "triangleCount": 1006,
+    "vertexByteOffset": 2575236,
+    "indexByteOffset": 2588208
+   },
+   "boundsMM": {
+    "min": [
+     -165.77,
+     -226.45,
+     -71.98
+    ],
+    "max": [
+     -39.61,
+     -56.23,
+     291.14
+    ]
+   }
+  },
+  {
+   "structureID": "fma-65018",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1440"
+   ],
+   "sourceSHA256": {
+    "FJ1440": "6fc367885524fc416139372b55c64d8e1e4bc9010bee64020a72ad8e6f34a57d"
+   },
+   "nameEN": "right tibialis posterior",
+   "nameJA": "右後脛骨筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1440",
+     "triangleStart": 0,
+     "triangleCount": 1944
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 2920,
+    "triangleCount": 1944,
+    "vertexByteOffset": 2600280,
+    "indexByteOffset": 2635320
+   },
+   "display": {
+    "vertexCount": 2920,
+    "triangleCount": 1944,
+    "vertexByteOffset": 2600280,
+    "indexByteOffset": 2635320
+   },
+   "boundsMM": {
+    "min": [
+     -104.93,
+     -132.87,
+     -42.58
+    ],
+    "max": [
+     -43.16,
+     -59.71,
+     335.75
+    ]
+   }
+  },
+  {
+   "structureID": "fma-69490",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2163"
+   ],
+   "sourceSHA256": {
+    "FJ2163": "d0b029fd76ec8d4111b90a5588392582dc7411305688479b7e0e681a515fd83c"
+   },
+   "nameEN": "right lateral tarsal artery",
+   "nameJA": "右外側足根動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2163",
+     "triangleStart": 0,
+     "triangleCount": 424
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 214,
+    "triangleCount": 424,
+    "vertexByteOffset": 2658648,
+    "indexByteOffset": 2661216
+   },
+   "display": {
+    "vertexCount": 214,
+    "triangleCount": 424,
+    "vertexByteOffset": 2658648,
+    "indexByteOffset": 2661216
+   },
+   "boundsMM": {
+    "min": [
+     -116.69,
+     -101.37,
+     -42.75
+    ],
+    "max": [
+     -71.93,
+     -93.05,
+     2.05
+    ]
+   }
+  },
+  {
+   "structureID": "fma-69494",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2133"
+   ],
+   "sourceSHA256": {
+    "FJ2133": "c1a8b04da3e83b29d4946cdf8d6eb227bf89be2922a8017ec7cac3d08e386a87"
+   },
+   "nameEN": "right arcuate artery",
+   "nameJA": "右足の弓状動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2133",
+     "triangleStart": 0,
+     "triangleCount": 516
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 263,
+    "triangleCount": 516,
+    "vertexByteOffset": 2666304,
+    "indexByteOffset": 2669460
+   },
+   "display": {
+    "vertexCount": 263,
+    "triangleCount": 516,
+    "vertexByteOffset": 2666304,
+    "indexByteOffset": 2669460
+   },
+   "boundsMM": {
+    "min": [
+     -117.06,
+     -137.25,
+     -42.7
+    ],
+    "max": [
+     -86.68,
+     -99.13,
+     -15.07
+    ]
+   }
+  },
+  {
+   "structureID": "fma-69514",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2136"
+   ],
+   "sourceSHA256": {
+    "FJ2136": "fe4fc6b629bff4228554964bbca5b8aacc81c721e8a5177a010f8365b9d2b3da"
+   },
+   "nameEN": "right deep plantar artery",
+   "nameJA": "右深足底動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA86187",
+    "isAAncestorName": "segment of arterial tree organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2136",
+     "triangleStart": 0,
+     "triangleCount": 440
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 223,
+    "triangleCount": 440,
+    "vertexByteOffset": 2675652,
+    "indexByteOffset": 2678328
+   },
+   "display": {
+    "vertexCount": 223,
+    "triangleCount": 440,
+    "vertexByteOffset": 2675652,
+    "indexByteOffset": 2678328
+   },
+   "boundsMM": {
+    "min": [
+     -98.64,
+     -150.01,
+     -39.81
+    ],
+    "max": [
+     -90.11,
+     -129.05,
+     -23.01
+    ]
+   }
+  },
+  {
+   "structureID": "fma-70249",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2143"
+   ],
+   "sourceSHA256": {
+    "FJ2143": "d9decbcc37ddafa41a0c01e316cff52a9259ed5292ddf2e199cf09414e872bae"
+   },
+   "nameEN": "right femoral artery",
+   "nameJA": "右大腿動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2143",
+     "triangleStart": 0,
+     "triangleCount": 230
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 118,
+    "triangleCount": 230,
+    "vertexByteOffset": 2683608,
+    "indexByteOffset": 2685024
+   },
+   "display": {
+    "vertexCount": 118,
+    "triangleCount": 230,
+    "vertexByteOffset": 2683608,
+    "indexByteOffset": 2685024
+   },
+   "boundsMM": {
+    "min": [
+     -65.99,
+     -142.64,
+     470.42
+    ],
+    "max": [
+     -37.95,
+     -85.67,
+     829.87
+    ]
+   }
+  },
+  {
+   "structureID": "fma-77380",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2170"
+   ],
+   "sourceSHA256": {
+    "FJ2170": "4bc14302e06ca2162a6df730a7d9f8549b5e6e9b919ce34e35bbdbeec1b088b0"
+   },
+   "nameEN": "right popliteal artery",
+   "nameJA": "右膝窩動脈",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "artery",
+   "tissueJA": "動脈",
+   "geometryKind": "tubeSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA50720",
+    "isAAncestorName": "artery"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ2170",
+     "triangleStart": 0,
+     "triangleCount": 3690
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 1847,
+    "triangleCount": 3690,
+    "vertexByteOffset": 2687784,
+    "indexByteOffset": 2709948
+   },
+   "display": {
+    "vertexCount": 1847,
+    "triangleCount": 3690,
+    "vertexByteOffset": 2687784,
+    "indexByteOffset": 2709948
+   },
+   "boundsMM": {
+    "min": [
+     -95.84,
+     -95.79,
+     283.3
+    ],
+    "max": [
+     -55.87,
+     -52.7,
+     480.77
+    ]
+   }
+  },
+  {
+   "structureID": "fma-86034",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ1399"
+   ],
+   "sourceSHA256": {
+    "FJ1399": "fbe4139cda56df2fe947b59c6e09e20d6b0384760d3425056f48ff5f7aa6a84d"
+   },
+   "nameEN": "opponens digiti minimi of right foot",
+   "nameJA": "右小趾対立筋",
+   "nameJAStatus": "source_kanji_of_parent",
+   "tissueKind": "muscle",
+   "tissueJA": "筋",
+   "geometryKind": "solid",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA5022",
+    "isAAncestorName": "muscle organ"
+   },
+   "laterality": "right",
+   "components": [
+    {
+     "componentID": "FJ1399",
+     "triangleStart": 0,
+     "triangleCount": 182
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas",
+   "compute": {
+    "vertexCount": 248,
+    "triangleCount": 182,
+    "vertexByteOffset": 2754228,
+    "indexByteOffset": 2757204
+   },
+   "display": {
+    "vertexCount": 248,
+    "triangleCount": 182,
+    "vertexByteOffset": 2754228,
+    "indexByteOffset": 2757204
+   },
+   "boundsMM": {
+    "min": [
+     -139.12,
+     -135.74,
+     -64.41
+    ],
+    "max": [
+     -109.67,
+     -99.13,
+     -53.35
+    ]
+   }
+  },
+  {
+   "structureID": "fma-7163",
+   "sourceID": "bodyparts3d",
+   "sourceAssetIDs": [
+    "FJ2810"
+   ],
+   "sourceSHA256": {
+    "FJ2810": "682f402206f15592acdeaae8ffb6b34c3e5c3267fa4685e63d2e4920ef2a80e0"
+   },
+   "derivedGeometry": {
+    "file": "Content/Derived/skin_neutral_atlas.v1.obj",
+    "sha256": "1f8677ef578d581057f25235b0ab2d081256334e56e2c95681ba8a3afa0146fa",
+    "edit": "genital region replaced by a harmonic membrane for neutral presentation (presentation edits, not anatomical claims)"
+   },
+   "nameEN": "Skin",
+   "nameJA": "皮膚",
+   "nameJAStatus": "source_kanji",
+   "tissueKind": "skin",
+   "tissueJA": "皮膚",
+   "geometryKind": "contactSurface",
+   "classificationEvidence": {
+    "isAAncestorConceptID": "FMA7163",
+    "isAAncestorName": "skin"
+   },
+   "laterality": "bilateral",
+   "components": [
+    {
+     "componentID": "FJ2810",
+     "triangleStart": 0,
+     "triangleCount": 44476
+    }
+   ],
+   "positionStatus": "source",
+   "geometrySource": "human_atlas_neutral_skin",
+   "compute": {
+    "vertexCount": 22793,
+    "triangleCount": 44476,
+    "vertexByteOffset": 2759388,
+    "indexByteOffset": 3032904
+   },
+   "display": {
+    "vertexCount": 22793,
+    "triangleCount": 44476,
+    "vertexByteOffset": 2759388,
+    "indexByteOffset": 3032904
+   },
+   "boundsMM": {
+    "min": [
+     -334.0,
+     -246.78,
+     -78.11
+    ],
+    "max": [
+     332.75,
+     45.24,
+     1641.32
+    ]
+   }
+  }
+ ]
+}

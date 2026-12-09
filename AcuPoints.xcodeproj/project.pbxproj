@@ -1,0 +1,265 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B20000000000000000000023 /* Content/AnatomyPacks in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000022 /* Content/AnatomyPacks */; };
+		B20000000000000000000024 /* AcuPointKit in Frameworks */ = {isa = PBXBuildFile; productRef = B20000000000000000000025 /* AcuPointKit */; };
+		EE463050309A64BA00FFCAFA /* AcuPointsLocal.storekit in Resources */ = {isa = PBXBuildFile; fileRef = EE46304F309A64BA00FFCAFA /* AcuPointsLocal.storekit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B20000000000000000000017 /* Acu-Points.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Acu-Points.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B20000000000000000000022 /* Content/AnatomyPacks */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Content/AnatomyPacks; sourceTree = "<group>"; };
+		EE46304F309A64BA00FFCAFA /* AcuPointsLocal.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = AcuPointsLocal.storekit; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B20000000000000000000020 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		B20000000000000000000021 /* Packages/AcuEchoKit/Sources/AcuEchoKit */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Packages/AcuEchoKit/Sources/AcuEchoKit;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B20000000000000000000014 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B20000000000000000000024 /* AcuPointKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B20000000000000000000011 = {
+			isa = PBXGroup;
+			children = (
+				EE46304F309A64BA00FFCAFA /* AcuPointsLocal.storekit */,
+				B20000000000000000000020 /* App */,
+				B20000000000000000000021 /* Packages/AcuEchoKit/Sources/AcuEchoKit */,
+				B20000000000000000000022 /* Content/AnatomyPacks */,
+				B20000000000000000000012 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B20000000000000000000012 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000017 /* Acu-Points.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B20000000000000000000002 /* AcuPoints */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B20000000000000000000013 /* Build configuration list for PBXNativeTarget "AcuPoints" */;
+			buildPhases = (
+				B20000000000000000000015 /* Sources */,
+				B20000000000000000000014 /* Frameworks */,
+				B20000000000000000000016 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B20000000000000000000020 /* App */,
+				B20000000000000000000021 /* Packages/AcuEchoKit/Sources/AcuEchoKit */,
+			);
+			name = AcuPoints;
+			packageProductDependencies = (
+				B20000000000000000000025 /* AcuPointKit */,
+			);
+			productName = "Acu-Points";
+			productReference = B20000000000000000000017 /* Acu-Points.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B20000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					B20000000000000000000002 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = B20000000000000000000010 /* Build configuration list for PBXProject "AcuPoints" */;
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				en,
+				Base,
+			);
+			mainGroup = B20000000000000000000011;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B20000000000000000000026 /* XCLocalSwiftPackageReference "Packages/AcuPointKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B20000000000000000000012 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B20000000000000000000002 /* AcuPoints */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B20000000000000000000016 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B20000000000000000000023 /* Content/AnatomyPacks in Resources */,
+				EE463050309A64BA00FFCAFA /* AcuPointsLocal.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B20000000000000000000015 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B20000000000000000000050 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 6JX4568KTQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Acu-Point";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = miyamotonao.acupoints;
+				PRODUCT_NAME = "Acu-Points";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B20000000000000000000051 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 6JX4568KTQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Acu-Point";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = miyamotonao.acupoints;
+				PRODUCT_NAME = "Acu-Points";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B20000000000000000000060 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B20000000000000000000061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B20000000000000000000010 /* Build configuration list for PBXProject "AcuPoints" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B20000000000000000000060 /* Debug */,
+				B20000000000000000000061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B20000000000000000000013 /* Build configuration list for PBXNativeTarget "AcuPoints" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B20000000000000000000050 /* Debug */,
+				B20000000000000000000051 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B20000000000000000000026 /* XCLocalSwiftPackageReference "Packages/AcuPointKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/AcuPointKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B20000000000000000000025 /* AcuPointKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B20000000000000000000026 /* XCLocalSwiftPackageReference "Packages/AcuPointKit" */;
+			productName = AcuPointKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B20000000000000000000001 /* Project object */;
+}

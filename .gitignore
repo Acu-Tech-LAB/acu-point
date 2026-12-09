@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+__pycache__/
+*.xcarchive
+.asc/
