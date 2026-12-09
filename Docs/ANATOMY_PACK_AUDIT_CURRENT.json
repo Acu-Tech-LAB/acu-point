@@ -8,10 +8,10 @@
   },
   "summary": {
     "packCount": 7,
-    "packStructureRecordCount": 2188,
-    "uniqueLegacyStructureIDCount": 1529,
-    "repeatedLegacyStructureIDCount": 502,
-    "differentGeometryUnderSameLegacyIDCount": 30,
+    "packStructureRecordCount": 4257,
+    "uniqueLegacyStructureIDCount": 2540,
+    "repeatedLegacyStructureIDCount": 1066,
+    "differentGeometryUnderSameLegacyIDCount": 0,
     "uniqueStoredSkinGeometryCount": 1,
     "uniqueRuntimeSkinGeometryCount": 1,
     "catalogDefinitionCount": 362,
@@ -26,8 +26,8 @@
   "coordinateEvidence": {
     "sourceFile": "ContentSource/tcm-3d/scripts/convert-anatomy.py",
     "sha256": "b2986054496ee14e735c07db4ece7a48021ee59c0f0564b09e40eebf80a38221",
-    "forward": "JIC meters = (BP.x * .001, BP.z * .001 + .0781112, -BP.y * .001 - .1)",
-    "inverse": "BP millimeters = (1000 * JIC.x, -1000 * (JIC.z + .1), 1000 * (JIC.y - .0781112))",
+    "forward": "JIC meters = (P.x * .001, P.z * .001 + .0781112, -P.y * .001 - .1), P = pack millimetres (acu361_mm)",
+    "inverse": "Pack millimetres = (1000 * JIC.x, -1000 * (JIC.z + .1), 1000 * (JIC.y - .0781112))",
     "status": "Source conversion code evidence; modified teaching skin and individual point registration still require separate verification"
   },
   "archives": [
@@ -45,1117 +45,214 @@
   "packs": [
     {
       "packID": "abdomen_pelvis",
-      "packVersion": "v2-2211c5c0ceb9",
-      "manifestSHA256": "7c7e9e1fc88f1bbbcc444030187cec3fa3fb9146b1fa54505c1bca8cf2368d99",
-      "computeSHA256": "2211c5c0ceb970584e3b620897e0448bf8486052651378564c46c7d1c2f0e508",
-      "coordinateFrameID": "bodyparts3d_obj_mm",
-      "recordCount": 306,
+      "packVersion": "a361-f9ad61bfdb9d",
+      "manifestSHA256": "cd13b6b93d3874868321ca385ce2c1ef5305e23458e644ed0314b8ef4f5bff3a",
+      "computeSHA256": "f9ad61bfdb9d3fa1f4568a55f2841d9e3dd6ba4fdb0d4b02bf747cda3d2c1b41",
+      "coordinateFrameID": "acu361_mm",
+      "recordCount": 508,
       "sourceCounts": {
-        "bodyparts3d": 306
+        "acu361": 508
       },
       "skin": {
         "packID": "abdomen_pelvis",
-        "structureID": "fma-7163",
-        "sourceID": "bodyparts3d",
+        "structureID": "a361:Skin",
+        "sourceID": "acu361",
         "sourceAssetIDs": [
-          "FJ2810"
+          "Skin"
         ],
-        "storedGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "vertexCount": 22793,
-        "triangleCount": 44476,
+        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "vertexCount": 28271,
+        "triangleCount": 50876,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "runtimeTriangleCount": 44476
+        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "runtimeTriangleCount": 50876
       },
       "knownGaps": [
-        "Only BodyParts3D structures are included. Most peripheral nerves, the whole liver, thyroid, parotid glands, sigmoid colon and some muscles (for example rectus abdominis, latissimus dorsi, masseter, temporalis) are not in the model.",
-        "BodyParts3D does not include the heart or brain as whole organs.",
-        "The BodyParts3D skin has no eyelid surface (open at the eyes), so the eyeball cannot be scanned from the skin; eye presets are omitted."
+        "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
+        "Japanese names are taken from BodyParts3D structures with the same English name; the rest are shown in English."
       ],
       "registration": null
     },
     {
       "packID": "head_neck",
-      "packVersion": "v2-fe73b2ec7893",
-      "manifestSHA256": "34956bfde78f56a33389f2781b2654766f2bd0938eb5a7c130626faea54f429a",
-      "computeSHA256": "fe73b2ec78936a90c7c387126d2f778d799592ffb81a8c0a3066c0de87715270",
-      "coordinateFrameID": "bodyparts3d_obj_mm",
-      "recordCount": 668,
+      "packVersion": "a361-cd70cc17ef9e",
+      "manifestSHA256": "4c63816ba8382dfe2f985d733cb5829e763a6388ff350a0c2da08162782c0c21",
+      "computeSHA256": "cd70cc17ef9ec98d34c8541f04b7f61f1ec45ce38d87cd7cc7590051159a10a6",
+      "coordinateFrameID": "acu361_mm",
+      "recordCount": 1072,
       "sourceCounts": {
-        "bodyparts3d": 668
+        "acu361": 1072
       },
       "skin": {
         "packID": "head_neck",
-        "structureID": "fma-7163",
-        "sourceID": "bodyparts3d",
+        "structureID": "a361:Skin",
+        "sourceID": "acu361",
         "sourceAssetIDs": [
-          "FJ2810"
+          "Skin"
         ],
-        "storedGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "vertexCount": 22793,
-        "triangleCount": 44476,
+        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "vertexCount": 28271,
+        "triangleCount": 50876,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "runtimeTriangleCount": 44476
+        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "runtimeTriangleCount": 50876
       },
       "knownGaps": [
-        "Only BodyParts3D structures are included. Most peripheral nerves, the whole liver, thyroid, parotid glands, sigmoid colon and some muscles (for example rectus abdominis, latissimus dorsi, masseter, temporalis) are not in the model.",
-        "BodyParts3D does not include the heart or brain as whole organs.",
-        "The BodyParts3D skin has no eyelid surface (open at the eyes), so the eyeball cannot be scanned from the skin; eye presets are omitted."
+        "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
+        "Japanese names are taken from BodyParts3D structures with the same English name; the rest are shown in English."
       ],
       "registration": null
     },
     {
       "packID": "left_lower_leg",
-      "packVersion": "v2-83361d12f204",
-      "manifestSHA256": "c94640269edd5327d3570d9c3820d39e616299be6e4c51aac6d28276c476d39e",
-      "computeSHA256": "83361d12f2044c788f6a78047519344aa9a40be1ef0cd81f120288f7900e9930",
-      "coordinateFrameID": "bodyparts3d_obj_mm",
-      "recordCount": 140,
+      "packVersion": "a361-56f736c66e09",
+      "manifestSHA256": "f1bc15cec616f3be30196ada38ef44bb158fd9fc386a0030cc43fa7a016eb199",
+      "computeSHA256": "56f736c66e09f6bd10de042500d52bf5650c4da79289487acad8e42ab4115756",
+      "coordinateFrameID": "acu361_mm",
+      "recordCount": 366,
       "sourceCounts": {
-        "bodyparts3d": 140
+        "acu361": 366
       },
       "skin": {
         "packID": "left_lower_leg",
-        "structureID": "fma-7163",
-        "sourceID": "bodyparts3d",
+        "structureID": "a361:Skin",
+        "sourceID": "acu361",
         "sourceAssetIDs": [
-          "FJ2810"
+          "Skin"
         ],
-        "storedGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "vertexCount": 22793,
-        "triangleCount": 44476,
+        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "vertexCount": 28271,
+        "triangleCount": 50876,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "runtimeTriangleCount": 44476
+        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "runtimeTriangleCount": 50876
       },
       "knownGaps": [
-        "Only BodyParts3D structures are included. Most peripheral nerves, the whole liver, thyroid, parotid glands, sigmoid colon and some muscles (for example rectus abdominis, latissimus dorsi, masseter, temporalis) are not in the model.",
-        "BodyParts3D does not include the heart or brain as whole organs.",
-        "The BodyParts3D skin has no eyelid surface (open at the eyes), so the eyeball cannot be scanned from the skin; eye presets are omitted."
+        "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
+        "Japanese names are taken from BodyParts3D structures with the same English name; the rest are shown in English."
       ],
       "registration": null
     },
     {
       "packID": "left_upper_limb",
-      "packVersion": "v2-4aa7ad678464",
-      "manifestSHA256": "82b534d48d4e2947a6dfbbad0248ae912cda8ed9078a12eb92c19c87aed70ef1",
-      "computeSHA256": "4aa7ad6784647c6e25e86797045ca6f587b40fb66705851fb011764a0733e160",
-      "coordinateFrameID": "bodyparts3d_obj_mm",
-      "recordCount": 195,
+      "packVersion": "a361-3ff4a3f52e0d",
+      "manifestSHA256": "9bbf70fb19abfc6a30fceff12a2df2837a85c3ba18f06590dd88751e3fe81013",
+      "computeSHA256": "3ff4a3f52e0d925a1c2b6d7ac718d633fa5dbbe3dc3b1a89cfce8cc2e8485d25",
+      "coordinateFrameID": "acu361_mm",
+      "recordCount": 552,
       "sourceCounts": {
-        "bodyparts3d": 195
+        "acu361": 552
       },
       "skin": {
         "packID": "left_upper_limb",
-        "structureID": "fma-7163",
-        "sourceID": "bodyparts3d",
+        "structureID": "a361:Skin",
+        "sourceID": "acu361",
         "sourceAssetIDs": [
-          "FJ2810"
+          "Skin"
         ],
-        "storedGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "vertexCount": 22793,
-        "triangleCount": 44476,
+        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "vertexCount": 28271,
+        "triangleCount": 50876,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "runtimeTriangleCount": 44476
+        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "runtimeTriangleCount": 50876
       },
       "knownGaps": [
-        "Only BodyParts3D structures are included. Most peripheral nerves, the whole liver, thyroid, parotid glands, sigmoid colon and some muscles (for example rectus abdominis, latissimus dorsi, masseter, temporalis) are not in the model.",
-        "BodyParts3D does not include the heart or brain as whole organs.",
-        "The BodyParts3D skin has no eyelid surface (open at the eyes), so the eyeball cannot be scanned from the skin; eye presets are omitted."
+        "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
+        "Japanese names are taken from BodyParts3D structures with the same English name; the rest are shown in English."
       ],
       "registration": null
     },
     {
       "packID": "right_lower_leg",
-      "packVersion": "v2-49123495521a",
-      "manifestSHA256": "fd0f6d099161a5740b2573899f5841bb08fe7695e27a5f4e99a3a7cf17f8ecdc",
-      "computeSHA256": "49123495521a75585b05ae0b6583cd796d83e7e5787accc44dc942a5749c1710",
-      "coordinateFrameID": "bodyparts3d_obj_mm",
-      "recordCount": 140,
+      "packVersion": "a361-019101c5e404",
+      "manifestSHA256": "5c5d155ef3c8294d137bfb76bbbc51671bd0a57a715c50aa38ce2a8c73345367",
+      "computeSHA256": "019101c5e4044d35bf6b93104a3efe068c286cc059837999d3d5496e7b8c8086",
+      "coordinateFrameID": "acu361_mm",
+      "recordCount": 365,
       "sourceCounts": {
-        "bodyparts3d": 140
+        "acu361": 365
       },
       "skin": {
         "packID": "right_lower_leg",
-        "structureID": "fma-7163",
-        "sourceID": "bodyparts3d",
+        "structureID": "a361:Skin",
+        "sourceID": "acu361",
         "sourceAssetIDs": [
-          "FJ2810"
+          "Skin"
         ],
-        "storedGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "vertexCount": 22793,
-        "triangleCount": 44476,
+        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "vertexCount": 28271,
+        "triangleCount": 50876,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "runtimeTriangleCount": 44476
+        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "runtimeTriangleCount": 50876
       },
       "knownGaps": [
-        "Only BodyParts3D structures are included. Most peripheral nerves, the whole liver, thyroid, parotid glands, sigmoid colon and some muscles (for example rectus abdominis, latissimus dorsi, masseter, temporalis) are not in the model.",
-        "BodyParts3D does not include the heart or brain as whole organs.",
-        "The BodyParts3D skin has no eyelid surface (open at the eyes), so the eyeball cannot be scanned from the skin; eye presets are omitted."
+        "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
+        "Japanese names are taken from BodyParts3D structures with the same English name; the rest are shown in English."
       ],
       "registration": null
     },
     {
       "packID": "right_upper_limb",
-      "packVersion": "v2-03c1962149e7",
-      "manifestSHA256": "34fce20af8b8a2fb239c3ec857f1525e2d273f4b6620482655960ef794389c90",
-      "computeSHA256": "03c1962149e7f2450cb5fc0dcf2644b5a90120111df24624b229505b659746cf",
-      "coordinateFrameID": "bodyparts3d_obj_mm",
-      "recordCount": 197,
+      "packVersion": "a361-eeb57fad9ff0",
+      "manifestSHA256": "4229264bca70205ed01ac8ab376f9196578b3f092a11048a8c603cbdfd3a066e",
+      "computeSHA256": "eeb57fad9ff0b0233b8ee0212c53f4da6eb99c1d904586257842dbec54e9e85b",
+      "coordinateFrameID": "acu361_mm",
+      "recordCount": 557,
       "sourceCounts": {
-        "bodyparts3d": 197
+        "acu361": 557
       },
       "skin": {
         "packID": "right_upper_limb",
-        "structureID": "fma-7163",
-        "sourceID": "bodyparts3d",
+        "structureID": "a361:Skin",
+        "sourceID": "acu361",
         "sourceAssetIDs": [
-          "FJ2810"
+          "Skin"
         ],
-        "storedGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "vertexCount": 22793,
-        "triangleCount": 44476,
+        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "vertexCount": 28271,
+        "triangleCount": 50876,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "runtimeTriangleCount": 44476
+        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "runtimeTriangleCount": 50876
       },
       "knownGaps": [
-        "Only BodyParts3D structures are included. Most peripheral nerves, the whole liver, thyroid, parotid glands, sigmoid colon and some muscles (for example rectus abdominis, latissimus dorsi, masseter, temporalis) are not in the model.",
-        "BodyParts3D does not include the heart or brain as whole organs.",
-        "The BodyParts3D skin has no eyelid surface (open at the eyes), so the eyeball cannot be scanned from the skin; eye presets are omitted."
+        "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
+        "Japanese names are taken from BodyParts3D structures with the same English name; the rest are shown in English."
       ],
       "registration": null
     },
     {
       "packID": "thorax_back",
-      "packVersion": "v2-f12dfb950d46",
-      "manifestSHA256": "c6873a1431fcfa6828c7f7a0f4a40d415e873fb75ea66659f26a124bc317e48d",
-      "computeSHA256": "f12dfb950d4687e294dabe7ff05ab10116e286a1394c9ef4a0e142f3a9e09663",
-      "coordinateFrameID": "bodyparts3d_obj_mm",
-      "recordCount": 542,
+      "packVersion": "a361-e349697d2a41",
+      "manifestSHA256": "b265a064a9ac82a1ed2abd9e21ab1dece1342fa4d285bcee77424fcfeae6b3f9",
+      "computeSHA256": "e349697d2a418a0a405dfdfa969a4cb5d0fa25da433506790acf33a0097e33e9",
+      "coordinateFrameID": "acu361_mm",
+      "recordCount": 837,
       "sourceCounts": {
-        "bodyparts3d": 542
+        "acu361": 837
       },
       "skin": {
         "packID": "thorax_back",
-        "structureID": "fma-7163",
-        "sourceID": "bodyparts3d",
+        "structureID": "a361:Skin",
+        "sourceID": "acu361",
         "sourceAssetIDs": [
-          "FJ2810"
+          "Skin"
         ],
-        "storedGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "vertexCount": 22793,
-        "triangleCount": 44476,
+        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "vertexCount": 28271,
+        "triangleCount": 50876,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "b776407dcf3cf03ee3f427c85dbe838ed3ce7a680cc57d6707765278c9fbe8be",
-        "runtimeTriangleCount": 44476
+        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
+        "runtimeTriangleCount": 50876
       },
       "knownGaps": [
-        "Only BodyParts3D structures are included. Most peripheral nerves, the whole liver, thyroid, parotid glands, sigmoid colon and some muscles (for example rectus abdominis, latissimus dorsi, masseter, temporalis) are not in the model.",
-        "BodyParts3D does not include the heart or brain as whole organs.",
-        "The BodyParts3D skin has no eyelid surface (open at the eyes), so the eyeball cannot be scanned from the skin; eye presets are omitted."
+        "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
+        "Japanese names are taken from BodyParts3D structures with the same English name; the rest are shown in English."
       ],
       "registration": null
     }
   ],
-  "conflictingGeometryVariants": {
-    "fma-10951": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-10951",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3659"
-        ],
-        "storedGeometrySHA256": "75cfc71e9785e3c35b61add955605776a39d374bf5902c04c21ee65fe0c0d550",
-        "vertexCount": 296,
-        "triangleCount": 422,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-10951",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3441",
-          "FJ3659"
-        ],
-        "storedGeometrySHA256": "3d565a9dd4dce87399664268a0bb0c0d77669acec46cd0da0863138d6f4299db",
-        "vertexCount": 519,
-        "triangleCount": 746,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-14746": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-14746",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3619",
-          "FJ3620",
-          "FJ3624",
-          "FJ3625",
-          "FJ3626"
-        ],
-        "storedGeometrySHA256": "aaf7163524c0a039abcad041e88b617f364992c644d9ae893dab8764b1a31225",
-        "vertexCount": 1671,
-        "triangleCount": 1746,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-14746",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3619",
-          "FJ3620",
-          "FJ3621",
-          "FJ3622",
-          "FJ3623",
-          "FJ3624",
-          "FJ3625",
-          "FJ3626"
-        ],
-        "storedGeometrySHA256": "d791d99e652a2755e77284bdb082e57fbd3c2915fe5a59dbe7aff2a8e6cbe7cc",
-        "vertexCount": 2459,
-        "triangleCount": 2624,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-14747": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-14747",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3514",
-          "FJ3515",
-          "FJ3517",
-          "FJ3518",
-          "FJ3519",
-          "FJ3520"
-        ],
-        "storedGeometrySHA256": "bf4a58f132eb9e33ed0fb78335ea22f9d56f68e0602723d39dd143bd82e8c3ea",
-        "vertexCount": 1964,
-        "triangleCount": 2122,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-14747",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3514",
-          "FJ3515",
-          "FJ3516",
-          "FJ3517",
-          "FJ3518",
-          "FJ3519",
-          "FJ3520"
-        ],
-        "storedGeometrySHA256": "223d34eff1fc1e09ed891922b3a558f809e37b00e957c51c679777f985554b1c",
-        "vertexCount": 2241,
-        "triangleCount": 2412,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-15394": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-15394",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3400",
-          "FJ3429",
-          "FJ3495"
-        ],
-        "storedGeometrySHA256": "1f9c53cb9b6b4737e5ff11d1f1bee9cba7e81fbf2aa34bc951f8938e38c47f09",
-        "vertexCount": 582,
-        "triangleCount": 844,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-15394",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3400"
-        ],
-        "storedGeometrySHA256": "5e21d87dd889006a59dc833f31b799565cea3f4ea2b3ef1008e1827e4f97e278",
-        "vertexCount": 217,
-        "triangleCount": 306,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-15801": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-15801",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3085"
-        ],
-        "storedGeometrySHA256": "2dd827385471b0272bbb2410e552c6a0fff4182d08c8b7adfe3a10dcce41b316",
-        "vertexCount": 155,
-        "triangleCount": 306,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-15801",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3084",
-          "FJ3085"
-        ],
-        "storedGeometrySHA256": "6f48598214fa01424ed0e64a0455c5af65ca043a5104db5efe9aa93037bd5b5d",
-        "vertexCount": 489,
-        "triangleCount": 970,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-15804": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-15804",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3099",
-          "FJ3100"
-        ],
-        "storedGeometrySHA256": "d97747debeb5dc8307b1131bff8d669e3f2482129d08ea958362a41109f046a9",
-        "vertexCount": 402,
-        "triangleCount": 714,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-15804",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3097",
-          "FJ3099",
-          "FJ3100"
-        ],
-        "storedGeometrySHA256": "d890db3a7d2cc846df1dcad29c50e0975ec00c4f00122ba10f543ebccf826e79",
-        "vertexCount": 749,
-        "triangleCount": 1368,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-16981": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-16981",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2606",
-          "FJ2617",
-          "FJ2622",
-          "FJ2623",
-          "FJ2624",
-          "FJ2625",
-          "FJ2626",
-          "FJ2627"
-        ],
-        "storedGeometrySHA256": "ba671eac005382b515dc1819f56656ce8958bcf30e2b7cfbfa840741e8fabb80",
-        "vertexCount": 1097,
-        "triangleCount": 1924,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-16981",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2606"
-        ],
-        "storedGeometrySHA256": "ea7d9493b2fa8d265c99c9f849ce40341c6a2c7a6c9207e08d66285e5e2913f3",
-        "vertexCount": 201,
-        "triangleCount": 308,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-18886": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-18886",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3484",
-          "FJ3522",
-          "FJ3523",
-          "FJ3524"
-        ],
-        "storedGeometrySHA256": "dac21525e7664a7dee5319ebd21edfb1a7a7908c453a0355930b3b79dac6b778",
-        "vertexCount": 613,
-        "triangleCount": 1044,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "left_lower_leg",
-        "structureID": "fma-18886",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3484"
-        ],
-        "storedGeometrySHA256": "d3d9f146b925abe86e6b82795003929c08c91a9a4705443c59ec35ec8056a0ef",
-        "vertexCount": 326,
-        "triangleCount": 580,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-22923": [
-      {
-        "packID": "left_upper_limb",
-        "structureID": "fma-22923",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2322"
-        ],
-        "storedGeometrySHA256": "fa818d3ba09a33c6f24397c15023c7cd9ac08d7aeb210b9799aeafc83d9b4dfe",
-        "vertexCount": 156,
-        "triangleCount": 274,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_upper_limb",
-        "structureID": "fma-22923",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2352"
-        ],
-        "storedGeometrySHA256": "ae691e8ed9b651d3766d364be5e1500e62ca8231d47d65e04769c27a17a5d36a",
-        "vertexCount": 150,
-        "triangleCount": 260,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-22954": [
-      {
-        "packID": "left_lower_leg",
-        "structureID": "fma-22954",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2186"
-        ],
-        "storedGeometrySHA256": "39227335fa860880b01c91997ccb061dd85b57d3fc4c63a003960e38bd0df37b",
-        "vertexCount": 485,
-        "triangleCount": 944,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_lower_leg",
-        "structureID": "fma-22954",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2199"
-        ],
-        "storedGeometrySHA256": "205ea8c0dd72b8eca2b3d62a521d5d51cdbd1b8d32ea06cbaf197a70a55eac0a",
-        "vertexCount": 483,
-        "triangleCount": 942,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-3892": [
-      {
-        "packID": "head_neck",
-        "structureID": "fma-3892",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2734"
-        ],
-        "storedGeometrySHA256": "a9caf462d7697849bd9727809ee6a98b1f3691d9f21543396c38650ed4bc932d",
-        "vertexCount": 253,
-        "triangleCount": 332,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-3892",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2732",
-          "FJ2733",
-          "FJ2734"
-        ],
-        "storedGeometrySHA256": "ce68fd555f86e8d5fbd26e61c770a6aca1f7cf7a33a87023ff6e042bd6bf4807",
-        "vertexCount": 954,
-        "triangleCount": 1126,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-3895": [
-      {
-        "packID": "head_neck",
-        "structureID": "fma-3895",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2649"
-        ],
-        "storedGeometrySHA256": "96dd5ac251c90e1175ffe008db319f8254a6984ac8e6810eb7e21df8dd94685a",
-        "vertexCount": 325,
-        "triangleCount": 646,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-3895",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2649",
-          "FJ2650",
-          "FJ2651",
-          "FJ2652",
-          "FJ2653",
-          "FJ2654"
-        ],
-        "storedGeometrySHA256": "c7ad3f2c8ad0e8d146b50b07803492ef3ecbd2611865a5ddfa2086b34b7a1443",
-        "vertexCount": 1597,
-        "triangleCount": 2180,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-43940": [
-      {
-        "packID": "left_lower_leg",
-        "structureID": "fma-43940",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2064"
-        ],
-        "storedGeometrySHA256": "d95713d5df08d892794a15fe195bd4d5e631a222c9403055d634b1b978589c17",
-        "vertexCount": 241,
-        "triangleCount": 406,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_lower_leg",
-        "structureID": "fma-43940",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2058"
-        ],
-        "storedGeometrySHA256": "1a1eb3388e6d50616260a955f3b41206059148b5c996247cf7c30edfc5882750",
-        "vertexCount": 218,
-        "triangleCount": 412,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-43956": [
-      {
-        "packID": "left_lower_leg",
-        "structureID": "fma-43956",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2096"
-        ],
-        "storedGeometrySHA256": "1f931cef4228e63545ffb51fd5bcca53cdb21970f48bb3897325226faff68823",
-        "vertexCount": 307,
-        "triangleCount": 598,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_lower_leg",
-        "structureID": "fma-43956",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2206"
-        ],
-        "storedGeometrySHA256": "36442d736fb2b3c6581f6ee6cfa14ffcdf86ae3294445d1dbc83427122e21c22",
-        "vertexCount": 313,
-        "triangleCount": 596,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-44499": [
-      {
-        "packID": "left_lower_leg",
-        "structureID": "fma-44499",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2113",
-          "FJ2115"
-        ],
-        "storedGeometrySHA256": "9e08b13a3041363e3c7f1cda2528f28cbede25a22be76998458755a3356c140c",
-        "vertexCount": 347,
-        "triangleCount": 644,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_lower_leg",
-        "structureID": "fma-44499",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2160",
-          "FJ2165"
-        ],
-        "storedGeometrySHA256": "becbf783702578b7bbf6cd642d6d2a24ed9340385671451ce4a7a6e1cc8eb316",
-        "vertexCount": 339,
-        "triangleCount": 648,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-44504": [
-      {
-        "packID": "left_lower_leg",
-        "structureID": "fma-44504",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2191"
-        ],
-        "storedGeometrySHA256": "f5a6b164056112080274980e120a9d62f28a99a53906c031c07bd61a7d8e1b64",
-        "vertexCount": 459,
-        "triangleCount": 814,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_lower_leg",
-        "structureID": "fma-44504",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2207"
-        ],
-        "storedGeometrySHA256": "20feaba5998e39abd4de45014a9e58d33deb8a63f2adb732be29da581d00f0df",
-        "vertexCount": 469,
-        "triangleCount": 792,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-44660": [
-      {
-        "packID": "left_lower_leg",
-        "structureID": "fma-44660",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2072"
-        ],
-        "storedGeometrySHA256": "e01f91ed19ddf24433945c3b29dd5b7844cf4fb396451b16622446231f6baef5",
-        "vertexCount": 730,
-        "triangleCount": 1204,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_lower_leg",
-        "structureID": "fma-44660",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2141"
-        ],
-        "storedGeometrySHA256": "5ea8737edcaafe49b6dfc8a18f697f79644c27a8208e02dd280a3b7106cd3140",
-        "vertexCount": 679,
-        "triangleCount": 1094,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-46442": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-46442",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ1465",
-          "FJ1465M",
-          "FJ2552",
-          "FJ2553"
-        ],
-        "storedGeometrySHA256": "6638e9d9018208c60548705637b144e998cba50f9ed09fe510fc0d699d198076",
-        "vertexCount": 944,
-        "triangleCount": 1384,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "left_lower_leg",
-        "structureID": "fma-46442",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ1465M",
-          "FJ2552"
-        ],
-        "storedGeometrySHA256": "0874a3ab9f31b9519eea216a6a20843246158665520789224a09c52592386778",
-        "vertexCount": 464,
-        "triangleCount": 672,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_lower_leg",
-        "structureID": "fma-46442",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ1465",
-          "FJ2553"
-        ],
-        "storedGeometrySHA256": "2286e23148e51605a91d2cc37f2728804f9361d3b8b9f0d9805087eae53b4ea8",
-        "vertexCount": 480,
-        "triangleCount": 712,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-46589": [
-      {
-        "packID": "head_neck",
-        "structureID": "fma-46589",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2802",
-          "FJ2803"
-        ],
-        "storedGeometrySHA256": "a39f63d71690b10392fc0c53fb531d9fbf32a87c77aaf2b316df429697c93eb0",
-        "vertexCount": 3746,
-        "triangleCount": 4840,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-46589",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2802"
-        ],
-        "storedGeometrySHA256": "23517ad1429fe6089c679b5155bd6a13e1c88f43be7b905bc36a8b530e9e843c",
-        "vertexCount": 1362,
-        "triangleCount": 1970,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-46590": [
-      {
-        "packID": "head_neck",
-        "structureID": "fma-46590",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2784",
-          "FJ2785"
-        ],
-        "storedGeometrySHA256": "727172756fa1ef2a423a7a4a3735378bd1b6f6e9e7514c4f00d4d87a6ba2928e",
-        "vertexCount": 3486,
-        "triangleCount": 4564,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-46590",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2784"
-        ],
-        "storedGeometrySHA256": "04b99e2de435fbfb7a720365bd867ae99fd23ed93281f47b5b04d1a69c690712",
-        "vertexCount": 1318,
-        "triangleCount": 1928,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-66403": [
-      {
-        "packID": "head_neck",
-        "structureID": "fma-66403",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2662",
-          "FJ2664"
-        ],
-        "storedGeometrySHA256": "c75d689e2509a54be2086772777d66754b09ffc248fe458bc17b0eb20419b1f1",
-        "vertexCount": 261,
-        "triangleCount": 444,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-66403",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2657",
-          "FJ2658",
-          "FJ2659",
-          "FJ2660",
-          "FJ2661",
-          "FJ2662",
-          "FJ2663",
-          "FJ2664",
-          "FJ2665"
-        ],
-        "storedGeometrySHA256": "9b25b51446ae98f3b909501b980cc050362b3b97bc27925929f0a300a01b128f",
-        "vertexCount": 2008,
-        "triangleCount": 2918,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-68068": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-68068",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3447",
-          "FJ3448",
-          "FJ3451",
-          "FJ3452"
-        ],
-        "storedGeometrySHA256": "2792baa3590df30a0bf72385f88b736f4ffe1aa65c79c94a6c9b6e07503bb0b2",
-        "vertexCount": 1212,
-        "triangleCount": 1348,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-68068",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3447",
-          "FJ3448",
-          "FJ3449",
-          "FJ3450",
-          "FJ3451",
-          "FJ3452"
-        ],
-        "storedGeometrySHA256": "904f6a11dea560b54947db9d6f21026505b4de9e1d879779926ec8f21787e9e4",
-        "vertexCount": 1814,
-        "triangleCount": 1920,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-68226": [
-      {
-        "packID": "head_neck",
-        "structureID": "fma-68226",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2476",
-          "FJ2478",
-          "FJ2540"
-        ],
-        "storedGeometrySHA256": "ae8144fbb399c96bb35c8343412998d9467af9d2c98e96c3bf8f9e59e2bdc5d5",
-        "vertexCount": 407,
-        "triangleCount": 560,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-68226",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2476",
-          "FJ2477",
-          "FJ2478",
-          "FJ2540"
-        ],
-        "storedGeometrySHA256": "1a47e673fbb03cae24ca0bb99ca91124d1f227fa1ec9ba381be3ed505ebd0ec4",
-        "vertexCount": 494,
-        "triangleCount": 630,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-70452": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-70452",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3093"
-        ],
-        "storedGeometrySHA256": "594142f2b94650228509380c4cd2f3b134803f8676b609d3ccdd982ef5ff4aad",
-        "vertexCount": 291,
-        "triangleCount": 368,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-70452",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3091",
-          "FJ3093"
-        ],
-        "storedGeometrySHA256": "7eef595e073ba91cde1c7b9dbc68b2d2fee373b32d2af6551c6fc0fd8c865b43",
-        "vertexCount": 510,
-        "triangleCount": 738,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-70492": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-70492",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3581",
-          "FJ3582"
-        ],
-        "storedGeometrySHA256": "d2fe1645f390cf069b083f3ef2874192a0d2fe5afe2c62b0376b0538df05e543",
-        "vertexCount": 384,
-        "triangleCount": 582,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-70492",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3581"
-        ],
-        "storedGeometrySHA256": "65fd49ae3f13ecba110091faae89eced84cd6ac77b62bf5a4e094607f9ea942c",
-        "vertexCount": 173,
-        "triangleCount": 268,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-71885": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-71885",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3104"
-        ],
-        "storedGeometrySHA256": "cef1ee46741b154dee6f4c82642094c17ae54e40a6b0eb29993b6dde4ff3c14f",
-        "vertexCount": 301,
-        "triangleCount": 488,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-71885",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3104",
-          "FJ3105"
-        ],
-        "storedGeometrySHA256": "fd4f08df2462210245f5584bff6e6bf11553a2784b349b4fa654823c79654274",
-        "vertexCount": 655,
-        "triangleCount": 954,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-71887": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-71887",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3090"
-        ],
-        "storedGeometrySHA256": "5f51228bf2d9d0ae70c1db4e8ff604a71dc5fbfa4e529eac1be1878a9520ca36",
-        "vertexCount": 318,
-        "triangleCount": 462,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-71887",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3088",
-          "FJ3090"
-        ],
-        "storedGeometrySHA256": "e9f8b8ba7779836948460567880f7db8ccecb00b4b1fcf7775d888082964bac5",
-        "vertexCount": 569,
-        "triangleCount": 870,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-76767": [
-      {
-        "packID": "head_neck",
-        "structureID": "fma-76767",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2725"
-        ],
-        "storedGeometrySHA256": "d4694c4c8b894eb632b1fcd7389c06d82abbd8e85ccd16377ab7fe0e5664f636",
-        "vertexCount": 257,
-        "triangleCount": 392,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-76767",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ2725",
-          "FJ2730"
-        ],
-        "storedGeometrySHA256": "4ecadbf920c676e05dd10f7683ae99b94d0cd58ebbf45814079bef97f9cc11e9",
-        "vertexCount": 443,
-        "triangleCount": 662,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-78121": [
-      {
-        "packID": "abdomen_pelvis",
-        "structureID": "fma-78121",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3652",
-          "FJ3653",
-          "FJ3654"
-        ],
-        "storedGeometrySHA256": "217850dc9987241905158a18645c3f9f6a98abf72a27e4efccfffad8a756e932",
-        "vertexCount": 1177,
-        "triangleCount": 888,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-78121",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ3648",
-          "FJ3649",
-          "FJ3650",
-          "FJ3651",
-          "FJ3652",
-          "FJ3653",
-          "FJ3654"
-        ],
-        "storedGeometrySHA256": "a6fbfe9f63c572e5e3161c4c1528e22206bbdc32236c0a9164f7c8483fdf86a6",
-        "vertexCount": 2406,
-        "triangleCount": 2124,
-        "positionStatus": "source"
-      }
-    ],
-    "fma-9756": [
-      {
-        "packID": "left_upper_limb",
-        "structureID": "fma-9756",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ1451M"
-        ],
-        "storedGeometrySHA256": "846f45332e0edaa18a02a8031afc1eb97c2f40d8045ed8f99e8728216f5c6c59",
-        "vertexCount": 36851,
-        "triangleCount": 26534,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "right_upper_limb",
-        "structureID": "fma-9756",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ1451"
-        ],
-        "storedGeometrySHA256": "218037899fdc744e832fc95992b8aa36e50dc324c6680afbc2b06da325591551",
-        "vertexCount": 36746,
-        "triangleCount": 26416,
-        "positionStatus": "source"
-      },
-      {
-        "packID": "thorax_back",
-        "structureID": "fma-9756",
-        "sourceID": "bodyparts3d",
-        "sourceAssetIDs": [
-          "FJ1451",
-          "FJ1451M"
-        ],
-        "storedGeometrySHA256": "981b92ea39705ff2bd5996726b14f32121c7dc5d39fdbc42c045cedb7b0d94f0",
-        "vertexCount": 73597,
-        "triangleCount": 52950,
-        "positionStatus": "source"
-      }
-    ]
-  }
+  "conflictingGeometryVariants": {}
 }

@@ -1178,7 +1178,9 @@ final class HumanAtlasSession {
                 // Dots and paths share the regenerated display anchors. Preserve the
                 // original catalog coordinates and measure displacement from them.
                 let sourcePoint = JICStageFrame.pointMM(SIMD3(location.positionSource[0], location.positionSource[1], location.positionSource[2]))
+                // The catalog's own coordinates belong to the old body; a point Acu361 does not place (GV24+) is not drawn.
                 let target = displayAnchors[location.id]
+                guard target != nil || displayAnchors.isEmpty else { return nil }
                 let position = target?.position ?? location.positionSource
                 let direction = target?.normal ?? location.normalSource
                 guard position.count == 3, direction.count == 3,

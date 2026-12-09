@@ -4,7 +4,7 @@
 
 - SwiftUI + RealityKit、iOS / iPadOS 18 以降
 - 経穴362コード（670点）、14経脈、骨度の物差しトレーニング、取穴位置4択、国試形式のクイズ
-- 人体モデル：BodyParts3D 4.0（今後、Acu361 への移行を予定しています）
+- 人体モデルと経穴位置：[Acu361 v1.0.1](https://github.com/Elwyn921/Acu361)（Z-Anatomy・BodyParts3D がもと。腎臓・内耳・肺葉・脳は除外）
 
 ## ビルド
 
@@ -20,7 +20,7 @@ swift test --package-path Packages/AcuPointKit
 swift test --package-path Packages/AcuEchoKit
 ```
 
-書籍の元データを使うテストは、このリポジトリではスキップされます。
+書籍の元データを使うテストは、このリポジトリではスキップされます。AcuEchoKit の CoreGeometryTests（2件）と UnifiedDatasetTests（3件）は、このリポジトリにないファイルを読むため失敗します。
 
 ## フォルダ
 
@@ -29,11 +29,12 @@ swift test --package-path Packages/AcuEchoKit
 | `App/` | アプリのコードとリソース |
 | `Packages/AcuPointKit` | 経穴・学習記録・クイズのデータ層 |
 | `Packages/AcuEchoKit` | 人体パックの読み込み、座標変換、断面 |
-| `Content/AnatomyPacks/` | 部位別の人体パック（BodyParts3D 由来） |
-| `Scripts/` | 人体パックや経穴位置を作るスクリプト |
+| `Content/AnatomyPacks/` | 部位別の人体パック（Acu361 由来） |
+| `ContentSource/` | 構造の日本語名の辞書 |
+| `Scripts/` | 人体パックや経穴位置を作るスクリプト（`build_acu361_packs.py`、`build_acu361_points.py`）。どちらも `ContentSource/Acu361` に Acu361 v1.0.1 の clone を置いて使います。`build_acu361_packs.py` は部位の範囲を以前の BodyParts3D パック（このリポジトリには含めていません）から引き継ぎます |
 
 ## ライセンス
 
-コードとデータは [CC BY-SA 4.0](LICENSE) です。BodyParts3D の人体パック（CC BY 4.0）と JICio/tcm-3d の経穴データ（MIT）は、それぞれ元のライセンスのままです。詳しくは [NOTICE.md](NOTICE.md) を見てください。
+コードとデータは [CC BY-SA 4.0](LICENSE) です。Acu361 から作った人体パックと経穴位置も CC BY-SA 4.0 です。ホームの人体図（BodyParts3D、CC BY 4.0）と JICio/tcm-3d の経穴一覧（MIT）は、それぞれ元のライセンスのままです。詳しくは [NOTICE.md](NOTICE.md) を見てください。
 
 このアプリは学習を支援するためのものです。診断・治療・施術の判断には使わないでください。

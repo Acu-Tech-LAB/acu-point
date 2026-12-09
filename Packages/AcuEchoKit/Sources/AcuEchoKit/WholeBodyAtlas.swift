@@ -30,7 +30,7 @@ public enum WholeBodyAtlasError: Error, Equatable {
 
 public struct WholeBodyAtlas: Sendable {
     public static let bodyID = "acu-human-adult-male-bp3d4"
-    public static let frameID = "bodyparts3d_obj_mm"
+    public static let frameID = "acu361_mm"
     public static let selectionPolicy = "最多の原本部品を含む候補、同数なら最多の計算用三角形、同数なら部位ID順。別候補と未審査状態は保持。"
     public let structures: [WholeBodyStructure]
     public let skinID: String

@@ -55,7 +55,7 @@ import Testing
         let atlas = try Self.atlasResult.get()
         let structure = try #require(atlas.structures.first { $0.id == atlas.skinID })
         let mesh = try atlas.displayMesh(for: structure)
-        // BodyParts3D mm; bounding window covering the left foot and ankle.
+        // Pack mm (acu361_mm, soles at Z = 0); bounding window covering the left foot and ankle.
         let region = DisplayRegion(minimum: SIMD3(20,-260,-95), maximum: SIMD3(200,0,70))
         let local = region.crop(vertices: mesh.vertices, indices: mesh.indices)
         #expect(!local.indices.isEmpty)
@@ -96,17 +96,17 @@ import Testing
     @Test func skinOnlyViewVerifiesOnlyTheSmallestPack() throws {
         let atlas = try WholeBodyAtlas.load(directory: Self.packs)
         #expect(atlas.packComputeHashes.count == 7)
-        #expect(atlas.verifiedDisplayPackIDs == ["right_lower_leg"])
+        #expect(atlas.verifiedDisplayPackIDs == ["left_lower_leg"])
         let skin = try #require(atlas.structures.first { $0.id == atlas.skinID })
         _ = try atlas.displayMesh(for: skin)
-        #expect(atlas.verifiedDisplayPackIDs == ["right_lower_leg"])
+        #expect(atlas.verifiedDisplayPackIDs == ["left_lower_leg"])
     }
 
     @Test func otherPackIsVerifiedWhenFirstDrawn() throws {
         let atlas = try WholeBodyAtlas.load(directory: Self.packs)
         let structure = try #require(atlas.structures.first { $0.primary.packID == "right_upper_limb" && $0.id != atlas.skinID })
         _ = try atlas.displayMesh(for: structure)
-        #expect(atlas.verifiedDisplayPackIDs == ["right_lower_leg", "right_upper_limb"])
+        #expect(atlas.verifiedDisplayPackIDs == ["left_lower_leg", "right_upper_limb"])
     }
 
     @Test func modifiedBufferInAnotherPackIsRejectedWhenDrawn() throws {

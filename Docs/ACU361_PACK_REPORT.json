@@ -1,0 +1,1453 @@
+{
+ "source": "Acu361 v1.0.1 (9a5ccc1dd5b9458bf624e7be539d5cc87d81f33b)",
+ "frame": "acu361_mm",
+ "transform": "X = x, Y = -z, Z = y (mm); no other change",
+ "kept": 2543,
+ "removed": [
+  {
+   "layer": "organ",
+   "name": "Superior lobe of right lung",
+   "group": "Right lung"
+  },
+  {
+   "layer": "organ",
+   "name": "Middle lobe of right lung",
+   "group": "Right lung"
+  },
+  {
+   "layer": "organ",
+   "name": "Inferior lobe of right lung",
+   "group": "Right lung"
+  },
+  {
+   "layer": "organ",
+   "name": "Superior lobe of left lung",
+   "group": "Left lung"
+  },
+  {
+   "layer": "organ",
+   "name": "Inferior lobe of left lung",
+   "group": "Left lung"
+  },
+  {
+   "layer": "organ",
+   "name": "Kidney.l",
+   "group": "Urinary system"
+  },
+  {
+   "layer": "organ",
+   "name": "Kidney.r",
+   "group": "Urinary system"
+  },
+  {
+   "layer": "organ",
+   "name": "Renal pelvis.l",
+   "group": "Urinary system"
+  },
+  {
+   "layer": "organ",
+   "name": "Renal pelvis.r",
+   "group": "Urinary system"
+  },
+  {
+   "layer": "vessel",
+   "name": "Intrarenal arteries of left kidney",
+   "group": "Left renal artery"
+  },
+  {
+   "layer": "vessel",
+   "name": "Intrarenal arteries of right kidney",
+   "group": "Right renal artery"
+  },
+  {
+   "layer": "vessel",
+   "name": "Intrarenal veins of right kidney",
+   "group": "Right renal vein"
+  },
+  {
+   "layer": "vessel",
+   "name": "Intrarenal veins of left kidney",
+   "group": "Left renal vein"
+  },
+  {
+   "layer": "nerve",
+   "name": "Choroid plexus.r",
+   "group": "Cranial pia"
+  },
+  {
+   "layer": "nerve",
+   "name": "Choroid plexus.l",
+   "group": "Cranial pia"
+  },
+  {
+   "layer": "nerve",
+   "name": "Temporal pole.l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Occipital pole.l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Central sulcus.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Parieto-occipital sulcus.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Subparietal sulcus.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate sulcus (Marginal part*).l",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Circular sulcus of insula.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Collateral sulcus.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Anterior occipital sulcus*.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Opercular part of inferior frontal gyrus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital part of  inferior frontal gyrus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Triangular part of inferior frontal gyrus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital gyri (Frontomarginal gyrus and sulcus*).l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Paracentral gyrus and sulcus*.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Transverse frontopolar gyrus and sulcus*.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Straight gyrus (Gyrus rectus).l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lat_Fis-ant-Vertical.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior frontal sulcus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Middle frontal gyrus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital gyri.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Precentral gyrus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior frontal gyrus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior frontal sulcus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Paracentral sulcus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital sulci (H-shaped orbital sulci*).l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital sulci (Lateral Orbital sulcus*).l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Olfactory sulcus.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Precentral sulcus (inferior part)*.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Precentral sulcus (Superior part)*.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Angular gyrus.l",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Supramarginal gyrus.l",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Postcentral gyrus.l",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Postcentral sulcus.l",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Precuneus.l",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior parietal lobule.l",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Intraparietal sulcus.l",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior occipital gyrus and sulcus*.l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lingual gyrus.l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lateral occipital gyrus (Middle occipital gyrus*).l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Calcarine sulcus.l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cuneus.l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior occipital gyri.l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lunate sulcus.l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Transverse occipital sulcus.l",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Transverse temporal gyri.l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Temporal plane.l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior temporal gyrus (Lateral part).l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lateral occipitotemporal gyrus.l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Medial occipitotemporal gyrus (Parahippocampal*).l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior temporal sulcus.l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior temporal gyrus.l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Middle temporal gyrus.l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior temporal sulcus.l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Occipitotemporal sulcus (Lateral part*).l",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Insula (Subcentral gyrus and ant. and post. sulci*).l",
+   "group": "Insula"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate gyrus and sulcus (Middle anterior part).l",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate gyrus and sulcus (Middle posterior part).l",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate gyrus and sulcus (Posterior dorsal part).l",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate gyrus (Posteroventral part*).l",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Hippocampus.r",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Hippocampus.l",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Amygdaloid body.r",
+   "group": "Basal forebrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Amygdaloid body.l",
+   "group": "Basal forebrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Septal nuclei",
+   "group": "Basal forebrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Caudate nucleus.r",
+   "group": "Dorsal striatum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Caudate nucleus.l",
+   "group": "Dorsal striatum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Putamen.r",
+   "group": "Dorsal striatum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Putamen.l",
+   "group": "Dorsal striatum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Globus pallidus.r",
+   "group": "Corpus striatum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Globus pallidus.l",
+   "group": "Corpus striatum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lentiform nucleus.r",
+   "group": "Corpus striatum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lentiform nucleus.l",
+   "group": "Corpus striatum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Corpus callosum",
+   "group": "Commissural fibres of telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Anterior commissure",
+   "group": "Commissural fibres of telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Hippocampal commissure",
+   "group": "Commissural fibres of telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Fornix.r",
+   "group": "Projection fibres of telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Fornix.l",
+   "group": "Projection fibres of telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Stria terminalis.r",
+   "group": "White matter of telencephalon.l"
+  },
+  {
+   "layer": "nerve",
+   "name": "Stria terminalis.l",
+   "group": "White matter of telencephalon.l"
+  },
+  {
+   "layer": "nerve",
+   "name": "White matter of telencephalon.l",
+   "group": "Telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lateral ventricle.r",
+   "group": "Telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lateral ventricle.l",
+   "group": "Telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Septum pellucidum",
+   "group": "Walls of lateral ventricle"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lat_Fis-ant-Horizont.l",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lat_Fis-post.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": " Posterior transverse collateral sulcus.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Sulcus interm_prim-Jensen.l",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Habenula",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Optic tract.r",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Optic tract.l",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Thalamus.r",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Thalamus.l",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Hypothalamus",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Stria medullaris thalami.r",
+   "group": "White matter of diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Stria medullaris thalami.l",
+   "group": "White matter of diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Posterior commissure",
+   "group": "White matter of diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Third ventricle",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lateral geniculate body.r",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Medial geniculate body.r",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Mamillary body.l",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Mamillary body.r",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Optic chiasm.r",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lateral geniculate body.l",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Medial geniculate body.l",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Optic chiasm.l",
+   "group": "Diencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Base of peduncle.r",
+   "group": "Cerebral peduncle"
+  },
+  {
+   "layer": "nerve",
+   "name": "Base of peduncle.l",
+   "group": "Cerebral peduncle"
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of oculomotor nerve.l",
+   "group": "Oculomotor complex"
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of oculomotor nerve.r",
+   "group": "Oculomotor complex"
+  },
+  {
+   "layer": "nerve",
+   "name": "Accessory nucleus of oculomotor nerve.r",
+   "group": "Oculomotor complex"
+  },
+  {
+   "layer": "nerve",
+   "name": "Accessory nucleus of oculomotor nerve.l",
+   "group": "Oculomotor complex"
+  },
+  {
+   "layer": "nerve",
+   "name": "Red nucleus.l",
+   "group": "Grey matter of tegmentum of midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Red nucleus.r",
+   "group": "Grey matter of tegmentum of midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Aqueduct of midbrain",
+   "group": "Central mesencephalic structures"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior colliculus.r",
+   "group": "Tectum of midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior colliculus.l",
+   "group": "Tectum of midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior colliculus.r",
+   "group": "Tectum of midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior colliculus.l",
+   "group": "Tectum of midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Midbrain.r",
+   "group": "Midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Interpeduncular fossa.l",
+   "group": "Midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Interpeduncular fossa.r",
+   "group": "Midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Midbrain.l",
+   "group": "Midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Vestibular nuclei.l",
+   "group": "Grey matter of pontine tegmentum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Vestibular nuclei.r",
+   "group": "Grey matter of pontine tegmentum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of abducens nerve.l",
+   "group": "Grey matter of pontine tegmentum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of abducens nerve.r",
+   "group": "Grey matter of pontine tegmentum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Motor nucleus of facial nerve.l",
+   "group": "Grey matter of pontine tegmentum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Motor nucleus of facial nerve.r",
+   "group": "Grey matter of pontine tegmentum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior salivatory nucleus.l",
+   "group": "Grey matter of pontine tegmentum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior salivatory nucleus.r",
+   "group": "Grey matter of pontine tegmentum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Pons.r",
+   "group": "Brainstem"
+  },
+  {
+   "layer": "nerve",
+   "name": "Pons.l",
+   "group": "Brainstem"
+  },
+  {
+   "layer": "nerve",
+   "name": "Fourth ventricle",
+   "group": "Brainstem"
+  },
+  {
+   "layer": "nerve",
+   "name": "Anterior cochlear nucleus.l",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Medulla oblongata.l",
+   "group": "Brainstem"
+  },
+  {
+   "layer": "nerve",
+   "name": "Pyramid of medulla oblongata.l",
+   "group": "Medulla oblongata.l"
+  },
+  {
+   "layer": "nerve",
+   "name": "Olive.r",
+   "group": "Medulla oblongata.r"
+  },
+  {
+   "layer": "nerve",
+   "name": "Olive.l",
+   "group": "Medulla oblongata.l"
+  },
+  {
+   "layer": "nerve",
+   "name": "Pyramid of medulla oblongata.r",
+   "group": "Medulla oblongata.r"
+  },
+  {
+   "layer": "nerve",
+   "name": "Vestibule.r",
+   "group": "Internal ear"
+  },
+  {
+   "layer": "nerve",
+   "name": "Vestibule.l",
+   "group": "Internal ear"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cochlea.r",
+   "group": "Internal ear"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cochlea.l",
+   "group": "Internal ear"
+  },
+  {
+   "layer": "nerve",
+   "name": "Wing of central lobule.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Uvula of vermis",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Tuber of vermis",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Tonsil of cerebellum.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior semilunar lobule.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior cerebellar peduncle.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Pyramis of vermis",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Posterior quadrangular lobule.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Peduncle of flocculus.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Nodule of vermis",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lingula of cerebellum",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior semilunar lobule.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Gracile lobule.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Folium of vermis",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Flocculus.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Declive",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Culmen",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Central lobule",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Biventral lobule.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Anterior quadrangular lobule.l",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Temporal pole.r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Occipital pole.r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Central sulcus.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Parieto-occipital sulcus.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Subparietal sulcus.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate sulcus (Marginal part*).r",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Circular sulcus of insula.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Collateral sulcus.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Anterior occipital sulcus*.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Opercular part of inferior frontal gyrus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital part of  inferior frontal gyrus.r",
+   "group": "Inferior frontal sulcus.r"
+  },
+  {
+   "layer": "nerve",
+   "name": "Triangular part of inferior frontal gyrus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital gyri (Frontomarginal gyrus and sulcus*).r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Paracentral gyrus and sulcus*.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Transverse frontopolar gyrus and sulcus*.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Straight gyrus (Gyrus rectus).r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lat_Fis-ant-Vertical.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior frontal sulcus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Middle frontal gyrus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital gyri.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Precentral gyrus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior frontal gyrus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior frontal sulcus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Paracentral sulcus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital sulci (H-shaped orbital sulci*).r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Orbital sulci (Lateral Orbital sulcus*).r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Olfactory sulcus.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Precentral sulcus (inferior part)*.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Precentral sulcus (Superior part)*.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Angular gyrus.r",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Supramarginal gyrus.r",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Postcentral gyrus.r",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Postcentral sulcus.r",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Precuneus.r",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior parietal lobule.r",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Intraparietal sulcus.r",
+   "group": "Parietal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior occipital gyrus and sulcus*.r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lingual gyrus.r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lateral occipital gyrus (Middle occipital gyrus*).r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Calcarine sulcus.r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cuneus.r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior occipital gyri.r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lunate sulcus.r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Transverse occipital sulcus.r",
+   "group": "Occipital lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Transverse temporal gyri.r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Temporal plane.r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior temporal gyrus (Lateral part).r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lateral occipitotemporal gyrus.r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Medial occipitotemporal gyrus (Parahippocampal*).r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior temporal sulcus.r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior temporal gyrus.r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Middle temporal gyrus.r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior temporal sulcus.r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Occipitotemporal sulcus (Lateral part*).r",
+   "group": "Temporal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Insula (Subcentral gyrus and ant. and post. sulci*).r",
+   "group": "Insula"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate gyrus and sulcus (Middle anterior part).r",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate gyrus and sulcus (Middle posterior part).r",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate gyrus and sulcus (Posterior dorsal part).r",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Cingulate gyrus (Posteroventral part*).r",
+   "group": "Limbic lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "White matter of telencephalon.r",
+   "group": "Telencephalon"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lat_Fis-ant-Horizont.r",
+   "group": "Frontal lobe"
+  },
+  {
+   "layer": "nerve",
+   "name": "Lat_Fis-post.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": " Posterior transverse collateral sulcus.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Sulcus interm_prim-Jensen.r",
+   "group": "Interlobar sulci"
+  },
+  {
+   "layer": "nerve",
+   "name": "Wing of central lobule.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Tonsil of cerebellum.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior semilunar lobule.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Superior cerebellar peduncle.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Posterior quadrangular lobule.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Peduncle of flocculus.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior semilunar lobule.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Gracile lobule.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Flocculus.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Biventral lobule.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Anterior quadrangular lobule.r",
+   "group": "Cerebellum"
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of trochlear nerve.l",
+   "group": "Grey matter of tegmentum of midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of trochlear nerve.r",
+   "group": "Grey matter of tegmentum of midbrain"
+  },
+  {
+   "layer": "nerve",
+   "name": "Anterior cochlear nucleus.r",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Posterior cochlear nucleus.l",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior salivatory nucleus.r",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Posterior cochlear nucleus.r",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Posterior nucleus of vagus nerve.l",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of hypoglossal nerve.l",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Posterior nucleus of vagus nerve.r",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of hypoglossal nerve.r",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of solitary tract.l",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus of solitary tract.r",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus ambiguus.r",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Nucleus ambiguus.l",
+   "group": "Grey matter of medulla oblongata."
+  },
+  {
+   "layer": "nerve",
+   "name": "Medulla oblongata.r",
+   "group": "Brainstem"
+  },
+  {
+   "layer": "nerve",
+   "name": "Inferior salivatory nucleus.l",
+   "group": "Grey matter of medulla oblongata."
+  }
+ ],
+ "japaneseNamed": 624,
+ "packs": {
+  "abdomen_pelvis": {
+   "structures": 508,
+   "bytes": 10430244,
+   "boneMatches": 11,
+   "offsetMM": [
+    0.5,
+    92.9,
+    58.7
+   ],
+   "presetsKept": 8,
+   "presetsDropped": [
+    "kidney-r",
+    "kidney-l"
+   ]
+  },
+  "head_neck": {
+   "structures": 1072,
+   "bytes": 18849696,
+   "boneMatches": 34,
+   "offsetMM": [
+    0.6,
+    90.8,
+    73.0
+   ],
+   "presetsKept": 7,
+   "presetsDropped": [
+    "cspine-post"
+   ]
+  },
+  "left_lower_leg": {
+   "structures": 366,
+   "bytes": 4629480,
+   "boneMatches": 16,
+   "offsetMM": [
+    -4.5,
+    107.5,
+    79.9
+   ],
+   "presetsKept": 12,
+   "presetsDropped": []
+  },
+  "left_upper_limb": {
+   "structures": 552,
+   "bytes": 10652484,
+   "boneMatches": 18,
+   "offsetMM": [
+    5.0,
+    100.9,
+    69.4
+   ],
+   "presetsKept": 13,
+   "presetsDropped": [
+    "carpal-tunnel"
+   ]
+  },
+  "right_lower_leg": {
+   "structures": 365,
+   "bytes": 4655088,
+   "boneMatches": 16,
+   "offsetMM": [
+    4.6,
+    107.1,
+    80.2
+   ],
+   "presetsKept": 12,
+   "presetsDropped": []
+  },
+  "right_upper_limb": {
+   "structures": 557,
+   "bytes": 10871112,
+   "boneMatches": 18,
+   "offsetMM": [
+    -3.7,
+    100.9,
+    71.3
+   ],
+   "presetsKept": 13,
+   "presetsDropped": [
+    "carpal-tunnel"
+   ]
+  },
+  "thorax_back": {
+   "structures": 837,
+   "bytes": 20232000,
+   "boneMatches": 32,
+   "offsetMM": [
+    0.2,
+    100.2,
+    73.8
+   ],
+   "presetsKept": 4,
+   "presetsDropped": [
+    "heart-parasternal",
+    "pectoralis-r",
+    "suprasternal"
+   ]
+  }
+ }
+}

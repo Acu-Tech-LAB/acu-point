@@ -17,10 +17,13 @@ App Store で配布しているアプリの利用規約（Apple の標準 EULA�
 
 | 素材 | 場所 | ライセンス | 表示 |
 |---|---|---|---|
-| BodyParts3D 4.0 から作った人体パック | `Content/AnatomyPacks/`、`App/Resources/BodyMap/` | CC BY 4.0 | BodyParts3D © ライフサイエンス統合データベースセンター licensed under CC表示 4.0 国際。変更内容：座標・単位の変換、メッシュの簡略化・パック化、構造の分類、表示名と色の設定。詳細は `Content/AnatomyPacks/THIRD_PARTY_NOTICES.md` |
-| JICio/tcm-3d の経穴データ | `App/Resources/Acupoints/jicio-*.json` | MIT | `App/Resources/Acupoints/JIC-LICENSE.txt`、`JIC-NOTICE.txt` |
+| Acu361 v1.0.1 から作った人体パック | `Content/AnatomyPacks/` | CC BY-SA 4.0 | Zhang Y, Reese TG, He Y, Zhu M. Acu361: Precise, Expert-Consensus Locations of the 361 WHO Standard Acupoints. Version 1.0.1, 2026. doi:10.5281/zenodo.24448101。Acu361 の人体は Z-Anatomy（CC BY-SA 4.0）、さらに BodyParts3D（CC BY-SA 2.1 日本）がもとで、脳神経は University of Dundee, CAHID（CC BY 4.0）。変更内容と除いた構造は `Content/AnatomyPacks/THIRD_PARTY_NOTICES.md` |
+| Acu361 v1.0.1 の経穴位置と経絡線 | `App/Resources/Acupoints/jicio-meridian-surface.json` | CC BY-SA 4.0 | 同上。座標系を変えただけで、位置は変えていません |
+| 構造の日本語名 | `ContentSource/acu361-names-ja.json` | CC BY-SA 4.0 | BodyParts3D の日本語名と、AI による訳（未確認）を含みます |
+| BodyParts3D 4.0 から作ったホームの人体図 | `App/Resources/BodyMap/` | CC BY 4.0 | BodyParts3D © ライフサイエンス統合データベースセンター licensed under CC表示 4.0 国際 |
+| JICio/tcm-3d の経穴一覧 | `App/Resources/Acupoints/jicio-acupoints.json` など | MIT | `App/Resources/Acupoints/JIC-LICENSE.txt`、`JIC-NOTICE.txt` |
 
-BodyParts3D の素材は CC BY 4.0 のままで、CC BY-SA 4.0 に変えていません。
+Z-Anatomy のうち、腎臓（CC BY-NC 4.0）、内耳（CC BY-NC-SA 4.0）、肺葉（出所未確認）、脳（ライセンス不明）のモデルは含めていません。
 
 ## 含まれていないもの
 

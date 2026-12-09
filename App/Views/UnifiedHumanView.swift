@@ -814,7 +814,7 @@ struct UnifiedHumanView: View {
                         ForEach(structures) { structure in
                             Button { model.select(structure: structure); showControls = false } label: {
                                 resultRow(title: structure.name, subtitle: structure.primary.structure.tissueJA,
-                                    caption: "BodyParts3D",
+                                    caption: "Acu361",
                                     color: AtlasPalette.layer(.layer(for: structure.tissue)), selected: model.selection == .structure(structure.id))
                             }.buttonStyle(.plain)
                         }

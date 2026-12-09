@@ -210,7 +210,7 @@ struct DisclaimerConsentView: View {
 
     private var datasetCard: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text("人体モデルは BodyParts3D 4.0 をもとにしています。")
+            Text("人体モデルと経穴の位置は Acu361（Z-Anatomy・BodyParts3D がもと）を使っています。")
                 .font(.subheadline)
             Text("出典とライセンスは、ホームのインフォからいつでも確認できます。")
                 .font(.caption)

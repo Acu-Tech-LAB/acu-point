@@ -2,9 +2,20 @@ import Foundation
 import Testing
 @testable import AcuEchoKit
 
-/// Version 2 is sold with BodyParts3D geometry only. Adding a source means clearing its license first.
+/// The packs carry Acu361 v1.0.1 geometry only (CC BY-SA 4.0), without the Z-Anatomy models whose
+/// licenses do not allow it. Adding a source means clearing its license first.
 @Suite struct CommercialPackTests {
-    private static let allowedSources: Set<String> = ["bodyparts3d"]
+    private static let allowedSources: Set<String> = ["acu361"]
+    /// Z-Anatomy models under CC BY-NC / BY-NC-SA (kidney, inner ear), with unanswered provenance (lung lobes),
+    /// or with no stated license (the brain: Brainder and "White matter" models).
+    private static let excludedNames: Set<String> = [
+        "Kidney.l", "Kidney.r", "Renal pelvis.l", "Renal pelvis.r",
+        "Intrarenal arteries of left kidney", "Intrarenal arteries of right kidney",
+        "Intrarenal veins of left kidney", "Intrarenal veins of right kidney",
+        "Cochlea.l", "Cochlea.r", "Vestibule.l", "Vestibule.r",
+        "Superior lobe of right lung", "Middle lobe of right lung", "Inferior lobe of right lung",
+        "Superior lobe of left lung", "Inferior lobe of left lung"]
+    private static let excludedGroups: Set<String> = ["Brainstem", "Cerebellum", "Diencephalon", "Frontal lobe", "Insula", "Limbic lobe", "Corpus striatum"]
     private static let packs: URL = {
         var url = URL(fileURLWithPath: #filePath)
         for _ in 0..<5 { url.deleteLastPathComponent() }
@@ -20,14 +31,26 @@ import Testing
             #expect(pack.structures.contains { $0.id == pack.manifest.contactSurfaceStructureID }, "\(id)")
             total += pack.structures.count
         }
-        #expect(total == 2188)
+        #expect(total == 4257)
     }
 
-    @Test func noPackOrNoticeMentionsARemovedSource() throws {
-        for id in Self.packIDs + ["."] {
-            let name = id == "." ? "THIRD_PARTY_NOTICES.md" : "manifest.json"
-            let text = try String(contentsOf: Self.packs.appendingPathComponent(id).appendingPathComponent(name), encoding: .utf8).lowercased()
-            for trace in ["z-anatomy", "z_anatomy", "zanatomy", "\"za-"] { #expect(!text.contains(trace), "\(id): \(trace)") }
+    @Test func noExcludedModelIsShipped() throws {
+        for id in Self.packIDs {
+            let data = try Data(contentsOf: Self.packs.appendingPathComponent(id).appendingPathComponent("manifest.json"))
+            let manifest = try #require(try JSONSerialization.jsonObject(with: data) as? [String: Any])
+            for structure in try #require(manifest["structures"] as? [[String: Any]]) {
+                let name = structure["nameEN"] as? String ?? ""
+                #expect(!Self.excludedNames.contains(name), "\(id): \(name)")
+                #expect(!Self.excludedGroups.contains(structure["zAnatomyGroup"] as? String ?? ""), "\(id): \(name)")
+            }
+        }
+    }
+
+    /// CC BY-SA asks for the chain of credit: Acu361, Z-Anatomy and BodyParts3D, with the license.
+    @Test func noticeCreditsEverySource() throws {
+        let text = try String(contentsOf: Self.packs.appendingPathComponent("THIRD_PARTY_NOTICES.md"), encoding: .utf8)
+        for credit in ["Acu361 v1.0.1", "10.5281/zenodo.24448101", "Z-Anatomy", "BodyParts3D", "University of Dundee", "CC BY-SA 4.0", "https://github.com/Acu-Tech-LAB/acu-point"] {
+            #expect(text.contains(credit), "\(credit)")
         }
     }
 

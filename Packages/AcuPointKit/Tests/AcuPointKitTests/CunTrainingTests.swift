@@ -72,14 +72,17 @@ final class CunTrainingTests: XCTestCase {
                 for (tenths, position, code) in samples {
                     let error = position - line.position(tenths: tenths)
                     let along = abs((error * axis).sum()), across = ((error * error).sum() - along * along).squareRoot()
-                    // Across is around the limb: points sit on their own face, and the scale follows the skin.
-                    if along > 5 || across > 25 { report.append("\(code) along \(Int(along)) across \(Int(across))") }
+                    // Acu361's points are expert-consensus places, not generated from the cun, so a point may sit up to
+                    // a third of a cun off its tick along the scale. Across is around the limb: points sit on their own
+                    // face, and the scale follows the skin.
+                    if along > unit * 0.35 || across > 25 { report.append("\(code) along \(Int(along)) across \(Int(across))") }
                 }
                 print("RULER", ruler.id, "1寸", Int(unit * 10), "/10mm", report)
                 XCTAssertTrue(report.isEmpty, "\(ruler.id): \(report)")
-                XCTAssertTrue((17...30).contains(unit), "\(ruler.id): 1寸 \(unit) mm")
-                // A forearm scale reaches the elbow only if it keeps the forearm's cun.
-                if course.id == "forearm" { XCTAssertTrue((18...23).contains(unit), "\(ruler.id): 1寸 \(unit) mm") }
+                // The Acu361 body's lower abdomen (navel to pubis, 5 cun) is about 35 mm per cun.
+                XCTAssertTrue((17...37).contains(unit), "\(ruler.id): 1寸 \(unit) mm")
+                // A forearm scale reaches the elbow only if it keeps the forearm's cun (about 21-23 mm on Acu361).
+                if course.id == "forearm" { XCTAssertTrue((18...24).contains(unit), "\(ruler.id): 1寸 \(unit) mm") }
             }
         }
     }

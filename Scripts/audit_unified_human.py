@@ -99,8 +99,8 @@ def audit(project, packs):
         },
         'coordinateEvidence': {
             'sourceFile': str(converter.relative_to(project)), 'sha256': sha(converter.read_bytes()),
-            'forward': 'JIC meters = (BP.x * .001, BP.z * .001 + .0781112, -BP.y * .001 - .1)',
-            'inverse': 'BP millimeters = (1000 * JIC.x, -1000 * (JIC.z + .1), 1000 * (JIC.y - .0781112))',
+            'forward': 'JIC meters = (P.x * .001, P.z * .001 + .0781112, -P.y * .001 - .1), P = pack millimetres (acu361_mm)',
+            'inverse': 'Pack millimetres = (1000 * JIC.x, -1000 * (JIC.z + .1), 1000 * (JIC.y - .0781112))',
             'status': 'Source conversion code evidence; modified teaching skin and individual point registration still require separate verification',
         },
         'archives': archive_rows, 'packs': pack_rows, 'conflictingGeometryVariants': conflicts,
