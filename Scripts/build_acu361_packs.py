@@ -51,6 +51,17 @@ EXCLUDED_GROUPS = {"Basal forebrain", "Brainstem", "Central mesencephalic struct
                    "Projection fibres of telencephalon", "Tectum of midbrain", "Telencephalon", "Temporal lobe",
                    "Walls of lateral ventricle", "White matter of diencephalon", "White matter of telencephalon.l", "Cranial pia"}
 EXCLUDED_NAME_PATTERN = re.compile(r"white matter of telencephalon|cerebr(al|um) |gyrus|sulcus", re.I)
+# External male genitalia, and the parts that run into the penis or scrotum: the owner asked for them to be
+# taken out (2026-12-10). The skin over them is replaced by a smooth surface (smooth_crotch below).
+GENITAL_NAMES = {"Glans penis", "Corpus cavernosum of penis", "Corpus spongiosum of penis", "Urethra",
+                 "Testis.l", "Testis.r", "Epididymis.l", "Epididymis.r", "Ductus deferens.l", "Ductus deferens.r",
+                 "Deep artery of penis.l", "Deep artery of penis.r", "Dorsal artery of penis.l", "Dorsal artery of penis.r",
+                 "Deep dorsal vein of penis", "Superficial dorsal veins of penis",
+                 "Left testicular artery", "Right testicular artery.r", "Left testicular vein", "Right testicular vein",
+                 "Superficial external pudendal artery.l", "Superficial external pudendal artery.r",
+                 "Deep external pudendal artery.l", "Deep external pudendal artery.r",
+                 "External pudendal veins.l", "External pudendal veins.r",
+                 "Genital branch of genitofemoral nerve.l", "Genital branch of genitofemoral nerve.r"}
 
 STATUS = "Acu361 v1.0.1 geometry (Z-Anatomy, CC BY-SA 4.0); NC and unlicensed parts removed; not medically reviewed"
 GAPS = ("The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
@@ -82,12 +93,96 @@ def to_app_frame(p):
     return np.stack([p[:, 0], -p[:, 2], p[:, 1]], axis=1).astype("<f4")
 
 
+def smooth_crotch(vertices, indices):
+    """Cut the penis and scrotum out of the skin (app frame, mm) and close the opening with a smooth patch.
+
+    The genitals are a finely meshed bag (edges under 11.5 mm, against 13-25 mm around it) that meets the rest of
+    the skin along one loop at their root. The bag is removed, the loop is closed with rings shrinking to its
+    centre, and the patch and the loop are faired (bi-Laplacian) with the surrounding skin held fixed, so the
+    surface runs smoothly from the pubis to the perineum."""
+    from collections import defaultdict
+    from scipy.sparse import csr_matrix
+    from scipy.sparse.linalg import spsolve
+
+    v = vertices.astype(np.float64)
+    edges = np.concatenate([indices[:, [0, 1]], indices[:, [1, 2]], indices[:, [2, 0]]])
+    length = np.linalg.norm(v[edges[:, 0]] - v[edges[:, 1]], axis=1)
+    total, count = np.zeros(len(v)), np.zeros(len(v))
+    for column in (0, 1):
+        np.add.at(total, edges[:, column], length)
+        np.add.at(count, edges[:, column], 1)
+    fine = total / np.maximum(count, 1) < 11.5
+    in_zone = fine & (np.abs(v[:, 0]) < 45) & (v[:, 2] > 650) & (v[:, 2] < 818)
+    cut = in_zone[indices].all(axis=1)
+
+    # The opening: edges used by one cut triangle, turned to run the way the kept skin runs.
+    removed = indices[cut]
+    half = np.concatenate([removed[:, [0, 1]], removed[:, [1, 2]], removed[:, [2, 0]]])
+    present = set(map(tuple, half))
+    following = {}
+    for a, b in half:
+        if (b, a) not in present:
+            assert b not in following, "the genital region must meet the skin along a single simple loop"
+            following[b] = a
+    loop = [next(iter(following))]
+    while following[loop[-1]] != loop[0]:
+        loop.append(following[loop[-1]])
+    if len(loop) != len(following):
+        raise SystemExit(f"expected one loop around the genital region, found {len(following)} edges in a loop of {len(loop)}")
+
+    ring_count = 6
+    loop = np.array(loop)
+    centre = v[loop].mean(axis=0)
+    rings, added = [loop], []
+    for r in range(1, ring_count):
+        f = r / ring_count
+        rings.append(np.arange(len(v) + len(added), len(v) + len(added) + len(loop)))
+        added += list(v[loop] * (1 - f) + centre * f)
+    centre_index = len(v) + len(added)
+    added.append(centre)
+    patch = []
+    n = len(loop)
+    for r in range(ring_count - 1):
+        outer, inner = rings[r], rings[r + 1]
+        for i in range(n):
+            j = (i + 1) % n
+            patch += [(outer[j], outer[i], inner[i]), (outer[j], inner[i], inner[j])]
+    for i in range(n):
+        patch.append((rings[-1][(i + 1) % n], rings[-1][i], centre_index))
+
+    v = np.vstack([v, np.array(added)])
+    faces = np.vstack([indices[~cut], np.array(patch)])
+    neighbours = defaultdict(set)
+    for a, b, c in faces:
+        neighbours[a] |= {b, c}
+        neighbours[b] |= {a, c}
+        neighbours[c] |= {a, b}
+    rows, cols, vals = [], [], []
+    for i, ns in neighbours.items():
+        rows.append(i); cols.append(i); vals.append(-1.0)
+        for j in ns:
+            rows.append(i); cols.append(j); vals.append(1.0 / len(ns))
+    laplacian = csr_matrix((vals, (rows, cols)), shape=(len(v), len(v)))
+    bilaplacian = (laplacian @ laplacian).tocsr()
+    free = np.concatenate([loop, np.arange(len(vertices), len(v))])
+    held = np.setdiff1d(np.arange(len(v)), free)
+    system = bilaplacian[free][:, free].tocsc()
+    rhs = -(bilaplacian[free][:, held] @ v[held])
+    for axis in range(3):
+        v[free, axis] = spsolve(system, rhs[:, axis])
+
+    used = np.unique(faces)
+    renumber = np.full(len(v), -1)
+    renumber[used] = np.arange(len(used))
+    return v[used].astype("<f4"), renumber[faces].astype("<u4")
+
+
 # Preset rays made more anterior for Acu361's posture: preset id -> medial component of the unit ray.
 STEEPER_RAY = {"femoral-triangle": 0.258819}
 
 
 def excluded(layer, name, group):
-    if name in EXCLUDED_NAMES or group in EXCLUDED_GROUPS:
+    if name in EXCLUDED_NAMES or name in GENITAL_NAMES or group in EXCLUDED_GROUPS:
         return True
     return layer == "nerve" and group != "Cranial nerves" and bool(EXCLUDED_NAME_PATTERN.search(name))
 
@@ -195,6 +290,8 @@ def main():
                 continue
             kind = tissue(layer, name, group)
             v = to_app_frame(positions)
+            if layer == "skin":
+                v, indices = smooth_crotch(v, indices)
             structures.append({"id": SKIN_ID if layer == "skin" else f"a361:{name}", "name": name, "group": group, "layer": layer,
                                "tissue": kind, "vertices": v, "indices": indices.astype("<u4"), "closed": open_edge_length(v, indices) <= MAX_OPEN_EDGE_MM,
                                "min": v.min(axis=0), "max": v.max(axis=0)})

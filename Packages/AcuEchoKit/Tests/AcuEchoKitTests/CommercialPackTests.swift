@@ -14,7 +14,10 @@ import Testing
         "Intrarenal veins of left kidney", "Intrarenal veins of right kidney",
         "Cochlea.l", "Cochlea.r", "Vestibule.l", "Vestibule.r",
         "Superior lobe of right lung", "Middle lobe of right lung", "Inferior lobe of right lung",
-        "Superior lobe of left lung", "Inferior lobe of left lung"]
+        "Superior lobe of left lung", "Inferior lobe of left lung",
+        // External male genitalia, left out at the owner's request.
+        "Glans penis", "Corpus cavernosum of penis", "Corpus spongiosum of penis", "Testis.l", "Testis.r",
+        "Epididymis.l", "Epididymis.r", "Dorsal artery of penis.l", "Dorsal artery of penis.r", "Deep dorsal vein of penis"]
     private static let excludedGroups: Set<String> = ["Brainstem", "Cerebellum", "Diencephalon", "Frontal lobe", "Insula", "Limbic lobe", "Corpus striatum"]
     private static let packs: URL = {
         var url = URL(fileURLWithPath: #filePath)
@@ -31,7 +34,7 @@ import Testing
             #expect(pack.structures.contains { $0.id == pack.manifest.contactSurfaceStructureID }, "\(id)")
             total += pack.structures.count
         }
-        #expect(total == 4257)
+        #expect(total == 4196)
     }
 
     @Test func noExcludedModelIsShipped() throws {

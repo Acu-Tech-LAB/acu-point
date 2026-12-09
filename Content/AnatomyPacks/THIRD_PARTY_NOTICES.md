@@ -16,7 +16,8 @@ Acu361's body is adapted from Z-Anatomy, which is based on BodyParts3D:
 
 ## Changes made for Acu-Point
 
-- Axes permuted into the app frame: X = x, Y = -z, Z = y (millimetres). No scaling, translation, deformation or simplification.
+- Axes permuted into the app frame: X = x, Y = -z, Z = y (millimetres). No scaling, translation or simplification.
+- External male genitalia removed: the penis, testes, epididymides, ductus deferentes, urethra and the vessels and nerves that run into them. The skin over them is cut out and the opening closed with a new smooth surface (Scripts/build_acu361_packs.py, smooth_crotch); the rest of the skin is unchanged.
 - Left out: the kidneys, renal pelvis and intrarenal vessels (Z-Anatomy credits a CC BY-NC 4.0 kidney model); the cochlea and vestibule (CC BY-NC-SA 4.0 inner ear); the lung lobes (provenance not answered); the brain (the "Brainder" and "White matter" models have no stated license).
 - Meshes split into seven regional packs; structures classified by tissue; Japanese names added (from BodyParts3D where the English name matches, otherwise translated with AI and not yet reviewed).
 

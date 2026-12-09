@@ -8,9 +8,9 @@
   },
   "summary": {
     "packCount": 7,
-    "packStructureRecordCount": 4257,
-    "uniqueLegacyStructureIDCount": 2540,
-    "repeatedLegacyStructureIDCount": 1066,
+    "packStructureRecordCount": 4196,
+    "uniqueLegacyStructureIDCount": 2513,
+    "repeatedLegacyStructureIDCount": 1047,
     "differentGeometryUnderSameLegacyIDCount": 0,
     "uniqueStoredSkinGeometryCount": 1,
     "uniqueRuntimeSkinGeometryCount": 1,
@@ -45,13 +45,13 @@
   "packs": [
     {
       "packID": "abdomen_pelvis",
-      "packVersion": "a361-f9ad61bfdb9d",
-      "manifestSHA256": "cc02fc223396da3fd0e90ac7c0c627cbcf2cec03b466ba97d43ac2d0e9b9e4a5",
-      "computeSHA256": "f9ad61bfdb9d3fa1f4568a55f2841d9e3dd6ba4fdb0d4b02bf747cda3d2c1b41",
+      "packVersion": "a361-c3fc708e9553",
+      "manifestSHA256": "9bea5e965af7f2cd330baebe429324847ac06024abd31dcdeba7cf1c36290291",
+      "computeSHA256": "c3fc708e955300ffcf1dc5862ad61515477a32fc1c1c63545040daecbc8072a9",
       "coordinateFrameID": "acu361_mm",
-      "recordCount": 508,
+      "recordCount": 485,
       "sourceCounts": {
-        "acu361": 508
+        "acu361": 485
       },
       "skin": {
         "packID": "abdomen_pelvis",
@@ -60,12 +60,12 @@
         "sourceAssetIDs": [
           "Skin"
         ],
-        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "vertexCount": 28271,
-        "triangleCount": 50876,
+        "storedGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "vertexCount": 27963,
+        "triangleCount": 50260,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "runtimeTriangleCount": 50876
+        "runtimeFilteredGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "runtimeTriangleCount": 50260
       },
       "knownGaps": [
         "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
@@ -75,9 +75,9 @@
     },
     {
       "packID": "head_neck",
-      "packVersion": "a361-cd70cc17ef9e",
-      "manifestSHA256": "1007197852e500bf5d651a09d33654be7636f2dc20ec8013e2abfef155c1690f",
-      "computeSHA256": "cd70cc17ef9ec98d34c8541f04b7f61f1ec45ce38d87cd7cc7590051159a10a6",
+      "packVersion": "a361-ae691dbd7de1",
+      "manifestSHA256": "7cbc211fdc7a43d72565e16e8538e735bf78a0622b708a5a7c192a1a01be4645",
+      "computeSHA256": "ae691dbd7de19cc6e35e60a767ea3a66127ff08fa973acdee05fd48d024dfed4",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 1072,
       "sourceCounts": {
@@ -90,12 +90,12 @@
         "sourceAssetIDs": [
           "Skin"
         ],
-        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "vertexCount": 28271,
-        "triangleCount": 50876,
+        "storedGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "vertexCount": 27963,
+        "triangleCount": 50260,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "runtimeTriangleCount": 50876
+        "runtimeFilteredGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "runtimeTriangleCount": 50260
       },
       "knownGaps": [
         "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
@@ -105,13 +105,13 @@
     },
     {
       "packID": "left_lower_leg",
-      "packVersion": "a361-56f736c66e09",
-      "manifestSHA256": "3d5c7597f3fbb95229b188f6e69aedc32089d752bc5b2b8b0e14a7b8c89e29cb",
-      "computeSHA256": "56f736c66e09f6bd10de042500d52bf5650c4da79289487acad8e42ab4115756",
+      "packVersion": "a361-09cf66f38e2e",
+      "manifestSHA256": "b04de5e8b532f8dbbf43a9c8e9757840c5cf068047c0e1b280d41c9db3c12875",
+      "computeSHA256": "09cf66f38e2e41e1516ad190e38de679bc8ffd7ad7d8fb9690bf09af9d219fc2",
       "coordinateFrameID": "acu361_mm",
-      "recordCount": 366,
+      "recordCount": 357,
       "sourceCounts": {
-        "acu361": 366
+        "acu361": 357
       },
       "skin": {
         "packID": "left_lower_leg",
@@ -120,12 +120,12 @@
         "sourceAssetIDs": [
           "Skin"
         ],
-        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "vertexCount": 28271,
-        "triangleCount": 50876,
+        "storedGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "vertexCount": 27963,
+        "triangleCount": 50260,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "runtimeTriangleCount": 50876
+        "runtimeFilteredGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "runtimeTriangleCount": 50260
       },
       "knownGaps": [
         "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
@@ -135,13 +135,13 @@
     },
     {
       "packID": "left_upper_limb",
-      "packVersion": "a361-3ff4a3f52e0d",
-      "manifestSHA256": "ad2bb5a04f04110edf773926052908ed881d3571fa8cc21205a6d026cfdf1e44",
-      "computeSHA256": "3ff4a3f52e0d925a1c2b6d7ac718d633fa5dbbe3dc3b1a89cfce8cc2e8485d25",
+      "packVersion": "a361-4cca77778099",
+      "manifestSHA256": "eceaf9e4af5fe521a1e57e62a8542938b080d8b24b3f506fac203b2962363ada",
+      "computeSHA256": "4cca7777809979130a011fc99c62f25270cca35ed0aec2b22fdbaf8e1641e5e1",
       "coordinateFrameID": "acu361_mm",
-      "recordCount": 552,
+      "recordCount": 543,
       "sourceCounts": {
-        "acu361": 552
+        "acu361": 543
       },
       "skin": {
         "packID": "left_upper_limb",
@@ -150,12 +150,12 @@
         "sourceAssetIDs": [
           "Skin"
         ],
-        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "vertexCount": 28271,
-        "triangleCount": 50876,
+        "storedGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "vertexCount": 27963,
+        "triangleCount": 50260,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "runtimeTriangleCount": 50876
+        "runtimeFilteredGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "runtimeTriangleCount": 50260
       },
       "knownGaps": [
         "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
@@ -165,13 +165,13 @@
     },
     {
       "packID": "right_lower_leg",
-      "packVersion": "a361-019101c5e404",
-      "manifestSHA256": "8a35b1bf323d052acfb19e1ce79290dce5c48a9c5c954716e786555c24d80956",
-      "computeSHA256": "019101c5e4044d35bf6b93104a3efe068c286cc059837999d3d5496e7b8c8086",
+      "packVersion": "a361-999a7360c17a",
+      "manifestSHA256": "91e76f60387d8f365488034956e52833c678b4b1a2825b6d08c87790bb5c8f95",
+      "computeSHA256": "999a7360c17a35cc78a01b4d44147f2ab3deb08d4c9d85ca4f0fa395be23acae",
       "coordinateFrameID": "acu361_mm",
-      "recordCount": 365,
+      "recordCount": 355,
       "sourceCounts": {
-        "acu361": 365
+        "acu361": 355
       },
       "skin": {
         "packID": "right_lower_leg",
@@ -180,12 +180,12 @@
         "sourceAssetIDs": [
           "Skin"
         ],
-        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "vertexCount": 28271,
-        "triangleCount": 50876,
+        "storedGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "vertexCount": 27963,
+        "triangleCount": 50260,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "runtimeTriangleCount": 50876
+        "runtimeFilteredGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "runtimeTriangleCount": 50260
       },
       "knownGaps": [
         "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
@@ -195,13 +195,13 @@
     },
     {
       "packID": "right_upper_limb",
-      "packVersion": "a361-eeb57fad9ff0",
-      "manifestSHA256": "aaf41037a9a2f47733421c99f0c284bdd6d1625a0654863deedb18e202b25047",
-      "computeSHA256": "eeb57fad9ff0b0233b8ee0212c53f4da6eb99c1d904586257842dbec54e9e85b",
+      "packVersion": "a361-a1f075891e65",
+      "manifestSHA256": "7c422f3d01e4baa445452bef496940a16b58556220c2f44ce4b43dc8734ab2f0",
+      "computeSHA256": "a1f075891e65c99bf13e41aafded78694b5f6c75dfd4722be1f749d22937fd78",
       "coordinateFrameID": "acu361_mm",
-      "recordCount": 557,
+      "recordCount": 547,
       "sourceCounts": {
-        "acu361": 557
+        "acu361": 547
       },
       "skin": {
         "packID": "right_upper_limb",
@@ -210,12 +210,12 @@
         "sourceAssetIDs": [
           "Skin"
         ],
-        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "vertexCount": 28271,
-        "triangleCount": 50876,
+        "storedGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "vertexCount": 27963,
+        "triangleCount": 50260,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "runtimeTriangleCount": 50876
+        "runtimeFilteredGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "runtimeTriangleCount": 50260
       },
       "knownGaps": [
         "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
@@ -225,9 +225,9 @@
     },
     {
       "packID": "thorax_back",
-      "packVersion": "a361-e349697d2a41",
-      "manifestSHA256": "0bc36596d60893582fac60bfbed86cab12590c2cf5a0c2752c1dfb8d1425542d",
-      "computeSHA256": "e349697d2a418a0a405dfdfa969a4cb5d0fa25da433506790acf33a0097e33e9",
+      "packVersion": "a361-1e43114edc10",
+      "manifestSHA256": "5c937a7d090b5e50396da9fe7582cacbf2e484e0685409d1da7e873a7b050dc9",
+      "computeSHA256": "1e43114edc1055448c74096c62519ad406bd50c3448ac6d3dc8f66dbeb5787cd",
       "coordinateFrameID": "acu361_mm",
       "recordCount": 837,
       "sourceCounts": {
@@ -240,12 +240,12 @@
         "sourceAssetIDs": [
           "Skin"
         ],
-        "storedGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "vertexCount": 28271,
-        "triangleCount": 50876,
+        "storedGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "vertexCount": 27963,
+        "triangleCount": 50260,
         "positionStatus": "source",
-        "runtimeFilteredGeometrySHA256": "91661f6f50c5c703258371471963f252ca142facfce557b78bcebdc7a40c192d",
-        "runtimeTriangleCount": 50876
+        "runtimeFilteredGeometrySHA256": "19300f335bdd4b371d820e7dbf03b578736f5db17b3d9fbc36fa34fd38e77800",
+        "runtimeTriangleCount": 50260
       },
       "knownGaps": [
         "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",

@@ -2,7 +2,7 @@
  "source": "Acu361 v1.0.1 (9a5ccc1dd5b9458bf624e7be539d5cc87d81f33b)",
  "frame": "acu361_mm",
  "transform": "X = x, Y = -z, Z = y (mm); no other change",
- "kept": 2543,
+ "kept": 2515,
  "removed": [
   {
    "layer": "organ",
@@ -41,6 +41,11 @@
   },
   {
    "layer": "organ",
+   "name": "Urethra",
+   "group": "Urinary system"
+  },
+  {
+   "layer": "organ",
    "name": "Renal pelvis.l",
    "group": "Urinary system"
   },
@@ -48,6 +53,51 @@
    "layer": "organ",
    "name": "Renal pelvis.r",
    "group": "Urinary system"
+  },
+  {
+   "layer": "organ",
+   "name": "Testis.r",
+   "group": "Male internal genitalia"
+  },
+  {
+   "layer": "organ",
+   "name": "Testis.l",
+   "group": "Male internal genitalia"
+  },
+  {
+   "layer": "organ",
+   "name": "Epididymis.r",
+   "group": "Male internal genitalia"
+  },
+  {
+   "layer": "organ",
+   "name": "Epididymis.l",
+   "group": "Male internal genitalia"
+  },
+  {
+   "layer": "organ",
+   "name": "Ductus deferens.l",
+   "group": "Male internal genitalia"
+  },
+  {
+   "layer": "organ",
+   "name": "Ductus deferens.r",
+   "group": "Male internal genitalia"
+  },
+  {
+   "layer": "organ",
+   "name": "Glans penis",
+   "group": "Penis"
+  },
+  {
+   "layer": "organ",
+   "name": "Corpus cavernosum of penis",
+   "group": "Penis"
+  },
+  {
+   "layer": "organ",
+   "name": "Corpus spongiosum of penis",
+   "group": "Penis"
   },
   {
    "layer": "vessel",
@@ -61,6 +111,26 @@
   },
   {
    "layer": "vessel",
+   "name": "Right testicular artery.r",
+   "group": "Abdominal aorta"
+  },
+  {
+   "layer": "vessel",
+   "name": "Deep artery of penis.l",
+   "group": "Internal pudendal artery.l"
+  },
+  {
+   "layer": "vessel",
+   "name": "Dorsal artery of penis.r",
+   "group": "Internal pudendal artery.r"
+  },
+  {
+   "layer": "vessel",
+   "name": "Dorsal artery of penis.l",
+   "group": "Internal pudendal artery.l"
+  },
+  {
+   "layer": "vessel",
    "name": "Intrarenal veins of right kidney",
    "group": "Right renal vein"
   },
@@ -68,6 +138,66 @@
    "layer": "vessel",
    "name": "Intrarenal veins of left kidney",
    "group": "Left renal vein"
+  },
+  {
+   "layer": "vessel",
+   "name": "Right testicular vein",
+   "group": "Inferior vena cava (abdominal part)"
+  },
+  {
+   "layer": "vessel",
+   "name": "Deep dorsal vein of penis",
+   "group": "Internal iliac vein.r"
+  },
+  {
+   "layer": "vessel",
+   "name": "Superficial dorsal veins of penis",
+   "group": "External pudendal veins.r"
+  },
+  {
+   "layer": "vessel",
+   "name": "Deep artery of penis.r",
+   "group": "Internal pudendal artery.r"
+  },
+  {
+   "layer": "vessel",
+   "name": "Left testicular artery",
+   "group": "Abdominal aorta"
+  },
+  {
+   "layer": "vessel",
+   "name": "Left testicular vein",
+   "group": "Left renal vein"
+  },
+  {
+   "layer": "vessel",
+   "name": "External pudendal veins.r",
+   "group": "Great saphenous vein.r"
+  },
+  {
+   "layer": "vessel",
+   "name": "External pudendal veins.l",
+   "group": "Great saphenous vein.l"
+  },
+  {
+   "layer": "vessel",
+   "name": "Superficial external pudendal artery.r",
+   "group": "Femoral artery.r"
+  },
+  {
+   "layer": "vessel",
+   "name": "Deep external pudendal artery.r",
+   "group": "Femoral artery.r"
+  },
+  {
+   "layer": "vessel",
+   "name": "Superficial external pudendal artery.l",
+   "group": "Femoral artery.l"
+  },
+  {
+   "layer": "vessel",
+   "name": "Deep external pudendal artery.l",
+   "group": "Femoral artery.l"
   },
   {
    "layer": "nerve",
@@ -776,6 +906,16 @@
   },
   {
    "layer": "nerve",
+   "name": "Genital branch of genitofemoral nerve.r",
+   "group": "Genitofemoral nerve.r"
+  },
+  {
+   "layer": "nerve",
+   "name": "Genital branch of genitofemoral nerve.l",
+   "group": "Genitofemoral nerve.l"
+  },
+  {
+   "layer": "nerve",
    "name": "Vestibule.r",
    "group": "Internal ear"
   },
@@ -1353,8 +1493,8 @@
  "japaneseNamed": 624,
  "packs": {
   "abdomen_pelvis": {
-   "structures": 508,
-   "bytes": 10430244,
+   "structures": 485,
+   "bytes": 10220700,
    "boneMatches": 11,
    "offsetMM": [
     0.5,
@@ -1369,7 +1509,7 @@
   },
   "head_neck": {
    "structures": 1072,
-   "bytes": 18849696,
+   "bytes": 18838608,
    "boneMatches": 34,
    "offsetMM": [
     0.6,
@@ -1382,8 +1522,8 @@
    ]
   },
   "left_lower_leg": {
-   "structures": 366,
-   "bytes": 4629480,
+   "structures": 357,
+   "bytes": 4543320,
    "boneMatches": 16,
    "offsetMM": [
     -4.5,
@@ -1394,8 +1534,8 @@
    "presetsDropped": []
   },
   "left_upper_limb": {
-   "structures": 552,
-   "bytes": 10652484,
+   "structures": 543,
+   "bytes": 10566324,
    "boneMatches": 18,
    "offsetMM": [
     5.0,
@@ -1408,8 +1548,8 @@
    ]
   },
   "right_lower_leg": {
-   "structures": 365,
-   "bytes": 4655088,
+   "structures": 355,
+   "bytes": 4560192,
    "boneMatches": 16,
    "offsetMM": [
     4.6,
@@ -1420,8 +1560,8 @@
    "presetsDropped": []
   },
   "right_upper_limb": {
-   "structures": 557,
-   "bytes": 10871112,
+   "structures": 547,
+   "bytes": 10776216,
    "boneMatches": 18,
    "offsetMM": [
     -3.7,
@@ -1435,7 +1575,7 @@
   },
   "thorax_back": {
    "structures": 837,
-   "bytes": 20232000,
+   "bytes": 20220912,
    "boneMatches": 32,
    "offsetMM": [
     0.2,

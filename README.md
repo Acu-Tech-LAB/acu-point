@@ -4,7 +4,7 @@
 
 - SwiftUI + RealityKit、iOS / iPadOS 18 以降
 - 経穴362コード（670点）、14経脈、骨度の物差しトレーニング、取穴位置4択、国試形式のクイズ
-- 人体モデルと経穴位置：[Acu361 v1.0.1](https://github.com/Elwyn921/Acu361)（Z-Anatomy・BodyParts3D がもと。腎臓・内耳・肺葉・脳は除外）
+- 人体モデルと経穴位置：[Acu361 v1.0.1](https://github.com/Elwyn921/Acu361)（Z-Anatomy・BodyParts3D がもと。腎臓・内耳・肺葉・脳と男性外性器は除外）
 
 ## ビルド
 

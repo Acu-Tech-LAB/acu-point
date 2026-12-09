@@ -16,7 +16,7 @@ struct AnatomyLicenseDisclosure: View {
             Link("BodyParts3D", destination: URL(string: "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html")!)
             Text("脳神経：Cranial Nerves and Foramina - by University of Dundee, CAHID - CC-BY 4.0")
             Link("CC BY-SA 4.0 利用条件", destination: URL(string: "https://creativecommons.org/licenses/by-sa/4.0/deed.ja")!)
-            Text("変更：座標軸の入れ替え（形は変えていません）、7部位への分割、構造の分類、日本語名と色の追加を行いました。腎臓・内耳・肺葉・脳は、利用条件が合わないか確認できないため除いています。日本語名の多くはAIによる訳で、未確認です。Acu361・Z-Anatomy・BodyParts3D の作者による本アプリの推奨・承認を意味しません。")
+            Text("変更：座標軸の入れ替え、7部位への分割、構造の分類、日本語名と色の追加を行いました。男性外性器とそこへ向かう血管・神経は除き、その部分の皮膚は切り取って滑らかな面で塞いでいます。ほかの形は変えていません。腎臓・内耳・肺葉・脳は、利用条件が合わないか確認できないため除いています。日本語名の多くはAIによる訳で、未確認です。Acu361・Z-Anatomy・BodyParts3D の作者による本アプリの推奨・承認を意味しません。")
             Text("変更した人体データと本アプリのソースコードは、CC BY-SA 4.0 で公開しています。")
             Link("Acu-Point ソースコード", destination: URL(string: "https://github.com/Acu-Tech-LAB/acu-point")!)
 

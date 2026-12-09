@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "packID": "left_lower_leg",
- "packVersion": "a361-56f736c66e09",
+ "packVersion": "a361-09cf66f38e2e",
  "title": "左下肢",
  "group": "下肢",
  "side": "left",
@@ -39,9 +39,9 @@
   ]
  },
  "computeFile": "compute.bin",
- "computeSHA256": "56f736c66e09f6bd10de042500d52bf5650c4da79289487acad8e42ab4115756",
+ "computeSHA256": "09cf66f38e2e41e1516ad190e38de679bc8ffd7ad7d8fb9690bf09af9d219fc2",
  "displayFile": "compute.bin",
- "displaySHA256": "56f736c66e09f6bd10de042500d52bf5650c4da79289487acad8e42ab4115756",
+ "displaySHA256": "09cf66f38e2e41e1516ad190e38de679bc8ffd7ad7d8fb9690bf09af9d219fc2",
  "geometryPolicy": "acu361_fixed",
  "encoding": "float32 LE xyz vertices, uint32 LE triangle indices, per structure offsets",
  "contactSurfaceStructureID": "a361:Skin",
@@ -52,10 +52,10 @@
   "cartilage": 9,
   "muscle": 90,
   "fascia": 14,
-  "organ": 18,
-  "artery": 48,
-  "vein": 29,
-  "nerve": 37
+  "organ": 15,
+  "artery": 44,
+  "vein": 28,
+  "nerve": 36
  },
  "knownGaps": [
   "The kidneys, inner ear, lung lobes and brain are left out because their licenses forbid commercial use or are unknown.",
@@ -310,16 +310,16 @@
    "geometrySource": "acu361",
    "zAnatomyGroup": "Integument",
    "compute": {
-    "vertexCount": 28271,
-    "triangleCount": 50876,
+    "vertexCount": 27963,
+    "triangleCount": 50260,
     "vertexByteOffset": 0,
-    "indexByteOffset": 339252
+    "indexByteOffset": 335556
    },
    "display": {
-    "vertexCount": 28271,
-    "triangleCount": 50876,
+    "vertexCount": 27963,
+    "triangleCount": 50260,
     "vertexByteOffset": 0,
-    "indexByteOffset": 339252
+    "indexByteOffset": 335556
    },
    "boundsMM": {
     "min": [
@@ -353,14 +353,14 @@
    "compute": {
     "vertexCount": 140,
     "triangleCount": 276,
-    "vertexByteOffset": 949764,
-    "indexByteOffset": 951444
+    "vertexByteOffset": 938676,
+    "indexByteOffset": 940356
    },
    "display": {
     "vertexCount": 140,
     "triangleCount": 276,
-    "vertexByteOffset": 949764,
-    "indexByteOffset": 951444
+    "vertexByteOffset": 938676,
+    "indexByteOffset": 940356
    },
    "boundsMM": {
     "min": [
@@ -394,14 +394,14 @@
    "compute": {
     "vertexCount": 677,
     "triangleCount": 1350,
-    "vertexByteOffset": 954756,
-    "indexByteOffset": 962880
+    "vertexByteOffset": 943668,
+    "indexByteOffset": 951792
    },
    "display": {
     "vertexCount": 677,
     "triangleCount": 1350,
-    "vertexByteOffset": 954756,
-    "indexByteOffset": 962880
+    "vertexByteOffset": 943668,
+    "indexByteOffset": 951792
    },
    "boundsMM": {
     "min": [
@@ -435,14 +435,14 @@
    "compute": {
     "vertexCount": 726,
     "triangleCount": 1448,
-    "vertexByteOffset": 979080,
-    "indexByteOffset": 987792
+    "vertexByteOffset": 967992,
+    "indexByteOffset": 976704
    },
    "display": {
     "vertexCount": 726,
     "triangleCount": 1448,
-    "vertexByteOffset": 979080,
-    "indexByteOffset": 987792
+    "vertexByteOffset": 967992,
+    "indexByteOffset": 976704
    },
    "boundsMM": {
     "min": [
@@ -476,14 +476,14 @@
    "compute": {
     "vertexCount": 368,
     "triangleCount": 732,
-    "vertexByteOffset": 1005168,
-    "indexByteOffset": 1009584
+    "vertexByteOffset": 994080,
+    "indexByteOffset": 998496
    },
    "display": {
     "vertexCount": 368,
     "triangleCount": 732,
-    "vertexByteOffset": 1005168,
-    "indexByteOffset": 1009584
+    "vertexByteOffset": 994080,
+    "indexByteOffset": 998496
    },
    "boundsMM": {
     "min": [
@@ -517,14 +517,14 @@
    "compute": {
     "vertexCount": 501,
     "triangleCount": 998,
-    "vertexByteOffset": 1018368,
-    "indexByteOffset": 1024380
+    "vertexByteOffset": 1007280,
+    "indexByteOffset": 1013292
    },
    "display": {
     "vertexCount": 501,
     "triangleCount": 998,
-    "vertexByteOffset": 1018368,
-    "indexByteOffset": 1024380
+    "vertexByteOffset": 1007280,
+    "indexByteOffset": 1013292
    },
    "boundsMM": {
     "min": [
@@ -558,14 +558,14 @@
    "compute": {
     "vertexCount": 224,
     "triangleCount": 444,
-    "vertexByteOffset": 1036356,
-    "indexByteOffset": 1039044
+    "vertexByteOffset": 1025268,
+    "indexByteOffset": 1027956
    },
    "display": {
     "vertexCount": 224,
     "triangleCount": 444,
-    "vertexByteOffset": 1036356,
-    "indexByteOffset": 1039044
+    "vertexByteOffset": 1025268,
+    "indexByteOffset": 1027956
    },
    "boundsMM": {
     "min": [
@@ -599,14 +599,14 @@
    "compute": {
     "vertexCount": 321,
     "triangleCount": 638,
-    "vertexByteOffset": 1044372,
-    "indexByteOffset": 1048224
+    "vertexByteOffset": 1033284,
+    "indexByteOffset": 1037136
    },
    "display": {
     "vertexCount": 321,
     "triangleCount": 638,
-    "vertexByteOffset": 1044372,
-    "indexByteOffset": 1048224
+    "vertexByteOffset": 1033284,
+    "indexByteOffset": 1037136
    },
    "boundsMM": {
     "min": [
@@ -640,14 +640,14 @@
    "compute": {
     "vertexCount": 498,
     "triangleCount": 992,
-    "vertexByteOffset": 1055880,
-    "indexByteOffset": 1061856
+    "vertexByteOffset": 1044792,
+    "indexByteOffset": 1050768
    },
    "display": {
     "vertexCount": 498,
     "triangleCount": 992,
-    "vertexByteOffset": 1055880,
-    "indexByteOffset": 1061856
+    "vertexByteOffset": 1044792,
+    "indexByteOffset": 1050768
    },
    "boundsMM": {
     "min": [
@@ -681,14 +681,14 @@
    "compute": {
     "vertexCount": 546,
     "triangleCount": 1088,
-    "vertexByteOffset": 1073760,
-    "indexByteOffset": 1080312
+    "vertexByteOffset": 1062672,
+    "indexByteOffset": 1069224
    },
    "display": {
     "vertexCount": 546,
     "triangleCount": 1088,
-    "vertexByteOffset": 1073760,
-    "indexByteOffset": 1080312
+    "vertexByteOffset": 1062672,
+    "indexByteOffset": 1069224
    },
    "boundsMM": {
     "min": [
@@ -722,14 +722,14 @@
    "compute": {
     "vertexCount": 449,
     "triangleCount": 894,
-    "vertexByteOffset": 1093368,
-    "indexByteOffset": 1098756
+    "vertexByteOffset": 1082280,
+    "indexByteOffset": 1087668
    },
    "display": {
     "vertexCount": 449,
     "triangleCount": 894,
-    "vertexByteOffset": 1093368,
-    "indexByteOffset": 1098756
+    "vertexByteOffset": 1082280,
+    "indexByteOffset": 1087668
    },
    "boundsMM": {
     "min": [
@@ -763,14 +763,14 @@
    "compute": {
     "vertexCount": 347,
     "triangleCount": 690,
-    "vertexByteOffset": 1109484,
-    "indexByteOffset": 1113648
+    "vertexByteOffset": 1098396,
+    "indexByteOffset": 1102560
    },
    "display": {
     "vertexCount": 347,
     "triangleCount": 690,
-    "vertexByteOffset": 1109484,
-    "indexByteOffset": 1113648
+    "vertexByteOffset": 1098396,
+    "indexByteOffset": 1102560
    },
    "boundsMM": {
     "min": [
@@ -804,14 +804,14 @@
    "compute": {
     "vertexCount": 409,
     "triangleCount": 814,
-    "vertexByteOffset": 1121928,
-    "indexByteOffset": 1126836
+    "vertexByteOffset": 1110840,
+    "indexByteOffset": 1115748
    },
    "display": {
     "vertexCount": 409,
     "triangleCount": 814,
-    "vertexByteOffset": 1121928,
-    "indexByteOffset": 1126836
+    "vertexByteOffset": 1110840,
+    "indexByteOffset": 1115748
    },
    "boundsMM": {
     "min": [
@@ -845,14 +845,14 @@
    "compute": {
     "vertexCount": 419,
     "triangleCount": 834,
-    "vertexByteOffset": 1136604,
-    "indexByteOffset": 1141632
+    "vertexByteOffset": 1125516,
+    "indexByteOffset": 1130544
    },
    "display": {
     "vertexCount": 419,
     "triangleCount": 834,
-    "vertexByteOffset": 1136604,
-    "indexByteOffset": 1141632
+    "vertexByteOffset": 1125516,
+    "indexByteOffset": 1130544
    },
    "boundsMM": {
     "min": [
@@ -886,14 +886,14 @@
    "compute": {
     "vertexCount": 120,
     "triangleCount": 236,
-    "vertexByteOffset": 1151640,
-    "indexByteOffset": 1153080
+    "vertexByteOffset": 1140552,
+    "indexByteOffset": 1141992
    },
    "display": {
     "vertexCount": 120,
     "triangleCount": 236,
-    "vertexByteOffset": 1151640,
-    "indexByteOffset": 1153080
+    "vertexByteOffset": 1140552,
+    "indexByteOffset": 1141992
    },
    "boundsMM": {
     "min": [
@@ -927,14 +927,14 @@
    "compute": {
     "vertexCount": 235,
     "triangleCount": 466,
-    "vertexByteOffset": 1155912,
-    "indexByteOffset": 1158732
+    "vertexByteOffset": 1144824,
+    "indexByteOffset": 1147644
    },
    "display": {
     "vertexCount": 235,
     "triangleCount": 466,
-    "vertexByteOffset": 1155912,
-    "indexByteOffset": 1158732
+    "vertexByteOffset": 1144824,
+    "indexByteOffset": 1147644
    },
    "boundsMM": {
     "min": [
@@ -968,14 +968,14 @@
    "compute": {
     "vertexCount": 141,
     "triangleCount": 278,
-    "vertexByteOffset": 1164324,
-    "indexByteOffset": 1166016
+    "vertexByteOffset": 1153236,
+    "indexByteOffset": 1154928
    },
    "display": {
     "vertexCount": 141,
     "triangleCount": 278,
-    "vertexByteOffset": 1164324,
-    "indexByteOffset": 1166016
+    "vertexByteOffset": 1153236,
+    "indexByteOffset": 1154928
    },
    "boundsMM": {
     "min": [
@@ -1009,14 +1009,14 @@
    "compute": {
     "vertexCount": 120,
     "triangleCount": 236,
-    "vertexByteOffset": 1169352,
-    "indexByteOffset": 1170792
+    "vertexByteOffset": 1158264,
+    "indexByteOffset": 1159704
    },
    "display": {
     "vertexCount": 120,
     "triangleCount": 236,
-    "vertexByteOffset": 1169352,
-    "indexByteOffset": 1170792
+    "vertexByteOffset": 1158264,
+    "indexByteOffset": 1159704
    },
    "boundsMM": {
     "min": [
@@ -1050,14 +1050,14 @@
    "compute": {
     "vertexCount": 161,
     "triangleCount": 318,
-    "vertexByteOffset": 1173624,
-    "indexByteOffset": 1175556
+    "vertexByteOffset": 1162536,
+    "indexByteOffset": 1164468
    },
    "display": {
     "vertexCount": 161,
     "triangleCount": 318,
-    "vertexByteOffset": 1173624,
-    "indexByteOffset": 1175556
+    "vertexByteOffset": 1162536,
+    "indexByteOffset": 1164468
    },
    "boundsMM": {
     "min": [
@@ -1091,14 +1091,14 @@
    "compute": {
     "vertexCount": 193,
     "triangleCount": 382,
-    "vertexByteOffset": 1179372,
-    "indexByteOffset": 1181688
+    "vertexByteOffset": 1168284,
+    "indexByteOffset": 1170600
    },
    "display": {
     "vertexCount": 193,
     "triangleCount": 382,
-    "vertexByteOffset": 1179372,
-    "indexByteOffset": 1181688
+    "vertexByteOffset": 1168284,
+    "indexByteOffset": 1170600
    },
    "boundsMM": {
     "min": [
@@ -1132,14 +1132,14 @@
    "compute": {
     "vertexCount": 202,
     "triangleCount": 400,
-    "vertexByteOffset": 1186272,
-    "indexByteOffset": 1188696
+    "vertexByteOffset": 1175184,
+    "indexByteOffset": 1177608
    },
    "display": {
     "vertexCount": 202,
     "triangleCount": 400,
-    "vertexByteOffset": 1186272,
-    "indexByteOffset": 1188696
+    "vertexByteOffset": 1175184,
+    "indexByteOffset": 1177608
    },
    "boundsMM": {
     "min": [
@@ -1173,14 +1173,14 @@
    "compute": {
     "vertexCount": 226,
     "triangleCount": 448,
-    "vertexByteOffset": 1193496,
-    "indexByteOffset": 1196208
+    "vertexByteOffset": 1182408,
+    "indexByteOffset": 1185120
    },
    "display": {
     "vertexCount": 226,
     "triangleCount": 448,
-    "vertexByteOffset": 1193496,
-    "indexByteOffset": 1196208
+    "vertexByteOffset": 1182408,
+    "indexByteOffset": 1185120
    },
    "boundsMM": {
     "min": [
@@ -1214,14 +1214,14 @@
    "compute": {
     "vertexCount": 110,
     "triangleCount": 216,
-    "vertexByteOffset": 1201584,
-    "indexByteOffset": 1202904
+    "vertexByteOffset": 1190496,
+    "indexByteOffset": 1191816
    },
    "display": {
     "vertexCount": 110,
     "triangleCount": 216,
-    "vertexByteOffset": 1201584,
-    "indexByteOffset": 1202904
+    "vertexByteOffset": 1190496,
+    "indexByteOffset": 1191816
    },
    "boundsMM": {
     "min": [
@@ -1255,14 +1255,14 @@
    "compute": {
     "vertexCount": 268,
     "triangleCount": 532,
-    "vertexByteOffset": 1205496,
-    "indexByteOffset": 1208712
+    "vertexByteOffset": 1194408,
+    "indexByteOffset": 1197624
    },
    "display": {
     "vertexCount": 268,
     "triangleCount": 532,
-    "vertexByteOffset": 1205496,
-    "indexByteOffset": 1208712
+    "vertexByteOffset": 1194408,
+    "indexByteOffset": 1197624
    },
    "boundsMM": {
     "min": [
@@ -1296,14 +1296,14 @@
    "compute": {
     "vertexCount": 215,
     "triangleCount": 426,
-    "vertexByteOffset": 1215096,
-    "indexByteOffset": 1217676
+    "vertexByteOffset": 1204008,
+    "indexByteOffset": 1206588
    },
    "display": {
     "vertexCount": 215,
     "triangleCount": 426,
-    "vertexByteOffset": 1215096,
-    "indexByteOffset": 1217676
+    "vertexByteOffset": 1204008,
+    "indexByteOffset": 1206588
    },
    "boundsMM": {
     "min": [
@@ -1337,14 +1337,14 @@
    "compute": {
     "vertexCount": 232,
     "triangleCount": 460,
-    "vertexByteOffset": 1222788,
-    "indexByteOffset": 1225572
+    "vertexByteOffset": 1211700,
+    "indexByteOffset": 1214484
    },
    "display": {
     "vertexCount": 232,
     "triangleCount": 460,
-    "vertexByteOffset": 1222788,
-    "indexByteOffset": 1225572
+    "vertexByteOffset": 1211700,
+    "indexByteOffset": 1214484
    },
    "boundsMM": {
     "min": [
@@ -1378,14 +1378,14 @@
    "compute": {
     "vertexCount": 232,
     "triangleCount": 460,
-    "vertexByteOffset": 1231092,
-    "indexByteOffset": 1233876
+    "vertexByteOffset": 1220004,
+    "indexByteOffset": 1222788
    },
    "display": {
     "vertexCount": 232,
     "triangleCount": 460,
-    "vertexByteOffset": 1231092,
-    "indexByteOffset": 1233876
+    "vertexByteOffset": 1220004,
+    "indexByteOffset": 1222788
    },
    "boundsMM": {
     "min": [
@@ -1419,14 +1419,14 @@
    "compute": {
     "vertexCount": 260,
     "triangleCount": 516,
-    "vertexByteOffset": 1239396,
-    "indexByteOffset": 1242516
+    "vertexByteOffset": 1228308,
+    "indexByteOffset": 1231428
    },
    "display": {
     "vertexCount": 260,
     "triangleCount": 516,
-    "vertexByteOffset": 1239396,
-    "indexByteOffset": 1242516
+    "vertexByteOffset": 1228308,
+    "indexByteOffset": 1231428
    },
    "boundsMM": {
     "min": [
@@ -1460,14 +1460,14 @@
    "compute": {
     "vertexCount": 149,
     "triangleCount": 290,
-    "vertexByteOffset": 1248708,
-    "indexByteOffset": 1250496
+    "vertexByteOffset": 1237620,
+    "indexByteOffset": 1239408
    },
    "display": {
     "vertexCount": 149,
     "triangleCount": 290,
-    "vertexByteOffset": 1248708,
-    "indexByteOffset": 1250496
+    "vertexByteOffset": 1237620,
+    "indexByteOffset": 1239408
    },
    "boundsMM": {
     "min": [
@@ -1501,14 +1501,14 @@
    "compute": {
     "vertexCount": 1899,
     "triangleCount": 3794,
-    "vertexByteOffset": 1253976,
-    "indexByteOffset": 1276764
+    "vertexByteOffset": 1242888,
+    "indexByteOffset": 1265676
    },
    "display": {
     "vertexCount": 1899,
     "triangleCount": 3794,
-    "vertexByteOffset": 1253976,
-    "indexByteOffset": 1276764
+    "vertexByteOffset": 1242888,
+    "indexByteOffset": 1265676
    },
    "boundsMM": {
     "min": [
@@ -1542,14 +1542,14 @@
    "compute": {
     "vertexCount": 1894,
     "triangleCount": 3788,
-    "vertexByteOffset": 1322292,
-    "indexByteOffset": 1345020
+    "vertexByteOffset": 1311204,
+    "indexByteOffset": 1333932
    },
    "display": {
     "vertexCount": 1894,
     "triangleCount": 3788,
-    "vertexByteOffset": 1322292,
-    "indexByteOffset": 1345020
+    "vertexByteOffset": 1311204,
+    "indexByteOffset": 1333932
    },
    "boundsMM": {
     "min": [
@@ -1583,14 +1583,14 @@
    "compute": {
     "vertexCount": 837,
     "triangleCount": 1670,
-    "vertexByteOffset": 1390476,
-    "indexByteOffset": 1400520
+    "vertexByteOffset": 1379388,
+    "indexByteOffset": 1389432
    },
    "display": {
     "vertexCount": 837,
     "triangleCount": 1670,
-    "vertexByteOffset": 1390476,
-    "indexByteOffset": 1400520
+    "vertexByteOffset": 1379388,
+    "indexByteOffset": 1389432
    },
    "boundsMM": {
     "min": [
@@ -1624,14 +1624,14 @@
    "compute": {
     "vertexCount": 653,
     "triangleCount": 1264,
-    "vertexByteOffset": 1420560,
-    "indexByteOffset": 1428396
+    "vertexByteOffset": 1409472,
+    "indexByteOffset": 1417308
    },
    "display": {
     "vertexCount": 653,
     "triangleCount": 1264,
-    "vertexByteOffset": 1420560,
-    "indexByteOffset": 1428396
+    "vertexByteOffset": 1409472,
+    "indexByteOffset": 1417308
    },
    "boundsMM": {
     "min": [
@@ -1665,14 +1665,14 @@
    "compute": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1443564,
-    "indexByteOffset": 1443744
+    "vertexByteOffset": 1432476,
+    "indexByteOffset": 1432656
    },
    "display": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1443564,
-    "indexByteOffset": 1443744
+    "vertexByteOffset": 1432476,
+    "indexByteOffset": 1432656
    },
    "boundsMM": {
     "min": [
@@ -1706,14 +1706,14 @@
    "compute": {
     "vertexCount": 105,
     "triangleCount": 160,
-    "vertexByteOffset": 1443936,
-    "indexByteOffset": 1445196
+    "vertexByteOffset": 1432848,
+    "indexByteOffset": 1434108
    },
    "display": {
     "vertexCount": 105,
     "triangleCount": 160,
-    "vertexByteOffset": 1443936,
-    "indexByteOffset": 1445196
+    "vertexByteOffset": 1432848,
+    "indexByteOffset": 1434108
    },
    "boundsMM": {
     "min": [
@@ -1747,14 +1747,14 @@
    "compute": {
     "vertexCount": 104,
     "triangleCount": 160,
-    "vertexByteOffset": 1447116,
-    "indexByteOffset": 1448364
+    "vertexByteOffset": 1436028,
+    "indexByteOffset": 1437276
    },
    "display": {
     "vertexCount": 104,
     "triangleCount": 160,
-    "vertexByteOffset": 1447116,
-    "indexByteOffset": 1448364
+    "vertexByteOffset": 1436028,
+    "indexByteOffset": 1437276
    },
    "boundsMM": {
     "min": [
@@ -1788,14 +1788,14 @@
    "compute": {
     "vertexCount": 71,
     "triangleCount": 102,
-    "vertexByteOffset": 1450284,
-    "indexByteOffset": 1451136
+    "vertexByteOffset": 1439196,
+    "indexByteOffset": 1440048
    },
    "display": {
     "vertexCount": 71,
     "triangleCount": 102,
-    "vertexByteOffset": 1450284,
-    "indexByteOffset": 1451136
+    "vertexByteOffset": 1439196,
+    "indexByteOffset": 1440048
    },
    "boundsMM": {
     "min": [
@@ -1829,14 +1829,14 @@
    "compute": {
     "vertexCount": 153,
     "triangleCount": 160,
-    "vertexByteOffset": 1452360,
-    "indexByteOffset": 1454196
+    "vertexByteOffset": 1441272,
+    "indexByteOffset": 1443108
    },
    "display": {
     "vertexCount": 153,
     "triangleCount": 160,
-    "vertexByteOffset": 1452360,
-    "indexByteOffset": 1454196
+    "vertexByteOffset": 1441272,
+    "indexByteOffset": 1443108
    },
    "boundsMM": {
     "min": [
@@ -1870,14 +1870,14 @@
    "compute": {
     "vertexCount": 99,
     "triangleCount": 160,
-    "vertexByteOffset": 1456116,
-    "indexByteOffset": 1457304
+    "vertexByteOffset": 1445028,
+    "indexByteOffset": 1446216
    },
    "display": {
     "vertexCount": 99,
     "triangleCount": 160,
-    "vertexByteOffset": 1456116,
-    "indexByteOffset": 1457304
+    "vertexByteOffset": 1445028,
+    "indexByteOffset": 1446216
    },
    "boundsMM": {
     "min": [
@@ -1911,14 +1911,14 @@
    "compute": {
     "vertexCount": 455,
     "triangleCount": 727,
-    "vertexByteOffset": 1459224,
-    "indexByteOffset": 1464684
+    "vertexByteOffset": 1448136,
+    "indexByteOffset": 1453596
    },
    "display": {
     "vertexCount": 455,
     "triangleCount": 727,
-    "vertexByteOffset": 1459224,
-    "indexByteOffset": 1464684
+    "vertexByteOffset": 1448136,
+    "indexByteOffset": 1453596
    },
    "boundsMM": {
     "min": [
@@ -1952,14 +1952,14 @@
    "compute": {
     "vertexCount": 51,
     "triangleCount": 64,
-    "vertexByteOffset": 1473408,
-    "indexByteOffset": 1474020
+    "vertexByteOffset": 1462320,
+    "indexByteOffset": 1462932
    },
    "display": {
     "vertexCount": 51,
     "triangleCount": 64,
-    "vertexByteOffset": 1473408,
-    "indexByteOffset": 1474020
+    "vertexByteOffset": 1462320,
+    "indexByteOffset": 1462932
    },
    "boundsMM": {
     "min": [
@@ -1993,14 +1993,14 @@
    "compute": {
     "vertexCount": 63,
     "triangleCount": 96,
-    "vertexByteOffset": 1474788,
-    "indexByteOffset": 1475544
+    "vertexByteOffset": 1463700,
+    "indexByteOffset": 1464456
    },
    "display": {
     "vertexCount": 63,
     "triangleCount": 96,
-    "vertexByteOffset": 1474788,
-    "indexByteOffset": 1475544
+    "vertexByteOffset": 1463700,
+    "indexByteOffset": 1464456
    },
    "boundsMM": {
     "min": [
@@ -2034,14 +2034,14 @@
    "compute": {
     "vertexCount": 63,
     "triangleCount": 96,
-    "vertexByteOffset": 1476696,
-    "indexByteOffset": 1477452
+    "vertexByteOffset": 1465608,
+    "indexByteOffset": 1466364
    },
    "display": {
     "vertexCount": 63,
     "triangleCount": 96,
-    "vertexByteOffset": 1476696,
-    "indexByteOffset": 1477452
+    "vertexByteOffset": 1465608,
+    "indexByteOffset": 1466364
    },
    "boundsMM": {
     "min": [
@@ -2075,14 +2075,14 @@
    "compute": {
     "vertexCount": 27,
     "triangleCount": 32,
-    "vertexByteOffset": 1478604,
-    "indexByteOffset": 1478928
+    "vertexByteOffset": 1467516,
+    "indexByteOffset": 1467840
    },
    "display": {
     "vertexCount": 27,
     "triangleCount": 32,
-    "vertexByteOffset": 1478604,
-    "indexByteOffset": 1478928
+    "vertexByteOffset": 1467516,
+    "indexByteOffset": 1467840
    },
    "boundsMM": {
     "min": [
@@ -2116,14 +2116,14 @@
    "compute": {
     "vertexCount": 1883,
     "triangleCount": 3766,
-    "vertexByteOffset": 1479312,
-    "indexByteOffset": 1501908
+    "vertexByteOffset": 1468224,
+    "indexByteOffset": 1490820
    },
    "display": {
     "vertexCount": 1883,
     "triangleCount": 3766,
-    "vertexByteOffset": 1479312,
-    "indexByteOffset": 1501908
+    "vertexByteOffset": 1468224,
+    "indexByteOffset": 1490820
    },
    "boundsMM": {
     "min": [
@@ -2157,14 +2157,14 @@
    "compute": {
     "vertexCount": 101,
     "triangleCount": 160,
-    "vertexByteOffset": 1547100,
-    "indexByteOffset": 1548312
+    "vertexByteOffset": 1536012,
+    "indexByteOffset": 1537224
    },
    "display": {
     "vertexCount": 101,
     "triangleCount": 160,
-    "vertexByteOffset": 1547100,
-    "indexByteOffset": 1548312
+    "vertexByteOffset": 1536012,
+    "indexByteOffset": 1537224
    },
    "boundsMM": {
     "min": [
@@ -2198,14 +2198,14 @@
    "compute": {
     "vertexCount": 105,
     "triangleCount": 160,
-    "vertexByteOffset": 1550232,
-    "indexByteOffset": 1551492
+    "vertexByteOffset": 1539144,
+    "indexByteOffset": 1540404
    },
    "display": {
     "vertexCount": 105,
     "triangleCount": 160,
-    "vertexByteOffset": 1550232,
-    "indexByteOffset": 1551492
+    "vertexByteOffset": 1539144,
+    "indexByteOffset": 1540404
    },
    "boundsMM": {
     "min": [
@@ -2239,14 +2239,14 @@
    "compute": {
     "vertexCount": 100,
     "triangleCount": 160,
-    "vertexByteOffset": 1553412,
-    "indexByteOffset": 1554612
+    "vertexByteOffset": 1542324,
+    "indexByteOffset": 1543524
    },
    "display": {
     "vertexCount": 100,
     "triangleCount": 160,
-    "vertexByteOffset": 1553412,
-    "indexByteOffset": 1554612
+    "vertexByteOffset": 1542324,
+    "indexByteOffset": 1543524
    },
    "boundsMM": {
     "min": [
@@ -2280,14 +2280,14 @@
    "compute": {
     "vertexCount": 209,
     "triangleCount": 418,
-    "vertexByteOffset": 1556532,
-    "indexByteOffset": 1559040
+    "vertexByteOffset": 1545444,
+    "indexByteOffset": 1547952
    },
    "display": {
     "vertexCount": 209,
     "triangleCount": 418,
-    "vertexByteOffset": 1556532,
-    "indexByteOffset": 1559040
+    "vertexByteOffset": 1545444,
+    "indexByteOffset": 1547952
    },
    "boundsMM": {
     "min": [
@@ -2321,14 +2321,14 @@
    "compute": {
     "vertexCount": 99,
     "triangleCount": 160,
-    "vertexByteOffset": 1564056,
-    "indexByteOffset": 1565244
+    "vertexByteOffset": 1552968,
+    "indexByteOffset": 1554156
    },
    "display": {
     "vertexCount": 99,
     "triangleCount": 160,
-    "vertexByteOffset": 1564056,
-    "indexByteOffset": 1565244
+    "vertexByteOffset": 1552968,
+    "indexByteOffset": 1554156
    },
    "boundsMM": {
     "min": [
@@ -2362,14 +2362,14 @@
    "compute": {
     "vertexCount": 705,
     "triangleCount": 1410,
-    "vertexByteOffset": 1567164,
-    "indexByteOffset": 1575624
+    "vertexByteOffset": 1556076,
+    "indexByteOffset": 1564536
    },
    "display": {
     "vertexCount": 705,
     "triangleCount": 1410,
-    "vertexByteOffset": 1567164,
-    "indexByteOffset": 1575624
+    "vertexByteOffset": 1556076,
+    "indexByteOffset": 1564536
    },
    "boundsMM": {
     "min": [
@@ -2403,14 +2403,14 @@
    "compute": {
     "vertexCount": 102,
     "triangleCount": 160,
-    "vertexByteOffset": 1592544,
-    "indexByteOffset": 1593768
+    "vertexByteOffset": 1581456,
+    "indexByteOffset": 1582680
    },
    "display": {
     "vertexCount": 102,
     "triangleCount": 160,
-    "vertexByteOffset": 1592544,
-    "indexByteOffset": 1593768
+    "vertexByteOffset": 1581456,
+    "indexByteOffset": 1582680
    },
    "boundsMM": {
     "min": [
@@ -2444,14 +2444,14 @@
    "compute": {
     "vertexCount": 130,
     "triangleCount": 231,
-    "vertexByteOffset": 1595688,
-    "indexByteOffset": 1597248
+    "vertexByteOffset": 1584600,
+    "indexByteOffset": 1586160
    },
    "display": {
     "vertexCount": 130,
     "triangleCount": 231,
-    "vertexByteOffset": 1595688,
-    "indexByteOffset": 1597248
+    "vertexByteOffset": 1584600,
+    "indexByteOffset": 1586160
    },
    "boundsMM": {
     "min": [
@@ -2485,14 +2485,14 @@
    "compute": {
     "vertexCount": 209,
     "triangleCount": 333,
-    "vertexByteOffset": 1600020,
-    "indexByteOffset": 1602528
+    "vertexByteOffset": 1588932,
+    "indexByteOffset": 1591440
    },
    "display": {
     "vertexCount": 209,
     "triangleCount": 333,
-    "vertexByteOffset": 1600020,
-    "indexByteOffset": 1602528
+    "vertexByteOffset": 1588932,
+    "indexByteOffset": 1591440
    },
    "boundsMM": {
     "min": [
@@ -2526,14 +2526,14 @@
    "compute": {
     "vertexCount": 178,
     "triangleCount": 257,
-    "vertexByteOffset": 1606524,
-    "indexByteOffset": 1608660
+    "vertexByteOffset": 1595436,
+    "indexByteOffset": 1597572
    },
    "display": {
     "vertexCount": 178,
     "triangleCount": 257,
-    "vertexByteOffset": 1606524,
-    "indexByteOffset": 1608660
+    "vertexByteOffset": 1595436,
+    "indexByteOffset": 1597572
    },
    "boundsMM": {
     "min": [
@@ -2567,14 +2567,14 @@
    "compute": {
     "vertexCount": 33,
     "triangleCount": 46,
-    "vertexByteOffset": 1611744,
-    "indexByteOffset": 1612140
+    "vertexByteOffset": 1600656,
+    "indexByteOffset": 1601052
    },
    "display": {
     "vertexCount": 33,
     "triangleCount": 46,
-    "vertexByteOffset": 1611744,
-    "indexByteOffset": 1612140
+    "vertexByteOffset": 1600656,
+    "indexByteOffset": 1601052
    },
    "boundsMM": {
     "min": [
@@ -2608,14 +2608,14 @@
    "compute": {
     "vertexCount": 77,
     "triangleCount": 120,
-    "vertexByteOffset": 1612692,
-    "indexByteOffset": 1613616
+    "vertexByteOffset": 1601604,
+    "indexByteOffset": 1602528
    },
    "display": {
     "vertexCount": 77,
     "triangleCount": 120,
-    "vertexByteOffset": 1612692,
-    "indexByteOffset": 1613616
+    "vertexByteOffset": 1601604,
+    "indexByteOffset": 1602528
    },
    "boundsMM": {
     "min": [
@@ -2649,14 +2649,14 @@
    "compute": {
     "vertexCount": 82,
     "triangleCount": 160,
-    "vertexByteOffset": 1615056,
-    "indexByteOffset": 1616040
+    "vertexByteOffset": 1603968,
+    "indexByteOffset": 1604952
    },
    "display": {
     "vertexCount": 82,
     "triangleCount": 160,
-    "vertexByteOffset": 1615056,
-    "indexByteOffset": 1616040
+    "vertexByteOffset": 1603968,
+    "indexByteOffset": 1604952
    },
    "boundsMM": {
     "min": [
@@ -2690,14 +2690,14 @@
    "compute": {
     "vertexCount": 63,
     "triangleCount": 96,
-    "vertexByteOffset": 1617960,
-    "indexByteOffset": 1618716
+    "vertexByteOffset": 1606872,
+    "indexByteOffset": 1607628
    },
    "display": {
     "vertexCount": 63,
     "triangleCount": 96,
-    "vertexByteOffset": 1617960,
-    "indexByteOffset": 1618716
+    "vertexByteOffset": 1606872,
+    "indexByteOffset": 1607628
    },
    "boundsMM": {
     "min": [
@@ -2731,14 +2731,14 @@
    "compute": {
     "vertexCount": 49,
     "triangleCount": 72,
-    "vertexByteOffset": 1619868,
-    "indexByteOffset": 1620456
+    "vertexByteOffset": 1608780,
+    "indexByteOffset": 1609368
    },
    "display": {
     "vertexCount": 49,
     "triangleCount": 72,
-    "vertexByteOffset": 1619868,
-    "indexByteOffset": 1620456
+    "vertexByteOffset": 1608780,
+    "indexByteOffset": 1609368
    },
    "boundsMM": {
     "min": [
@@ -2772,14 +2772,14 @@
    "compute": {
     "vertexCount": 39,
     "triangleCount": 48,
-    "vertexByteOffset": 1621320,
-    "indexByteOffset": 1621788
+    "vertexByteOffset": 1610232,
+    "indexByteOffset": 1610700
    },
    "display": {
     "vertexCount": 39,
     "triangleCount": 48,
-    "vertexByteOffset": 1621320,
-    "indexByteOffset": 1621788
+    "vertexByteOffset": 1610232,
+    "indexByteOffset": 1610700
    },
    "boundsMM": {
     "min": [
@@ -2813,14 +2813,14 @@
    "compute": {
     "vertexCount": 66,
     "triangleCount": 80,
-    "vertexByteOffset": 1622364,
-    "indexByteOffset": 1623156
+    "vertexByteOffset": 1611276,
+    "indexByteOffset": 1612068
    },
    "display": {
     "vertexCount": 66,
     "triangleCount": 80,
-    "vertexByteOffset": 1622364,
-    "indexByteOffset": 1623156
+    "vertexByteOffset": 1611276,
+    "indexByteOffset": 1612068
    },
    "boundsMM": {
     "min": [
@@ -2854,14 +2854,14 @@
    "compute": {
     "vertexCount": 82,
     "triangleCount": 160,
-    "vertexByteOffset": 1624116,
-    "indexByteOffset": 1625100
+    "vertexByteOffset": 1613028,
+    "indexByteOffset": 1614012
    },
    "display": {
     "vertexCount": 82,
     "triangleCount": 160,
-    "vertexByteOffset": 1624116,
-    "indexByteOffset": 1625100
+    "vertexByteOffset": 1613028,
+    "indexByteOffset": 1614012
    },
    "boundsMM": {
     "min": [
@@ -2895,14 +2895,14 @@
    "compute": {
     "vertexCount": 583,
     "triangleCount": 877,
-    "vertexByteOffset": 1627020,
-    "indexByteOffset": 1634016
+    "vertexByteOffset": 1615932,
+    "indexByteOffset": 1622928
    },
    "display": {
     "vertexCount": 583,
     "triangleCount": 877,
-    "vertexByteOffset": 1627020,
-    "indexByteOffset": 1634016
+    "vertexByteOffset": 1615932,
+    "indexByteOffset": 1622928
    },
    "boundsMM": {
     "min": [
@@ -2936,14 +2936,14 @@
    "compute": {
     "vertexCount": 40,
     "triangleCount": 48,
-    "vertexByteOffset": 1644540,
-    "indexByteOffset": 1645020
+    "vertexByteOffset": 1633452,
+    "indexByteOffset": 1633932
    },
    "display": {
     "vertexCount": 40,
     "triangleCount": 48,
-    "vertexByteOffset": 1644540,
-    "indexByteOffset": 1645020
+    "vertexByteOffset": 1633452,
+    "indexByteOffset": 1633932
    },
    "boundsMM": {
     "min": [
@@ -2977,14 +2977,14 @@
    "compute": {
     "vertexCount": 92,
     "triangleCount": 160,
-    "vertexByteOffset": 1645596,
-    "indexByteOffset": 1646700
+    "vertexByteOffset": 1634508,
+    "indexByteOffset": 1635612
    },
    "display": {
     "vertexCount": 92,
     "triangleCount": 160,
-    "vertexByteOffset": 1645596,
-    "indexByteOffset": 1646700
+    "vertexByteOffset": 1634508,
+    "indexByteOffset": 1635612
    },
    "boundsMM": {
     "min": [
@@ -3018,14 +3018,14 @@
    "compute": {
     "vertexCount": 119,
     "triangleCount": 234,
-    "vertexByteOffset": 1648620,
-    "indexByteOffset": 1650048
+    "vertexByteOffset": 1637532,
+    "indexByteOffset": 1638960
    },
    "display": {
     "vertexCount": 119,
     "triangleCount": 234,
-    "vertexByteOffset": 1648620,
-    "indexByteOffset": 1650048
+    "vertexByteOffset": 1637532,
+    "indexByteOffset": 1638960
    },
    "boundsMM": {
     "min": [
@@ -3059,14 +3059,14 @@
    "compute": {
     "vertexCount": 286,
     "triangleCount": 468,
-    "vertexByteOffset": 1652856,
-    "indexByteOffset": 1656288
+    "vertexByteOffset": 1641768,
+    "indexByteOffset": 1645200
    },
    "display": {
     "vertexCount": 286,
     "triangleCount": 468,
-    "vertexByteOffset": 1652856,
-    "indexByteOffset": 1656288
+    "vertexByteOffset": 1641768,
+    "indexByteOffset": 1645200
    },
    "boundsMM": {
     "min": [
@@ -3100,14 +3100,14 @@
    "compute": {
     "vertexCount": 21,
     "triangleCount": 24,
-    "vertexByteOffset": 1661904,
-    "indexByteOffset": 1662156
+    "vertexByteOffset": 1650816,
+    "indexByteOffset": 1651068
    },
    "display": {
     "vertexCount": 21,
     "triangleCount": 24,
-    "vertexByteOffset": 1661904,
-    "indexByteOffset": 1662156
+    "vertexByteOffset": 1650816,
+    "indexByteOffset": 1651068
    },
    "boundsMM": {
     "min": [
@@ -3141,14 +3141,14 @@
    "compute": {
     "vertexCount": 93,
     "triangleCount": 142,
-    "vertexByteOffset": 1662444,
-    "indexByteOffset": 1663560
+    "vertexByteOffset": 1651356,
+    "indexByteOffset": 1652472
    },
    "display": {
     "vertexCount": 93,
     "triangleCount": 142,
-    "vertexByteOffset": 1662444,
-    "indexByteOffset": 1663560
+    "vertexByteOffset": 1651356,
+    "indexByteOffset": 1652472
    },
    "boundsMM": {
     "min": [
@@ -3182,14 +3182,14 @@
    "compute": {
     "vertexCount": 116,
     "triangleCount": 228,
-    "vertexByteOffset": 1665264,
-    "indexByteOffset": 1666656
+    "vertexByteOffset": 1654176,
+    "indexByteOffset": 1655568
    },
    "display": {
     "vertexCount": 116,
     "triangleCount": 228,
-    "vertexByteOffset": 1665264,
-    "indexByteOffset": 1666656
+    "vertexByteOffset": 1654176,
+    "indexByteOffset": 1655568
    },
    "boundsMM": {
     "min": [
@@ -3223,14 +3223,14 @@
    "compute": {
     "vertexCount": 131,
     "triangleCount": 160,
-    "vertexByteOffset": 1669392,
-    "indexByteOffset": 1670964
+    "vertexByteOffset": 1658304,
+    "indexByteOffset": 1659876
    },
    "display": {
     "vertexCount": 131,
     "triangleCount": 160,
-    "vertexByteOffset": 1669392,
-    "indexByteOffset": 1670964
+    "vertexByteOffset": 1658304,
+    "indexByteOffset": 1659876
    },
    "boundsMM": {
     "min": [
@@ -3264,14 +3264,14 @@
    "compute": {
     "vertexCount": 123,
     "triangleCount": 160,
-    "vertexByteOffset": 1672884,
-    "indexByteOffset": 1674360
+    "vertexByteOffset": 1661796,
+    "indexByteOffset": 1663272
    },
    "display": {
     "vertexCount": 123,
     "triangleCount": 160,
-    "vertexByteOffset": 1672884,
-    "indexByteOffset": 1674360
+    "vertexByteOffset": 1661796,
+    "indexByteOffset": 1663272
    },
    "boundsMM": {
     "min": [
@@ -3305,14 +3305,14 @@
    "compute": {
     "vertexCount": 27,
     "triangleCount": 32,
-    "vertexByteOffset": 1676280,
-    "indexByteOffset": 1676604
+    "vertexByteOffset": 1665192,
+    "indexByteOffset": 1665516
    },
    "display": {
     "vertexCount": 27,
     "triangleCount": 32,
-    "vertexByteOffset": 1676280,
-    "indexByteOffset": 1676604
+    "vertexByteOffset": 1665192,
+    "indexByteOffset": 1665516
    },
    "boundsMM": {
     "min": [
@@ -3346,14 +3346,14 @@
    "compute": {
     "vertexCount": 45,
     "triangleCount": 64,
-    "vertexByteOffset": 1676988,
-    "indexByteOffset": 1677528
+    "vertexByteOffset": 1665900,
+    "indexByteOffset": 1666440
    },
    "display": {
     "vertexCount": 45,
     "triangleCount": 64,
-    "vertexByteOffset": 1676988,
-    "indexByteOffset": 1677528
+    "vertexByteOffset": 1665900,
+    "indexByteOffset": 1666440
    },
    "boundsMM": {
     "min": [
@@ -3387,14 +3387,14 @@
    "compute": {
     "vertexCount": 108,
     "triangleCount": 160,
-    "vertexByteOffset": 1678296,
-    "indexByteOffset": 1679592
+    "vertexByteOffset": 1667208,
+    "indexByteOffset": 1668504
    },
    "display": {
     "vertexCount": 108,
     "triangleCount": 160,
-    "vertexByteOffset": 1678296,
-    "indexByteOffset": 1679592
+    "vertexByteOffset": 1667208,
+    "indexByteOffset": 1668504
    },
    "boundsMM": {
     "min": [
@@ -3428,14 +3428,14 @@
    "compute": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1681512,
-    "indexByteOffset": 1681692
+    "vertexByteOffset": 1670424,
+    "indexByteOffset": 1670604
    },
    "display": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1681512,
-    "indexByteOffset": 1681692
+    "vertexByteOffset": 1670424,
+    "indexByteOffset": 1670604
    },
    "boundsMM": {
     "min": [
@@ -3469,14 +3469,14 @@
    "compute": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1681884,
-    "indexByteOffset": 1682064
+    "vertexByteOffset": 1670796,
+    "indexByteOffset": 1670976
    },
    "display": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1681884,
-    "indexByteOffset": 1682064
+    "vertexByteOffset": 1670796,
+    "indexByteOffset": 1670976
    },
    "boundsMM": {
     "min": [
@@ -3510,14 +3510,14 @@
    "compute": {
     "vertexCount": 60,
     "triangleCount": 80,
-    "vertexByteOffset": 1682256,
-    "indexByteOffset": 1682976
+    "vertexByteOffset": 1671168,
+    "indexByteOffset": 1671888
    },
    "display": {
     "vertexCount": 60,
     "triangleCount": 80,
-    "vertexByteOffset": 1682256,
-    "indexByteOffset": 1682976
+    "vertexByteOffset": 1671168,
+    "indexByteOffset": 1671888
    },
    "boundsMM": {
     "min": [
@@ -3551,14 +3551,14 @@
    "compute": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1683936,
-    "indexByteOffset": 1684044
+    "vertexByteOffset": 1672848,
+    "indexByteOffset": 1672956
    },
    "display": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1683936,
-    "indexByteOffset": 1684044
+    "vertexByteOffset": 1672848,
+    "indexByteOffset": 1672956
    },
    "boundsMM": {
     "min": [
@@ -3592,14 +3592,14 @@
    "compute": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1684140,
-    "indexByteOffset": 1684248
+    "vertexByteOffset": 1673052,
+    "indexByteOffset": 1673160
    },
    "display": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1684140,
-    "indexByteOffset": 1684248
+    "vertexByteOffset": 1673052,
+    "indexByteOffset": 1673160
    },
    "boundsMM": {
     "min": [
@@ -3633,14 +3633,14 @@
    "compute": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1684344,
-    "indexByteOffset": 1684452
+    "vertexByteOffset": 1673256,
+    "indexByteOffset": 1673364
    },
    "display": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1684344,
-    "indexByteOffset": 1684452
+    "vertexByteOffset": 1673256,
+    "indexByteOffset": 1673364
    },
    "boundsMM": {
     "min": [
@@ -3674,14 +3674,14 @@
    "compute": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1684548,
-    "indexByteOffset": 1684728
+    "vertexByteOffset": 1673460,
+    "indexByteOffset": 1673640
    },
    "display": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1684548,
-    "indexByteOffset": 1684728
+    "vertexByteOffset": 1673460,
+    "indexByteOffset": 1673640
    },
    "boundsMM": {
     "min": [
@@ -3715,14 +3715,14 @@
    "compute": {
     "vertexCount": 35,
     "triangleCount": 48,
-    "vertexByteOffset": 1684920,
-    "indexByteOffset": 1685340
+    "vertexByteOffset": 1673832,
+    "indexByteOffset": 1674252
    },
    "display": {
     "vertexCount": 35,
     "triangleCount": 48,
-    "vertexByteOffset": 1684920,
-    "indexByteOffset": 1685340
+    "vertexByteOffset": 1673832,
+    "indexByteOffset": 1674252
    },
    "boundsMM": {
     "min": [
@@ -3756,14 +3756,14 @@
    "compute": {
     "vertexCount": 21,
     "triangleCount": 24,
-    "vertexByteOffset": 1685916,
-    "indexByteOffset": 1686168
+    "vertexByteOffset": 1674828,
+    "indexByteOffset": 1675080
    },
    "display": {
     "vertexCount": 21,
     "triangleCount": 24,
-    "vertexByteOffset": 1685916,
-    "indexByteOffset": 1686168
+    "vertexByteOffset": 1674828,
+    "indexByteOffset": 1675080
    },
    "boundsMM": {
     "min": [
@@ -3797,14 +3797,14 @@
    "compute": {
     "vertexCount": 108,
     "triangleCount": 160,
-    "vertexByteOffset": 1686456,
-    "indexByteOffset": 1687752
+    "vertexByteOffset": 1675368,
+    "indexByteOffset": 1676664
    },
    "display": {
     "vertexCount": 108,
     "triangleCount": 160,
-    "vertexByteOffset": 1686456,
-    "indexByteOffset": 1687752
+    "vertexByteOffset": 1675368,
+    "indexByteOffset": 1676664
    },
    "boundsMM": {
     "min": [
@@ -3838,14 +3838,14 @@
    "compute": {
     "vertexCount": 27,
     "triangleCount": 32,
-    "vertexByteOffset": 1689672,
-    "indexByteOffset": 1689996
+    "vertexByteOffset": 1678584,
+    "indexByteOffset": 1678908
    },
    "display": {
     "vertexCount": 27,
     "triangleCount": 32,
-    "vertexByteOffset": 1689672,
-    "indexByteOffset": 1689996
+    "vertexByteOffset": 1678584,
+    "indexByteOffset": 1678908
    },
    "boundsMM": {
     "min": [
@@ -3879,14 +3879,14 @@
    "compute": {
     "vertexCount": 25,
     "triangleCount": 32,
-    "vertexByteOffset": 1690380,
-    "indexByteOffset": 1690680
+    "vertexByteOffset": 1679292,
+    "indexByteOffset": 1679592
    },
    "display": {
     "vertexCount": 25,
     "triangleCount": 32,
-    "vertexByteOffset": 1690380,
-    "indexByteOffset": 1690680
+    "vertexByteOffset": 1679292,
+    "indexByteOffset": 1679592
    },
    "boundsMM": {
     "min": [
@@ -3920,14 +3920,14 @@
    "compute": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1691064,
-    "indexByteOffset": 1691172
+    "vertexByteOffset": 1679976,
+    "indexByteOffset": 1680084
    },
    "display": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1691064,
-    "indexByteOffset": 1691172
+    "vertexByteOffset": 1679976,
+    "indexByteOffset": 1680084
    },
    "boundsMM": {
     "min": [
@@ -3961,14 +3961,14 @@
    "compute": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1691268,
-    "indexByteOffset": 1691376
+    "vertexByteOffset": 1680180,
+    "indexByteOffset": 1680288
    },
    "display": {
     "vertexCount": 9,
     "triangleCount": 8,
-    "vertexByteOffset": 1691268,
-    "indexByteOffset": 1691376
+    "vertexByteOffset": 1680180,
+    "indexByteOffset": 1680288
    },
    "boundsMM": {
     "min": [
@@ -4002,14 +4002,14 @@
    "compute": {
     "vertexCount": 35,
     "triangleCount": 48,
-    "vertexByteOffset": 1691472,
-    "indexByteOffset": 1691892
+    "vertexByteOffset": 1680384,
+    "indexByteOffset": 1680804
    },
    "display": {
     "vertexCount": 35,
     "triangleCount": 48,
-    "vertexByteOffset": 1691472,
-    "indexByteOffset": 1691892
+    "vertexByteOffset": 1680384,
+    "indexByteOffset": 1680804
    },
    "boundsMM": {
     "min": [
@@ -4043,14 +4043,14 @@
    "compute": {
     "vertexCount": 35,
     "triangleCount": 48,
-    "vertexByteOffset": 1692468,
-    "indexByteOffset": 1692888
+    "vertexByteOffset": 1681380,
+    "indexByteOffset": 1681800
    },
    "display": {
     "vertexCount": 35,
     "triangleCount": 48,
-    "vertexByteOffset": 1692468,
-    "indexByteOffset": 1692888
+    "vertexByteOffset": 1681380,
+    "indexByteOffset": 1681800
    },
    "boundsMM": {
     "min": [
@@ -4084,14 +4084,14 @@
    "compute": {
     "vertexCount": 517,
     "triangleCount": 1038,
-    "vertexByteOffset": 1693464,
-    "indexByteOffset": 1699668
+    "vertexByteOffset": 1682376,
+    "indexByteOffset": 1688580
    },
    "display": {
     "vertexCount": 517,
     "triangleCount": 1038,
-    "vertexByteOffset": 1693464,
-    "indexByteOffset": 1699668
+    "vertexByteOffset": 1682376,
+    "indexByteOffset": 1688580
    },
    "boundsMM": {
     "min": [
@@ -4125,14 +4125,14 @@
    "compute": {
     "vertexCount": 18,
     "triangleCount": 12,
-    "vertexByteOffset": 1712124,
-    "indexByteOffset": 1712340
+    "vertexByteOffset": 1701036,
+    "indexByteOffset": 1701252
    },
    "display": {
     "vertexCount": 18,
     "triangleCount": 12,
-    "vertexByteOffset": 1712124,
-    "indexByteOffset": 1712340
+    "vertexByteOffset": 1701036,
+    "indexByteOffset": 1701252
    },
    "boundsMM": {
     "min": [
@@ -4166,14 +4166,14 @@
    "compute": {
     "vertexCount": 16,
     "triangleCount": 10,
-    "vertexByteOffset": 1712484,
-    "indexByteOffset": 1712676
+    "vertexByteOffset": 1701396,
+    "indexByteOffset": 1701588
    },
    "display": {
     "vertexCount": 16,
     "triangleCount": 10,
-    "vertexByteOffset": 1712484,
-    "indexByteOffset": 1712676
+    "vertexByteOffset": 1701396,
+    "indexByteOffset": 1701588
    },
    "boundsMM": {
     "min": [
@@ -4207,14 +4207,14 @@
    "compute": {
     "vertexCount": 42,
     "triangleCount": 80,
-    "vertexByteOffset": 1712796,
-    "indexByteOffset": 1713300
+    "vertexByteOffset": 1701708,
+    "indexByteOffset": 1702212
    },
    "display": {
     "vertexCount": 42,
     "triangleCount": 80,
-    "vertexByteOffset": 1712796,
-    "indexByteOffset": 1713300
+    "vertexByteOffset": 1701708,
+    "indexByteOffset": 1702212
    },
    "boundsMM": {
     "min": [
@@ -4248,14 +4248,14 @@
    "compute": {
     "vertexCount": 25,
     "triangleCount": 32,
-    "vertexByteOffset": 1714260,
-    "indexByteOffset": 1714560
+    "vertexByteOffset": 1703172,
+    "indexByteOffset": 1703472
    },
    "display": {
     "vertexCount": 25,
     "triangleCount": 32,
-    "vertexByteOffset": 1714260,
-    "indexByteOffset": 1714560
+    "vertexByteOffset": 1703172,
+    "indexByteOffset": 1703472
    },
    "boundsMM": {
     "min": [
@@ -4289,14 +4289,14 @@
    "compute": {
     "vertexCount": 102,
     "triangleCount": 112,
-    "vertexByteOffset": 1714944,
-    "indexByteOffset": 1716168
+    "vertexByteOffset": 1703856,
+    "indexByteOffset": 1705080
    },
    "display": {
     "vertexCount": 102,
     "triangleCount": 112,
-    "vertexByteOffset": 1714944,
-    "indexByteOffset": 1716168
+    "vertexByteOffset": 1703856,
+    "indexByteOffset": 1705080
    },
    "boundsMM": {
     "min": [
@@ -4330,14 +4330,14 @@
    "compute": {
     "vertexCount": 30,
     "triangleCount": 20,
-    "vertexByteOffset": 1717512,
-    "indexByteOffset": 1717872
+    "vertexByteOffset": 1706424,
+    "indexByteOffset": 1706784
    },
    "display": {
     "vertexCount": 30,
     "triangleCount": 20,
-    "vertexByteOffset": 1717512,
-    "indexByteOffset": 1717872
+    "vertexByteOffset": 1706424,
+    "indexByteOffset": 1706784
    },
    "boundsMM": {
     "min": [
@@ -4371,14 +4371,14 @@
    "compute": {
     "vertexCount": 18,
     "triangleCount": 10,
-    "vertexByteOffset": 1718112,
-    "indexByteOffset": 1718328
+    "vertexByteOffset": 1707024,
+    "indexByteOffset": 1707240
    },
    "display": {
     "vertexCount": 18,
     "triangleCount": 10,
-    "vertexByteOffset": 1718112,
-    "indexByteOffset": 1718328
+    "vertexByteOffset": 1707024,
+    "indexByteOffset": 1707240
    },
    "boundsMM": {
     "min": [
@@ -4412,14 +4412,14 @@
    "compute": {
     "vertexCount": 16,
     "triangleCount": 8,
-    "vertexByteOffset": 1718448,
-    "indexByteOffset": 1718640
+    "vertexByteOffset": 1707360,
+    "indexByteOffset": 1707552
    },
    "display": {
     "vertexCount": 16,
     "triangleCount": 8,
-    "vertexByteOffset": 1718448,
-    "indexByteOffset": 1718640
+    "vertexByteOffset": 1707360,
+    "indexByteOffset": 1707552
    },
    "boundsMM": {
     "min": [
@@ -4453,14 +4453,14 @@
    "compute": {
     "vertexCount": 16,
     "triangleCount": 8,
-    "vertexByteOffset": 1718736,
-    "indexByteOffset": 1718928
+    "vertexByteOffset": 1707648,
+    "indexByteOffset": 1707840
    },
    "display": {
     "vertexCount": 16,
     "triangleCount": 8,
-    "vertexByteOffset": 1718736,
-    "indexByteOffset": 1718928
+    "vertexByteOffset": 1707648,
+    "indexByteOffset": 1707840
    },
    "boundsMM": {
     "min": [
@@ -4494,14 +4494,14 @@
    "compute": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1719024,
-    "indexByteOffset": 1719204
+    "vertexByteOffset": 1707936,
+    "indexByteOffset": 1708116
    },
    "display": {
     "vertexCount": 15,
     "triangleCount": 16,
-    "vertexByteOffset": 1719024,
-    "indexByteOffset": 1719204
+    "vertexByteOffset": 1707936,
+    "indexByteOffset": 1708116
    },
    "boundsMM": {
     "min": [
@@ -4535,14 +4535,14 @@
    "compute": {
     "vertexCount": 175,
     "triangleCount": 171,
-    "vertexByteOffset": 1719396,
-    "indexByteOffset": 1721496
+    "vertexByteOffset": 1708308,
+    "indexByteOffset": 1710408
    },
    "display": {
     "vertexCount": 175,
     "triangleCount": 171,
-    "vertexByteOffset": 1719396,
-    "indexByteOffset": 1721496
+    "vertexByteOffset": 1708308,
+    "indexByteOffset": 1710408
    },
    "boundsMM": {
     "min": [
@@ -4576,14 +4576,14 @@
    "compute": {
     "vertexCount": 135,
     "triangleCount": 160,
-    "vertexByteOffset": 1723548,
-    "indexByteOffset": 1725168
+    "vertexByteOffset": 1712460,
+    "indexByteOffset": 1714080
    },
    "display": {
     "vertexCount": 135,
     "triangleCount": 160,
-    "vertexByteOffset": 1723548,
-    "indexByteOffset": 1725168
+    "vertexByteOffset": 1712460,
+    "indexByteOffset": 1714080
    },
    "boundsMM": {
     "min": [
@@ -4617,14 +4617,14 @@
    "compute": {
     "vertexCount": 42,
     "triangleCount": 40,
-    "vertexByteOffset": 1727088,
-    "indexByteOffset": 1727592
+    "vertexByteOffset": 1716000,
+    "indexByteOffset": 1716504
    },
    "display": {
     "vertexCount": 42,
     "triangleCount": 40,
-    "vertexByteOffset": 1727088,
-    "indexByteOffset": 1727592
+    "vertexByteOffset": 1716000,
+    "indexByteOffset": 1716504
    },
    "boundsMM": {
     "min": [
@@ -4658,14 +4658,14 @@
    "compute": {
     "vertexCount": 346,
     "triangleCount": 522,
-    "vertexByteOffset": 1728072,
-    "indexByteOffset": 1732224
+    "vertexByteOffset": 1716984,
+    "indexByteOffset": 1721136
    },
    "display": {
     "vertexCount": 346,
     "triangleCount": 522,
-    "vertexByteOffset": 1728072,
-    "indexByteOffset": 1732224
+    "vertexByteOffset": 1716984,
+    "indexByteOffset": 1721136
    },
    "boundsMM": {
     "min": [
@@ -4699,14 +4699,14 @@
    "compute": {
     "vertexCount": 279,
     "triangleCount": 424,
-    "vertexByteOffset": 1738488,
-    "indexByteOffset": 1741836
+    "vertexByteOffset": 1727400,
+    "indexByteOffset": 1730748
    },
    "display": {
     "vertexCount": 279,
     "triangleCount": 424,
-    "vertexByteOffset": 1738488,
-    "indexByteOffset": 1741836
+    "vertexByteOffset": 1727400,
+    "indexByteOffset": 1730748
    },
    "boundsMM": {
     "min": [
@@ -4740,14 +4740,14 @@
    "compute": {
     "vertexCount": 102,
     "triangleCount": 160,
-    "vertexByteOffset": 1746924,
-    "indexByteOffset": 1748148
+    "vertexByteOffset": 1735836,
+    "indexByteOffset": 1737060
    },
    "display": {
     "vertexCount": 102,
     "triangleCount": 160,
-    "vertexByteOffset": 1746924,
-    "indexByteOffset": 1748148
+    "vertexByteOffset": 1735836,
+    "indexByteOffset": 1737060
    },
    "boundsMM": {
     "min": [
@@ -4781,14 +4781,14 @@
    "compute": {
     "vertexCount": 289,
     "triangleCount": 436,
-    "vertexByteOffset": 1750068,
-    "indexByteOffset": 1753536
+    "vertexByteOffset": 1738980,
+    "indexByteOffset": 1742448
    },
    "display": {
     "vertexCount": 289,
     "triangleCount": 436,
-    "vertexByteOffset": 1750068,
-    "indexByteOffset": 1753536
+    "vertexByteOffset": 1738980,
+    "indexByteOffset": 1742448
    },
    "boundsMM": {
     "min": [
@@ -4822,14 +4822,14 @@
    "compute": {
     "vertexCount": 284,
     "triangleCount": 278,
-    "vertexByteOffset": 1758768,
-    "indexByteOffset": 1762176
+    "vertexByteOffset": 1747680,
+    "indexByteOffset": 1751088
    },
    "display": {
     "vertexCount": 284,
     "triangleCount": 278,
-    "vertexByteOffset": 1758768,
-    "indexByteOffset": 1762176
+    "vertexByteOffset": 1747680,
+    "indexByteOffset": 1751088
    },
    "boundsMM": {
     "min": [
@@ -4863,14 +4863,14 @@
    "compute": {
     "vertexCount": 185,
     "triangleCount": 175,
-    "vertexByteOffset": 1765512,
-    "indexByteOffset": 1767732
+    "vertexByteOffset": 1754424,
+    "indexByteOffset": 1756644
    },
    "display": {
     "vertexCount": 185,
     "triangleCount": 175,
-    "vertexByteOffset": 1765512,
-    "indexByteOffset": 1767732
+    "vertexByteOffset": 1754424,
+    "indexByteOffset": 1756644
    },
    "boundsMM": {
     "min": [
@@ -4904,14 +4904,14 @@
    "compute": {
     "vertexCount": 176,
     "triangleCount": 348,
-    "vertexByteOffset": 1769832,
-    "indexByteOffset": 1771944
+    "vertexByteOffset": 1758744,
+    "indexByteOffset": 1760856
    },
    "display": {
     "vertexCount": 176,
     "triangleCount": 348,
-    "vertexByteOffset": 1769832,
-    "indexByteOffset": 1771944
+    "vertexByteOffset": 1758744,
+    "indexByteOffset": 1760856
    },
    "boundsMM": {
     "min": [
@@ -4945,14 +4945,14 @@
    "compute": {
     "vertexCount": 181,
     "triangleCount": 366,
-    "vertexByteOffset": 1776120,
-    "indexByteOffset": 1778292
+    "vertexByteOffset": 1765032,
+    "indexByteOffset": 1767204
    },
    "display": {
     "vertexCount": 181,
     "triangleCount": 366,
-    "vertexByteOffset": 1776120,
-    "indexByteOffset": 1778292
+    "vertexByteOffset": 1765032,
+    "indexByteOffset": 1767204
    },
    "boundsMM": {
     "min": [
@@ -4986,14 +4986,14 @@
    "compute": {
     "vertexCount": 174,
     "triangleCount": 340,
-    "vertexByteOffset": 1782684,
-    "indexByteOffset": 1784772
+    "vertexByteOffset": 1771596,
+    "indexByteOffset": 1773684
    },
    "display": {
     "vertexCount": 174,
     "triangleCount": 340,
-    "vertexByteOffset": 1782684,
-    "indexByteOffset": 1784772
+    "vertexByteOffset": 1771596,
+    "indexByteOffset": 1773684
    },
    "boundsMM": {
     "min": [
@@ -5027,14 +5027,14 @@
    "compute": {
     "vertexCount": 322,
     "triangleCount": 648,
-    "vertexByteOffset": 1788852,
-    "indexByteOffset": 1792716
+    "vertexByteOffset": 1777764,
+    "indexByteOffset": 1781628
    },
    "display": {
     "vertexCount": 322,
     "triangleCount": 648,
-    "vertexByteOffset": 1788852,
-    "indexByteOffset": 1792716
+    "vertexByteOffset": 1777764,
+    "indexByteOffset": 1781628
    },
    "boundsMM": {
     "min": [
@@ -5068,14 +5068,14 @@
    "compute": {
     "vertexCount": 233,
     "triangleCount": 474,
-    "vertexByteOffset": 1800492,
-    "indexByteOffset": 1803288
+    "vertexByteOffset": 1789404,
+    "indexByteOffset": 1792200
    },
    "display": {
     "vertexCount": 233,
     "triangleCount": 474,
-    "vertexByteOffset": 1800492,
-    "indexByteOffset": 1803288
+    "vertexByteOffset": 1789404,
+    "indexByteOffset": 1792200
    },
    "boundsMM": {
     "min": [
@@ -5109,14 +5109,14 @@
    "compute": {
     "vertexCount": 411,
     "triangleCount": 830,
-    "vertexByteOffset": 1808976,
-    "indexByteOffset": 1813908
+    "vertexByteOffset": 1797888,
+    "indexByteOffset": 1802820
    },
    "display": {
     "vertexCount": 411,
     "triangleCount": 830,
-    "vertexByteOffset": 1808976,
-    "indexByteOffset": 1813908
+    "vertexByteOffset": 1797888,
+    "indexByteOffset": 1802820
    },
    "boundsMM": {
     "min": [
@@ -5150,14 +5150,14 @@
    "compute": {
     "vertexCount": 155,
     "triangleCount": 306,
-    "vertexByteOffset": 1823868,
-    "indexByteOffset": 1825728
+    "vertexByteOffset": 1812780,
+    "indexByteOffset": 1814640
    },
    "display": {
     "vertexCount": 155,
     "triangleCount": 306,
-    "vertexByteOffset": 1823868,
-    "indexByteOffset": 1825728
+    "vertexByteOffset": 1812780,
+    "indexByteOffset": 1814640
    },
    "boundsMM": {
     "min": [
@@ -5191,14 +5191,14 @@
    "compute": {
     "vertexCount": 721,
     "triangleCount": 1438,
-    "vertexByteOffset": 1829400,
-    "indexByteOffset": 1838052
+    "vertexByteOffset": 1818312,
+    "indexByteOffset": 1826964
    },
    "display": {
     "vertexCount": 721,
     "triangleCount": 1438,
-    "vertexByteOffset": 1829400,
-    "indexByteOffset": 1838052
+    "vertexByteOffset": 1818312,
+    "indexByteOffset": 1826964
    },
    "boundsMM": {
     "min": [
@@ -5232,14 +5232,14 @@
    "compute": {
     "vertexCount": 904,
     "triangleCount": 1808,
-    "vertexByteOffset": 1855308,
-    "indexByteOffset": 1866156
+    "vertexByteOffset": 1844220,
+    "indexByteOffset": 1855068
    },
    "display": {
     "vertexCount": 904,
     "triangleCount": 1808,
-    "vertexByteOffset": 1855308,
-    "indexByteOffset": 1866156
+    "vertexByteOffset": 1844220,
+    "indexByteOffset": 1855068
    },
    "boundsMM": {
     "min": [
@@ -5273,14 +5273,14 @@
    "compute": {
     "vertexCount": 857,
     "triangleCount": 1710,
-    "vertexByteOffset": 1887852,
-    "indexByteOffset": 1898136
+    "vertexByteOffset": 1876764,
+    "indexByteOffset": 1887048
    },
    "display": {
     "vertexCount": 857,
     "triangleCount": 1710,
-    "vertexByteOffset": 1887852,
-    "indexByteOffset": 1898136
+    "vertexByteOffset": 1876764,
+    "indexByteOffset": 1887048
    },
    "boundsMM": {
     "min": [
@@ -5314,14 +5314,14 @@
    "compute": {
     "vertexCount": 549,
     "triangleCount": 1098,
-    "vertexByteOffset": 1918656,
-    "indexByteOffset": 1925244
+    "vertexByteOffset": 1907568,
+    "indexByteOffset": 1914156
    },
    "display": {
     "vertexCount": 549,
     "triangleCount": 1098,
-    "vertexByteOffset": 1918656,
-    "indexByteOffset": 1925244
+    "vertexByteOffset": 1907568,
+    "indexByteOffset": 1914156
    },
    "boundsMM": {
     "min": [
@@ -5355,14 +5355,14 @@
    "compute": {
     "vertexCount": 1034,
     "triangleCount": 2064,
-    "vertexByteOffset": 1938420,
-    "indexByteOffset": 1950828
+    "vertexByteOffset": 1927332,
+    "indexByteOffset": 1939740
    },
    "display": {
     "vertexCount": 1034,
     "triangleCount": 2064,
-    "vertexByteOffset": 1938420,
-    "indexByteOffset": 1950828
+    "vertexByteOffset": 1927332,
+    "indexByteOffset": 1939740
    },
    "boundsMM": {
     "min": [
@@ -5396,14 +5396,14 @@
    "compute": {
     "vertexCount": 309,
     "triangleCount": 614,
-    "vertexByteOffset": 1975596,
-    "indexByteOffset": 1979304
+    "vertexByteOffset": 1964508,
+    "indexByteOffset": 1968216
    },
    "display": {
     "vertexCount": 309,
     "triangleCount": 614,
-    "vertexByteOffset": 1975596,
-    "indexByteOffset": 1979304
+    "vertexByteOffset": 1964508,
+    "indexByteOffset": 1968216
    },
    "boundsMM": {
     "min": [
@@ -5437,14 +5437,14 @@
    "compute": {
     "vertexCount": 249,
     "triangleCount": 494,
-    "vertexByteOffset": 1986672,
-    "indexByteOffset": 1989660
+    "vertexByteOffset": 1975584,
+    "indexByteOffset": 1978572
    },
    "display": {
     "vertexCount": 249,
     "triangleCount": 494,
-    "vertexByteOffset": 1986672,
-    "indexByteOffset": 1989660
+    "vertexByteOffset": 1975584,
+    "indexByteOffset": 1978572
    },
    "boundsMM": {
     "min": [
@@ -5478,14 +5478,14 @@
    "compute": {
     "vertexCount": 274,
     "triangleCount": 544,
-    "vertexByteOffset": 1995588,
-    "indexByteOffset": 1998876
+    "vertexByteOffset": 1984500,
+    "indexByteOffset": 1987788
    },
    "display": {
     "vertexCount": 274,
     "triangleCount": 544,
-    "vertexByteOffset": 1995588,
-    "indexByteOffset": 1998876
+    "vertexByteOffset": 1984500,
+    "indexByteOffset": 1987788
    },
    "boundsMM": {
     "min": [
@@ -5519,14 +5519,14 @@
    "compute": {
     "vertexCount": 163,
     "triangleCount": 322,
-    "vertexByteOffset": 2005404,
-    "indexByteOffset": 2007360
+    "vertexByteOffset": 1994316,
+    "indexByteOffset": 1996272
    },
    "display": {
     "vertexCount": 163,
     "triangleCount": 322,
-    "vertexByteOffset": 2005404,
-    "indexByteOffset": 2007360
+    "vertexByteOffset": 1994316,
+    "indexByteOffset": 1996272
    },
    "boundsMM": {
     "min": [
@@ -5560,14 +5560,14 @@
    "compute": {
     "vertexCount": 623,
     "triangleCount": 1242,
-    "vertexByteOffset": 2011224,
-    "indexByteOffset": 2018700
+    "vertexByteOffset": 2000136,
+    "indexByteOffset": 2007612
    },
    "display": {
     "vertexCount": 623,
     "triangleCount": 1242,
-    "vertexByteOffset": 2011224,
-    "indexByteOffset": 2018700
+    "vertexByteOffset": 2000136,
+    "indexByteOffset": 2007612
    },
    "boundsMM": {
     "min": [
@@ -5601,14 +5601,14 @@
    "compute": {
     "vertexCount": 68,
     "triangleCount": 132,
-    "vertexByteOffset": 2033604,
-    "indexByteOffset": 2034420
+    "vertexByteOffset": 2022516,
+    "indexByteOffset": 2023332
    },
    "display": {
     "vertexCount": 68,
     "triangleCount": 132,
-    "vertexByteOffset": 2033604,
-    "indexByteOffset": 2034420
+    "vertexByteOffset": 2022516,
+    "indexByteOffset": 2023332
    },
    "boundsMM": {
     "min": [
@@ -5642,14 +5642,14 @@
    "compute": {
     "vertexCount": 29,
     "triangleCount": 38,
-    "vertexByteOffset": 2036004,
-    "indexByteOffset": 2036352
+    "vertexByteOffset": 2024916,
+    "indexByteOffset": 2025264
    },
    "display": {
     "vertexCount": 29,
     "triangleCount": 38,
-    "vertexByteOffset": 2036004,
-    "indexByteOffset": 2036352
+    "vertexByteOffset": 2024916,
+    "indexByteOffset": 2025264
    },
    "boundsMM": {
     "min": [
@@ -5683,14 +5683,14 @@
    "compute": {
     "vertexCount": 1365,
     "triangleCount": 2734,
-    "vertexByteOffset": 2036808,
-    "indexByteOffset": 2053188
+    "vertexByteOffset": 2025720,
+    "indexByteOffset": 2042100
    },
    "display": {
     "vertexCount": 1365,
     "triangleCount": 2734,
-    "vertexByteOffset": 2036808,
-    "indexByteOffset": 2053188
+    "vertexByteOffset": 2025720,
+    "indexByteOffset": 2042100
    },
    "boundsMM": {
     "min": [
@@ -5724,14 +5724,14 @@
    "compute": {
     "vertexCount": 1546,
     "triangleCount": 3092,
-    "vertexByteOffset": 2085996,
-    "indexByteOffset": 2104548
+    "vertexByteOffset": 2074908,
+    "indexByteOffset": 2093460
    },
    "display": {
     "vertexCount": 1546,
     "triangleCount": 3092,
-    "vertexByteOffset": 2085996,
-    "indexByteOffset": 2104548
+    "vertexByteOffset": 2074908,
+    "indexByteOffset": 2093460
    },
    "boundsMM": {
     "min": [
@@ -5765,14 +5765,14 @@
    "compute": {
     "vertexCount": 1069,
     "triangleCount": 2134,
-    "vertexByteOffset": 2141652,
-    "indexByteOffset": 2154480
+    "vertexByteOffset": 2130564,
+    "indexByteOffset": 2143392
    },
    "display": {
     "vertexCount": 1069,
     "triangleCount": 2134,
-    "vertexByteOffset": 2141652,
-    "indexByteOffset": 2154480
+    "vertexByteOffset": 2130564,
+    "indexByteOffset": 2143392
    },
    "boundsMM": {
     "min": [
@@ -5806,14 +5806,14 @@
    "compute": {
     "vertexCount": 1012,
     "triangleCount": 2036,
-    "vertexByteOffset": 2180088,
-    "indexByteOffset": 2192232
+    "vertexByteOffset": 2169000,
+    "indexByteOffset": 2181144
    },
    "display": {
     "vertexCount": 1012,
     "triangleCount": 2036,
-    "vertexByteOffset": 2180088,
-    "indexByteOffset": 2192232
+    "vertexByteOffset": 2169000,
+    "indexByteOffset": 2181144
    },
    "boundsMM": {
     "min": [
@@ -5847,14 +5847,14 @@
    "compute": {
     "vertexCount": 818,
     "triangleCount": 1640,
-    "vertexByteOffset": 2216664,
-    "indexByteOffset": 2226480
+    "vertexByteOffset": 2205576,
+    "indexByteOffset": 2215392
    },
    "display": {
     "vertexCount": 818,
     "triangleCount": 1640,
-    "vertexByteOffset": 2216664,
-    "indexByteOffset": 2226480
+    "vertexByteOffset": 2205576,
+    "indexByteOffset": 2215392
    },
    "boundsMM": {
     "min": [
@@ -5888,14 +5888,14 @@
    "compute": {
     "vertexCount": 1353,
     "triangleCount": 2706,
-    "vertexByteOffset": 2246160,
-    "indexByteOffset": 2262396
+    "vertexByteOffset": 2235072,
+    "indexByteOffset": 2251308
    },
    "display": {
     "vertexCount": 1353,
     "triangleCount": 2706,
-    "vertexByteOffset": 2246160,
-    "indexByteOffset": 2262396
+    "vertexByteOffset": 2235072,
+    "indexByteOffset": 2251308
    },
    "boundsMM": {
     "min": [
@@ -5929,14 +5929,14 @@
    "compute": {
     "vertexCount": 611,
     "triangleCount": 1226,
-    "vertexByteOffset": 2294868,
-    "indexByteOffset": 2302200
+    "vertexByteOffset": 2283780,
+    "indexByteOffset": 2291112
    },
    "display": {
     "vertexCount": 611,
     "triangleCount": 1226,
-    "vertexByteOffset": 2294868,
-    "indexByteOffset": 2302200
+    "vertexByteOffset": 2283780,
+    "indexByteOffset": 2291112
    },
    "boundsMM": {
     "min": [
@@ -5970,14 +5970,14 @@
    "compute": {
     "vertexCount": 320,
     "triangleCount": 644,
-    "vertexByteOffset": 2316912,
-    "indexByteOffset": 2320752
+    "vertexByteOffset": 2305824,
+    "indexByteOffset": 2309664
    },
    "display": {
     "vertexCount": 320,
     "triangleCount": 644,
-    "vertexByteOffset": 2316912,
-    "indexByteOffset": 2320752
+    "vertexByteOffset": 2305824,
+    "indexByteOffset": 2309664
    },
    "boundsMM": {
     "min": [
@@ -6011,14 +6011,14 @@
    "compute": {
     "vertexCount": 350,
     "triangleCount": 704,
-    "vertexByteOffset": 2328480,
-    "indexByteOffset": 2332680
+    "vertexByteOffset": 2317392,
+    "indexByteOffset": 2321592
    },
    "display": {
     "vertexCount": 350,
     "triangleCount": 704,
-    "vertexByteOffset": 2328480,
-    "indexByteOffset": 2332680
+    "vertexByteOffset": 2317392,
+    "indexByteOffset": 2321592
    },
    "boundsMM": {
     "min": [
@@ -6052,14 +6052,14 @@
    "compute": {
     "vertexCount": 793,
     "triangleCount": 1590,
-    "vertexByteOffset": 2341128,
-    "indexByteOffset": 2350644
+    "vertexByteOffset": 2330040,
+    "indexByteOffset": 2339556
    },
    "display": {
     "vertexCount": 793,
     "triangleCount": 1590,
-    "vertexByteOffset": 2341128,
-    "indexByteOffset": 2350644
+    "vertexByteOffset": 2330040,
+    "indexByteOffset": 2339556
    },
    "boundsMM": {
     "min": [
@@ -6093,14 +6093,14 @@
    "compute": {
     "vertexCount": 195,
     "triangleCount": 382,
-    "vertexByteOffset": 2369724,
-    "indexByteOffset": 2372064
+    "vertexByteOffset": 2358636,
+    "indexByteOffset": 2360976
    },
    "display": {
     "vertexCount": 195,
     "triangleCount": 382,
-    "vertexByteOffset": 2369724,
-    "indexByteOffset": 2372064
+    "vertexByteOffset": 2358636,
+    "indexByteOffset": 2360976
    },
    "boundsMM": {
     "min": [
@@ -6134,14 +6134,14 @@
    "compute": {
     "vertexCount": 1193,
     "triangleCount": 2398,
-    "vertexByteOffset": 2376648,
-    "indexByteOffset": 2390964
+    "vertexByteOffset": 2365560,
+    "indexByteOffset": 2379876
    },
    "display": {
     "vertexCount": 1193,
     "triangleCount": 2398,
-    "vertexByteOffset": 2376648,
-    "indexByteOffset": 2390964
+    "vertexByteOffset": 2365560,
+    "indexByteOffset": 2379876
    },
    "boundsMM": {
     "min": [
@@ -6175,14 +6175,14 @@
    "compute": {
     "vertexCount": 409,
     "triangleCount": 818,
-    "vertexByteOffset": 2419740,
-    "indexByteOffset": 2424648
+    "vertexByteOffset": 2408652,
+    "indexByteOffset": 2413560
    },
    "display": {
     "vertexCount": 409,
     "triangleCount": 818,
-    "vertexByteOffset": 2419740,
-    "indexByteOffset": 2424648
+    "vertexByteOffset": 2408652,
+    "indexByteOffset": 2413560
    },
    "boundsMM": {
     "min": [
@@ -6216,14 +6216,14 @@
    "compute": {
     "vertexCount": 1233,
     "triangleCount": 2458,
-    "vertexByteOffset": 2434464,
-    "indexByteOffset": 2449260
+    "vertexByteOffset": 2423376,
+    "indexByteOffset": 2438172
    },
    "display": {
     "vertexCount": 1233,
     "triangleCount": 2458,
-    "vertexByteOffset": 2434464,
-    "indexByteOffset": 2449260
+    "vertexByteOffset": 2423376,
+    "indexByteOffset": 2438172
    },
    "boundsMM": {
     "min": [
@@ -6257,14 +6257,14 @@
    "compute": {
     "vertexCount": 713,
     "triangleCount": 1426,
-    "vertexByteOffset": 2478756,
-    "indexByteOffset": 2487312
+    "vertexByteOffset": 2467668,
+    "indexByteOffset": 2476224
    },
    "display": {
     "vertexCount": 713,
     "triangleCount": 1426,
-    "vertexByteOffset": 2478756,
-    "indexByteOffset": 2487312
+    "vertexByteOffset": 2467668,
+    "indexByteOffset": 2476224
    },
    "boundsMM": {
     "min": [
@@ -6298,14 +6298,14 @@
    "compute": {
     "vertexCount": 527,
     "triangleCount": 1048,
-    "vertexByteOffset": 2504424,
-    "indexByteOffset": 2510748
+    "vertexByteOffset": 2493336,
+    "indexByteOffset": 2499660
    },
    "display": {
     "vertexCount": 527,
     "triangleCount": 1048,
-    "vertexByteOffset": 2504424,
-    "indexByteOffset": 2510748
+    "vertexByteOffset": 2493336,
+    "indexByteOffset": 2499660
    },
    "boundsMM": {
     "min": [
@@ -6339,14 +6339,14 @@
    "compute": {
     "vertexCount": 904,
     "triangleCount": 1712,
-    "vertexByteOffset": 2523324,
-    "indexByteOffset": 2534172
+    "vertexByteOffset": 2512236,
+    "indexByteOffset": 2523084
    },
    "display": {
     "vertexCount": 904,
     "triangleCount": 1712,
-    "vertexByteOffset": 2523324,
-    "indexByteOffset": 2534172
+    "vertexByteOffset": 2512236,
+    "indexByteOffset": 2523084
    },
    "boundsMM": {
     "min": [
@@ -6380,14 +6380,14 @@
    "compute": {
     "vertexCount": 580,
     "triangleCount": 1164,
-    "vertexByteOffset": 2554716,
-    "indexByteOffset": 2561676
+    "vertexByteOffset": 2543628,
+    "indexByteOffset": 2550588
    },
    "display": {
     "vertexCount": 580,
     "triangleCount": 1164,
-    "vertexByteOffset": 2554716,
-    "indexByteOffset": 2561676
+    "vertexByteOffset": 2543628,
+    "indexByteOffset": 2550588
    },
    "boundsMM": {
     "min": [
@@ -6421,14 +6421,14 @@
    "compute": {
     "vertexCount": 97,
     "triangleCount": 192,
-    "vertexByteOffset": 2575644,
-    "indexByteOffset": 2576808
+    "vertexByteOffset": 2564556,
+    "indexByteOffset": 2565720
    },
    "display": {
     "vertexCount": 97,
     "triangleCount": 192,
-    "vertexByteOffset": 2575644,
-    "indexByteOffset": 2576808
+    "vertexByteOffset": 2564556,
+    "indexByteOffset": 2565720
    },
    "boundsMM": {
     "min": [
@@ -6462,14 +6462,14 @@
    "compute": {
     "vertexCount": 392,
     "triangleCount": 780,
-    "vertexByteOffset": 2579112,
-    "indexByteOffset": 2583816
+    "vertexByteOffset": 2568024,
+    "indexByteOffset": 2572728
    },
    "display": {
     "vertexCount": 392,
     "triangleCount": 780,
-    "vertexByteOffset": 2579112,
-    "indexByteOffset": 2583816
+    "vertexByteOffset": 2568024,
+    "indexByteOffset": 2572728
    },
    "boundsMM": {
     "min": [
@@ -6503,14 +6503,14 @@
    "compute": {
     "vertexCount": 890,
     "triangleCount": 1824,
-    "vertexByteOffset": 2593176,
-    "indexByteOffset": 2603856
+    "vertexByteOffset": 2582088,
+    "indexByteOffset": 2592768
    },
    "display": {
     "vertexCount": 890,
     "triangleCount": 1824,
-    "vertexByteOffset": 2593176,
-    "indexByteOffset": 2603856
+    "vertexByteOffset": 2582088,
+    "indexByteOffset": 2592768
    },
    "boundsMM": {
     "min": [
@@ -6544,14 +6544,14 @@
    "compute": {
     "vertexCount": 569,
     "triangleCount": 1138,
-    "vertexByteOffset": 2625744,
-    "indexByteOffset": 2632572
+    "vertexByteOffset": 2614656,
+    "indexByteOffset": 2621484
    },
    "display": {
     "vertexCount": 569,
     "triangleCount": 1138,
-    "vertexByteOffset": 2625744,
-    "indexByteOffset": 2632572
+    "vertexByteOffset": 2614656,
+    "indexByteOffset": 2621484
    },
    "boundsMM": {
     "min": [
@@ -6585,14 +6585,14 @@
    "compute": {
     "vertexCount": 811,
     "triangleCount": 1622,
-    "vertexByteOffset": 2646228,
-    "indexByteOffset": 2655960
+    "vertexByteOffset": 2635140,
+    "indexByteOffset": 2644872
    },
    "display": {
     "vertexCount": 811,
     "triangleCount": 1622,
-    "vertexByteOffset": 2646228,
-    "indexByteOffset": 2655960
+    "vertexByteOffset": 2635140,
+    "indexByteOffset": 2644872
    },
    "boundsMM": {
     "min": [
@@ -6626,14 +6626,14 @@
    "compute": {
     "vertexCount": 1069,
     "triangleCount": 2134,
-    "vertexByteOffset": 2675424,
-    "indexByteOffset": 2688252
+    "vertexByteOffset": 2664336,
+    "indexByteOffset": 2677164
    },
    "display": {
     "vertexCount": 1069,
     "triangleCount": 2134,
-    "vertexByteOffset": 2675424,
-    "indexByteOffset": 2688252
+    "vertexByteOffset": 2664336,
+    "indexByteOffset": 2677164
    },
    "boundsMM": {
     "min": [
@@ -6667,14 +6667,14 @@
    "compute": {
     "vertexCount": 726,
     "triangleCount": 1446,
-    "vertexByteOffset": 2713860,
-    "indexByteOffset": 2722572
+    "vertexByteOffset": 2702772,
+    "indexByteOffset": 2711484
    },
    "display": {
     "vertexCount": 726,
     "triangleCount": 1446,
-    "vertexByteOffset": 2713860,
-    "indexByteOffset": 2722572
+    "vertexByteOffset": 2702772,
+    "indexByteOffset": 2711484
    },
    "boundsMM": {
     "min": [
@@ -6708,14 +6708,14 @@
    "compute": {
     "vertexCount": 1111,
     "triangleCount": 2238,
-    "vertexByteOffset": 2739924,
-    "indexByteOffset": 2753256
+    "vertexByteOffset": 2728836,
+    "indexByteOffset": 2742168
    },
    "display": {
     "vertexCount": 1111,
     "triangleCount": 2238,
-    "vertexByteOffset": 2739924,
-    "indexByteOffset": 2753256
+    "vertexByteOffset": 2728836,
+    "indexByteOffset": 2742168
    },
    "boundsMM": {
     "min": [
@@ -6749,14 +6749,14 @@
    "compute": {
     "vertexCount": 778,
     "triangleCount": 1552,
-    "vertexByteOffset": 2780112,
-    "indexByteOffset": 2789448
+    "vertexByteOffset": 2769024,
+    "indexByteOffset": 2778360
    },
    "display": {
     "vertexCount": 778,
     "triangleCount": 1552,
-    "vertexByteOffset": 2780112,
-    "indexByteOffset": 2789448
+    "vertexByteOffset": 2769024,
+    "indexByteOffset": 2778360
    },
    "boundsMM": {
     "min": [
@@ -6790,14 +6790,14 @@
    "compute": {
     "vertexCount": 1131,
     "triangleCount": 2258,
-    "vertexByteOffset": 2808072,
-    "indexByteOffset": 2821644
+    "vertexByteOffset": 2796984,
+    "indexByteOffset": 2810556
    },
    "display": {
     "vertexCount": 1131,
     "triangleCount": 2258,
-    "vertexByteOffset": 2808072,
-    "indexByteOffset": 2821644
+    "vertexByteOffset": 2796984,
+    "indexByteOffset": 2810556
    },
    "boundsMM": {
     "min": [
@@ -6831,14 +6831,14 @@
    "compute": {
     "vertexCount": 187,
     "triangleCount": 374,
-    "vertexByteOffset": 2848740,
-    "indexByteOffset": 2850984
+    "vertexByteOffset": 2837652,
+    "indexByteOffset": 2839896
    },
    "display": {
     "vertexCount": 187,
     "triangleCount": 374,
-    "vertexByteOffset": 2848740,
-    "indexByteOffset": 2850984
+    "vertexByteOffset": 2837652,
+    "indexByteOffset": 2839896
    },
    "boundsMM": {
     "min": [
@@ -6872,14 +6872,14 @@
    "compute": {
     "vertexCount": 891,
     "triangleCount": 1826,
-    "vertexByteOffset": 2855472,
-    "indexByteOffset": 2866164
+    "vertexByteOffset": 2844384,
+    "indexByteOffset": 2855076
    },
    "display": {
     "vertexCount": 891,
     "triangleCount": 1826,
-    "vertexByteOffset": 2855472,
-    "indexByteOffset": 2866164
+    "vertexByteOffset": 2844384,
+    "indexByteOffset": 2855076
    },
    "boundsMM": {
     "min": [
@@ -6913,14 +6913,14 @@
    "compute": {
     "vertexCount": 973,
     "triangleCount": 1942,
-    "vertexByteOffset": 2888076,
-    "indexByteOffset": 2899752
+    "vertexByteOffset": 2876988,
+    "indexByteOffset": 2888664
    },
    "display": {
     "vertexCount": 973,
     "triangleCount": 1942,
-    "vertexByteOffset": 2888076,
-    "indexByteOffset": 2899752
+    "vertexByteOffset": 2876988,
+    "indexByteOffset": 2888664
    },
    "boundsMM": {
     "min": [
@@ -6954,14 +6954,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 168,
-    "vertexByteOffset": 2923056,
-    "indexByteOffset": 2924088
+    "vertexByteOffset": 2911968,
+    "indexByteOffset": 2913000
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 168,
-    "vertexByteOffset": 2923056,
-    "indexByteOffset": 2924088
+    "vertexByteOffset": 2911968,
+    "indexByteOffset": 2913000
    },
    "boundsMM": {
     "min": [
@@ -6995,14 +6995,14 @@
    "compute": {
     "vertexCount": 157,
     "triangleCount": 318,
-    "vertexByteOffset": 2926104,
-    "indexByteOffset": 2927988
+    "vertexByteOffset": 2915016,
+    "indexByteOffset": 2916900
    },
    "display": {
     "vertexCount": 157,
     "triangleCount": 318,
-    "vertexByteOffset": 2926104,
-    "indexByteOffset": 2927988
+    "vertexByteOffset": 2915016,
+    "indexByteOffset": 2916900
    },
    "boundsMM": {
     "min": [
@@ -7036,14 +7036,14 @@
    "compute": {
     "vertexCount": 151,
     "triangleCount": 298,
-    "vertexByteOffset": 2931804,
-    "indexByteOffset": 2933616
+    "vertexByteOffset": 2920716,
+    "indexByteOffset": 2922528
    },
    "display": {
     "vertexCount": 151,
     "triangleCount": 298,
-    "vertexByteOffset": 2931804,
-    "indexByteOffset": 2933616
+    "vertexByteOffset": 2920716,
+    "indexByteOffset": 2922528
    },
    "boundsMM": {
     "min": [
@@ -7077,14 +7077,14 @@
    "compute": {
     "vertexCount": 58,
     "triangleCount": 120,
-    "vertexByteOffset": 2937192,
-    "indexByteOffset": 2937888
+    "vertexByteOffset": 2926104,
+    "indexByteOffset": 2926800
    },
    "display": {
     "vertexCount": 58,
     "triangleCount": 120,
-    "vertexByteOffset": 2937192,
-    "indexByteOffset": 2937888
+    "vertexByteOffset": 2926104,
+    "indexByteOffset": 2926800
    },
    "boundsMM": {
     "min": [
@@ -7118,14 +7118,14 @@
    "compute": {
     "vertexCount": 211,
     "triangleCount": 422,
-    "vertexByteOffset": 2939328,
-    "indexByteOffset": 2941860
+    "vertexByteOffset": 2928240,
+    "indexByteOffset": 2930772
    },
    "display": {
     "vertexCount": 211,
     "triangleCount": 422,
-    "vertexByteOffset": 2939328,
-    "indexByteOffset": 2941860
+    "vertexByteOffset": 2928240,
+    "indexByteOffset": 2930772
    },
    "boundsMM": {
     "min": [
@@ -7159,14 +7159,14 @@
    "compute": {
     "vertexCount": 278,
     "triangleCount": 556,
-    "vertexByteOffset": 2946924,
-    "indexByteOffset": 2950260
+    "vertexByteOffset": 2935836,
+    "indexByteOffset": 2939172
    },
    "display": {
     "vertexCount": 278,
     "triangleCount": 556,
-    "vertexByteOffset": 2946924,
-    "indexByteOffset": 2950260
+    "vertexByteOffset": 2935836,
+    "indexByteOffset": 2939172
    },
    "boundsMM": {
     "min": [
@@ -7200,14 +7200,14 @@
    "compute": {
     "vertexCount": 530,
     "triangleCount": 1052,
-    "vertexByteOffset": 2956932,
-    "indexByteOffset": 2963292
+    "vertexByteOffset": 2945844,
+    "indexByteOffset": 2952204
    },
    "display": {
     "vertexCount": 530,
     "triangleCount": 1052,
-    "vertexByteOffset": 2956932,
-    "indexByteOffset": 2963292
+    "vertexByteOffset": 2945844,
+    "indexByteOffset": 2952204
    },
    "boundsMM": {
     "min": [
@@ -7241,14 +7241,14 @@
    "compute": {
     "vertexCount": 186,
     "triangleCount": 368,
-    "vertexByteOffset": 2975916,
-    "indexByteOffset": 2978148
+    "vertexByteOffset": 2964828,
+    "indexByteOffset": 2967060
    },
    "display": {
     "vertexCount": 186,
     "triangleCount": 368,
-    "vertexByteOffset": 2975916,
-    "indexByteOffset": 2978148
+    "vertexByteOffset": 2964828,
+    "indexByteOffset": 2967060
    },
    "boundsMM": {
     "min": [
@@ -7282,14 +7282,14 @@
    "compute": {
     "vertexCount": 323,
     "triangleCount": 642,
-    "vertexByteOffset": 2982564,
-    "indexByteOffset": 2986440
+    "vertexByteOffset": 2971476,
+    "indexByteOffset": 2975352
    },
    "display": {
     "vertexCount": 323,
     "triangleCount": 642,
-    "vertexByteOffset": 2982564,
-    "indexByteOffset": 2986440
+    "vertexByteOffset": 2971476,
+    "indexByteOffset": 2975352
    },
    "boundsMM": {
     "min": [
@@ -7323,14 +7323,14 @@
    "compute": {
     "vertexCount": 530,
     "triangleCount": 1064,
-    "vertexByteOffset": 2994144,
-    "indexByteOffset": 3000504
+    "vertexByteOffset": 2983056,
+    "indexByteOffset": 2989416
    },
    "display": {
     "vertexCount": 530,
     "triangleCount": 1064,
-    "vertexByteOffset": 2994144,
-    "indexByteOffset": 3000504
+    "vertexByteOffset": 2983056,
+    "indexByteOffset": 2989416
    },
    "boundsMM": {
     "min": [
@@ -7364,14 +7364,14 @@
    "compute": {
     "vertexCount": 74,
     "triangleCount": 152,
-    "vertexByteOffset": 3013272,
-    "indexByteOffset": 3014160
+    "vertexByteOffset": 3002184,
+    "indexByteOffset": 3003072
    },
    "display": {
     "vertexCount": 74,
     "triangleCount": 152,
-    "vertexByteOffset": 3013272,
-    "indexByteOffset": 3014160
+    "vertexByteOffset": 3002184,
+    "indexByteOffset": 3003072
    },
    "boundsMM": {
     "min": [
@@ -7405,14 +7405,14 @@
    "compute": {
     "vertexCount": 67,
     "triangleCount": 138,
-    "vertexByteOffset": 3015984,
-    "indexByteOffset": 3016788
+    "vertexByteOffset": 3004896,
+    "indexByteOffset": 3005700
    },
    "display": {
     "vertexCount": 67,
     "triangleCount": 138,
-    "vertexByteOffset": 3015984,
-    "indexByteOffset": 3016788
+    "vertexByteOffset": 3004896,
+    "indexByteOffset": 3005700
    },
    "boundsMM": {
     "min": [
@@ -7446,14 +7446,14 @@
    "compute": {
     "vertexCount": 211,
     "triangleCount": 410,
-    "vertexByteOffset": 3018444,
-    "indexByteOffset": 3020976
+    "vertexByteOffset": 3007356,
+    "indexByteOffset": 3009888
    },
    "display": {
     "vertexCount": 211,
     "triangleCount": 410,
-    "vertexByteOffset": 3018444,
-    "indexByteOffset": 3020976
+    "vertexByteOffset": 3007356,
+    "indexByteOffset": 3009888
    },
    "boundsMM": {
     "min": [
@@ -7487,14 +7487,14 @@
    "compute": {
     "vertexCount": 196,
     "triangleCount": 388,
-    "vertexByteOffset": 3025896,
-    "indexByteOffset": 3028248
+    "vertexByteOffset": 3014808,
+    "indexByteOffset": 3017160
    },
    "display": {
     "vertexCount": 196,
     "triangleCount": 388,
-    "vertexByteOffset": 3025896,
-    "indexByteOffset": 3028248
+    "vertexByteOffset": 3014808,
+    "indexByteOffset": 3017160
    },
    "boundsMM": {
     "min": [
@@ -7528,14 +7528,14 @@
    "compute": {
     "vertexCount": 8026,
     "triangleCount": 16068,
-    "vertexByteOffset": 3032904,
-    "indexByteOffset": 3129216
+    "vertexByteOffset": 3021816,
+    "indexByteOffset": 3118128
    },
    "display": {
     "vertexCount": 8026,
     "triangleCount": 16068,
-    "vertexByteOffset": 3032904,
-    "indexByteOffset": 3129216
+    "vertexByteOffset": 3021816,
+    "indexByteOffset": 3118128
    },
    "boundsMM": {
     "min": [
@@ -7569,14 +7569,14 @@
    "compute": {
     "vertexCount": 2330,
     "triangleCount": 4266,
-    "vertexByteOffset": 3322032,
-    "indexByteOffset": 3349992
+    "vertexByteOffset": 3310944,
+    "indexByteOffset": 3338904
    },
    "display": {
     "vertexCount": 2330,
     "triangleCount": 4266,
-    "vertexByteOffset": 3322032,
-    "indexByteOffset": 3349992
+    "vertexByteOffset": 3310944,
+    "indexByteOffset": 3338904
    },
    "boundsMM": {
     "min": [
@@ -7610,14 +7610,14 @@
    "compute": {
     "vertexCount": 1395,
     "triangleCount": 2549,
-    "vertexByteOffset": 3401184,
-    "indexByteOffset": 3417924
+    "vertexByteOffset": 3390096,
+    "indexByteOffset": 3406836
    },
    "display": {
     "vertexCount": 1395,
     "triangleCount": 2549,
-    "vertexByteOffset": 3401184,
-    "indexByteOffset": 3417924
+    "vertexByteOffset": 3390096,
+    "indexByteOffset": 3406836
    },
    "boundsMM": {
     "min": [
@@ -7651,14 +7651,14 @@
    "compute": {
     "vertexCount": 131,
     "triangleCount": 193,
-    "vertexByteOffset": 3448512,
-    "indexByteOffset": 3450084
+    "vertexByteOffset": 3437424,
+    "indexByteOffset": 3438996
    },
    "display": {
     "vertexCount": 131,
     "triangleCount": 193,
-    "vertexByteOffset": 3448512,
-    "indexByteOffset": 3450084
+    "vertexByteOffset": 3437424,
+    "indexByteOffset": 3438996
    },
    "boundsMM": {
     "min": [
@@ -7692,14 +7692,14 @@
    "compute": {
     "vertexCount": 108,
     "triangleCount": 160,
-    "vertexByteOffset": 3452400,
-    "indexByteOffset": 3453696
+    "vertexByteOffset": 3441312,
+    "indexByteOffset": 3442608
    },
    "display": {
     "vertexCount": 108,
     "triangleCount": 160,
-    "vertexByteOffset": 3452400,
-    "indexByteOffset": 3453696
+    "vertexByteOffset": 3441312,
+    "indexByteOffset": 3442608
    },
    "boundsMM": {
     "min": [
@@ -7733,14 +7733,14 @@
    "compute": {
     "vertexCount": 1945,
     "triangleCount": 3594,
-    "vertexByteOffset": 3455616,
-    "indexByteOffset": 3478956
+    "vertexByteOffset": 3444528,
+    "indexByteOffset": 3467868
    },
    "display": {
     "vertexCount": 1945,
     "triangleCount": 3594,
-    "vertexByteOffset": 3455616,
-    "indexByteOffset": 3478956
+    "vertexByteOffset": 3444528,
+    "indexByteOffset": 3467868
    },
    "boundsMM": {
     "min": [
@@ -7774,14 +7774,14 @@
    "compute": {
     "vertexCount": 66,
     "triangleCount": 80,
-    "vertexByteOffset": 3522084,
-    "indexByteOffset": 3522876
+    "vertexByteOffset": 3510996,
+    "indexByteOffset": 3511788
    },
    "display": {
     "vertexCount": 66,
     "triangleCount": 80,
-    "vertexByteOffset": 3522084,
-    "indexByteOffset": 3522876
+    "vertexByteOffset": 3510996,
+    "indexByteOffset": 3511788
    },
    "boundsMM": {
     "min": [
@@ -7815,14 +7815,14 @@
    "compute": {
     "vertexCount": 66,
     "triangleCount": 86,
-    "vertexByteOffset": 3523836,
-    "indexByteOffset": 3524628
+    "vertexByteOffset": 3512748,
+    "indexByteOffset": 3513540
    },
    "display": {
     "vertexCount": 66,
     "triangleCount": 86,
-    "vertexByteOffset": 3523836,
-    "indexByteOffset": 3524628
+    "vertexByteOffset": 3512748,
+    "indexByteOffset": 3513540
    },
    "boundsMM": {
     "min": [
@@ -7856,14 +7856,14 @@
    "compute": {
     "vertexCount": 111,
     "triangleCount": 162,
-    "vertexByteOffset": 3525660,
-    "indexByteOffset": 3526992
+    "vertexByteOffset": 3514572,
+    "indexByteOffset": 3515904
    },
    "display": {
     "vertexCount": 111,
     "triangleCount": 162,
-    "vertexByteOffset": 3525660,
-    "indexByteOffset": 3526992
+    "vertexByteOffset": 3514572,
+    "indexByteOffset": 3515904
    },
    "boundsMM": {
     "min": [
@@ -7897,14 +7897,14 @@
    "compute": {
     "vertexCount": 66,
     "triangleCount": 97,
-    "vertexByteOffset": 3528936,
-    "indexByteOffset": 3529728
+    "vertexByteOffset": 3517848,
+    "indexByteOffset": 3518640
    },
    "display": {
     "vertexCount": 66,
     "triangleCount": 97,
-    "vertexByteOffset": 3528936,
-    "indexByteOffset": 3529728
+    "vertexByteOffset": 3517848,
+    "indexByteOffset": 3518640
    },
    "boundsMM": {
     "min": [
@@ -7938,14 +7938,14 @@
    "compute": {
     "vertexCount": 80,
     "triangleCount": 119,
-    "vertexByteOffset": 3530892,
-    "indexByteOffset": 3531852
+    "vertexByteOffset": 3519804,
+    "indexByteOffset": 3520764
    },
    "display": {
     "vertexCount": 80,
     "triangleCount": 119,
-    "vertexByteOffset": 3530892,
-    "indexByteOffset": 3531852
+    "vertexByteOffset": 3519804,
+    "indexByteOffset": 3520764
    },
    "boundsMM": {
     "min": [
@@ -7979,14 +7979,14 @@
    "compute": {
     "vertexCount": 108,
     "triangleCount": 147,
-    "vertexByteOffset": 3533280,
-    "indexByteOffset": 3534576
+    "vertexByteOffset": 3522192,
+    "indexByteOffset": 3523488
    },
    "display": {
     "vertexCount": 108,
     "triangleCount": 147,
-    "vertexByteOffset": 3533280,
-    "indexByteOffset": 3534576
+    "vertexByteOffset": 3522192,
+    "indexByteOffset": 3523488
    },
    "boundsMM": {
     "min": [
@@ -8020,14 +8020,14 @@
    "compute": {
     "vertexCount": 32,
     "triangleCount": 35,
-    "vertexByteOffset": 3536340,
-    "indexByteOffset": 3536724
+    "vertexByteOffset": 3525252,
+    "indexByteOffset": 3525636
    },
    "display": {
     "vertexCount": 32,
     "triangleCount": 35,
-    "vertexByteOffset": 3536340,
-    "indexByteOffset": 3536724
+    "vertexByteOffset": 3525252,
+    "indexByteOffset": 3525636
    },
    "boundsMM": {
     "min": [
@@ -8061,14 +8061,14 @@
    "compute": {
     "vertexCount": 66,
     "triangleCount": 99,
-    "vertexByteOffset": 3537144,
-    "indexByteOffset": 3537936
+    "vertexByteOffset": 3526056,
+    "indexByteOffset": 3526848
    },
    "display": {
     "vertexCount": 66,
     "triangleCount": 99,
-    "vertexByteOffset": 3537144,
-    "indexByteOffset": 3537936
+    "vertexByteOffset": 3526056,
+    "indexByteOffset": 3526848
    },
    "boundsMM": {
     "min": [
@@ -8102,14 +8102,14 @@
    "compute": {
     "vertexCount": 107,
     "triangleCount": 152,
-    "vertexByteOffset": 3539124,
-    "indexByteOffset": 3540408
+    "vertexByteOffset": 3528036,
+    "indexByteOffset": 3529320
    },
    "display": {
     "vertexCount": 107,
     "triangleCount": 152,
-    "vertexByteOffset": 3539124,
-    "indexByteOffset": 3540408
+    "vertexByteOffset": 3528036,
+    "indexByteOffset": 3529320
    },
    "boundsMM": {
     "min": [
@@ -8143,14 +8143,14 @@
    "compute": {
     "vertexCount": 99,
     "triangleCount": 153,
-    "vertexByteOffset": 3542232,
-    "indexByteOffset": 3543420
+    "vertexByteOffset": 3531144,
+    "indexByteOffset": 3532332
    },
    "display": {
     "vertexCount": 99,
     "triangleCount": 153,
-    "vertexByteOffset": 3542232,
-    "indexByteOffset": 3543420
+    "vertexByteOffset": 3531144,
+    "indexByteOffset": 3532332
    },
    "boundsMM": {
     "min": [
@@ -8184,14 +8184,14 @@
    "compute": {
     "vertexCount": 23,
     "triangleCount": 26,
-    "vertexByteOffset": 3545256,
-    "indexByteOffset": 3545532
+    "vertexByteOffset": 3534168,
+    "indexByteOffset": 3534444
    },
    "display": {
     "vertexCount": 23,
     "triangleCount": 26,
-    "vertexByteOffset": 3545256,
-    "indexByteOffset": 3545532
+    "vertexByteOffset": 3534168,
+    "indexByteOffset": 3534444
    },
    "boundsMM": {
     "min": [
@@ -8225,14 +8225,14 @@
    "compute": {
     "vertexCount": 42,
     "triangleCount": 80,
-    "vertexByteOffset": 3545844,
-    "indexByteOffset": 3546348
+    "vertexByteOffset": 3534756,
+    "indexByteOffset": 3535260
    },
    "display": {
     "vertexCount": 42,
     "triangleCount": 80,
-    "vertexByteOffset": 3545844,
-    "indexByteOffset": 3546348
+    "vertexByteOffset": 3534756,
+    "indexByteOffset": 3535260
    },
    "boundsMM": {
     "min": [
@@ -8266,14 +8266,14 @@
    "compute": {
     "vertexCount": 320,
     "triangleCount": 528,
-    "vertexByteOffset": 3547308,
-    "indexByteOffset": 3551148
+    "vertexByteOffset": 3536220,
+    "indexByteOffset": 3540060
    },
    "display": {
     "vertexCount": 320,
     "triangleCount": 528,
-    "vertexByteOffset": 3547308,
-    "indexByteOffset": 3551148
+    "vertexByteOffset": 3536220,
+    "indexByteOffset": 3540060
    },
    "boundsMM": {
     "min": [
@@ -8307,14 +8307,14 @@
    "compute": {
     "vertexCount": 125,
     "triangleCount": 246,
-    "vertexByteOffset": 3557484,
-    "indexByteOffset": 3558984
+    "vertexByteOffset": 3546396,
+    "indexByteOffset": 3547896
    },
    "display": {
     "vertexCount": 125,
     "triangleCount": 246,
-    "vertexByteOffset": 3557484,
-    "indexByteOffset": 3558984
+    "vertexByteOffset": 3546396,
+    "indexByteOffset": 3547896
    },
    "boundsMM": {
     "min": [
@@ -8348,14 +8348,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3561936,
-    "indexByteOffset": 3564876
+    "vertexByteOffset": 3550848,
+    "indexByteOffset": 3553788
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3561936,
-    "indexByteOffset": 3564876
+    "vertexByteOffset": 3550848,
+    "indexByteOffset": 3553788
    },
    "boundsMM": {
     "min": [
@@ -8389,14 +8389,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3570708,
-    "indexByteOffset": 3573648
+    "vertexByteOffset": 3559620,
+    "indexByteOffset": 3562560
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3570708,
-    "indexByteOffset": 3573648
+    "vertexByteOffset": 3559620,
+    "indexByteOffset": 3562560
    },
    "boundsMM": {
     "min": [
@@ -8430,14 +8430,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3579480,
-    "indexByteOffset": 3582420
+    "vertexByteOffset": 3568392,
+    "indexByteOffset": 3571332
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3579480,
-    "indexByteOffset": 3582420
+    "vertexByteOffset": 3568392,
+    "indexByteOffset": 3571332
    },
    "boundsMM": {
     "min": [
@@ -8471,14 +8471,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3588252,
-    "indexByteOffset": 3591192
+    "vertexByteOffset": 3577164,
+    "indexByteOffset": 3580104
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3588252,
-    "indexByteOffset": 3591192
+    "vertexByteOffset": 3577164,
+    "indexByteOffset": 3580104
    },
    "boundsMM": {
     "min": [
@@ -8512,14 +8512,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3597024,
-    "indexByteOffset": 3599964
+    "vertexByteOffset": 3585936,
+    "indexByteOffset": 3588876
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3597024,
-    "indexByteOffset": 3599964
+    "vertexByteOffset": 3585936,
+    "indexByteOffset": 3588876
    },
    "boundsMM": {
     "min": [
@@ -8553,14 +8553,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3605796,
-    "indexByteOffset": 3608736
+    "vertexByteOffset": 3594708,
+    "indexByteOffset": 3597648
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3605796,
-    "indexByteOffset": 3608736
+    "vertexByteOffset": 3594708,
+    "indexByteOffset": 3597648
    },
    "boundsMM": {
     "min": [
@@ -8594,14 +8594,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3614568,
-    "indexByteOffset": 3617508
+    "vertexByteOffset": 3603480,
+    "indexByteOffset": 3606420
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3614568,
-    "indexByteOffset": 3617508
+    "vertexByteOffset": 3603480,
+    "indexByteOffset": 3606420
    },
    "boundsMM": {
     "min": [
@@ -8635,14 +8635,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3623340,
-    "indexByteOffset": 3626280
+    "vertexByteOffset": 3612252,
+    "indexByteOffset": 3615192
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3623340,
-    "indexByteOffset": 3626280
+    "vertexByteOffset": 3612252,
+    "indexByteOffset": 3615192
    },
    "boundsMM": {
     "min": [
@@ -8676,14 +8676,14 @@
    "compute": {
     "vertexCount": 208,
     "triangleCount": 408,
-    "vertexByteOffset": 3632112,
-    "indexByteOffset": 3634608
+    "vertexByteOffset": 3621024,
+    "indexByteOffset": 3623520
    },
    "display": {
     "vertexCount": 208,
     "triangleCount": 408,
-    "vertexByteOffset": 3632112,
-    "indexByteOffset": 3634608
+    "vertexByteOffset": 3621024,
+    "indexByteOffset": 3623520
    },
    "boundsMM": {
     "min": [
@@ -8717,14 +8717,14 @@
    "compute": {
     "vertexCount": 75,
     "triangleCount": 146,
-    "vertexByteOffset": 3639504,
-    "indexByteOffset": 3640404
+    "vertexByteOffset": 3628416,
+    "indexByteOffset": 3629316
    },
    "display": {
     "vertexCount": 75,
     "triangleCount": 146,
-    "vertexByteOffset": 3639504,
-    "indexByteOffset": 3640404
+    "vertexByteOffset": 3628416,
+    "indexByteOffset": 3629316
    },
    "boundsMM": {
     "min": [
@@ -8758,14 +8758,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3642156,
-    "indexByteOffset": 3645096
+    "vertexByteOffset": 3631068,
+    "indexByteOffset": 3634008
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3642156,
-    "indexByteOffset": 3645096
+    "vertexByteOffset": 3631068,
+    "indexByteOffset": 3634008
    },
    "boundsMM": {
     "min": [
@@ -8799,14 +8799,14 @@
    "compute": {
     "vertexCount": 108,
     "triangleCount": 159,
-    "vertexByteOffset": 3650928,
-    "indexByteOffset": 3652224
+    "vertexByteOffset": 3639840,
+    "indexByteOffset": 3641136
    },
    "display": {
     "vertexCount": 108,
     "triangleCount": 159,
-    "vertexByteOffset": 3650928,
-    "indexByteOffset": 3652224
+    "vertexByteOffset": 3639840,
+    "indexByteOffset": 3641136
    },
    "boundsMM": {
     "min": [
@@ -8840,14 +8840,14 @@
    "compute": {
     "vertexCount": 108,
     "triangleCount": 159,
-    "vertexByteOffset": 3654132,
-    "indexByteOffset": 3655428
+    "vertexByteOffset": 3643044,
+    "indexByteOffset": 3644340
    },
    "display": {
     "vertexCount": 108,
     "triangleCount": 159,
-    "vertexByteOffset": 3654132,
-    "indexByteOffset": 3655428
+    "vertexByteOffset": 3643044,
+    "indexByteOffset": 3644340
    },
    "boundsMM": {
     "min": [
@@ -8881,14 +8881,14 @@
    "compute": {
     "vertexCount": 108,
     "triangleCount": 160,
-    "vertexByteOffset": 3657336,
-    "indexByteOffset": 3658632
+    "vertexByteOffset": 3646248,
+    "indexByteOffset": 3647544
    },
    "display": {
     "vertexCount": 108,
     "triangleCount": 160,
-    "vertexByteOffset": 3657336,
-    "indexByteOffset": 3658632
+    "vertexByteOffset": 3646248,
+    "indexByteOffset": 3647544
    },
    "boundsMM": {
     "min": [
@@ -8922,14 +8922,14 @@
    "compute": {
     "vertexCount": 37,
     "triangleCount": 52,
-    "vertexByteOffset": 3660552,
-    "indexByteOffset": 3660996
+    "vertexByteOffset": 3649464,
+    "indexByteOffset": 3649908
    },
    "display": {
     "vertexCount": 37,
     "triangleCount": 52,
-    "vertexByteOffset": 3660552,
-    "indexByteOffset": 3660996
+    "vertexByteOffset": 3649464,
+    "indexByteOffset": 3649908
    },
    "boundsMM": {
     "min": [
@@ -8963,14 +8963,14 @@
    "compute": {
     "vertexCount": 108,
     "triangleCount": 159,
-    "vertexByteOffset": 3661620,
-    "indexByteOffset": 3662916
+    "vertexByteOffset": 3650532,
+    "indexByteOffset": 3651828
    },
    "display": {
     "vertexCount": 108,
     "triangleCount": 159,
-    "vertexByteOffset": 3661620,
-    "indexByteOffset": 3662916
+    "vertexByteOffset": 3650532,
+    "indexByteOffset": 3651828
    },
    "boundsMM": {
     "min": [
@@ -9004,14 +9004,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3664824,
-    "indexByteOffset": 3667764
+    "vertexByteOffset": 3653736,
+    "indexByteOffset": 3656676
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3664824,
-    "indexByteOffset": 3667764
+    "vertexByteOffset": 3653736,
+    "indexByteOffset": 3656676
    },
    "boundsMM": {
     "min": [
@@ -9045,14 +9045,14 @@
    "compute": {
     "vertexCount": 116,
     "triangleCount": 182,
-    "vertexByteOffset": 3673596,
-    "indexByteOffset": 3674988
+    "vertexByteOffset": 3662508,
+    "indexByteOffset": 3663900
    },
    "display": {
     "vertexCount": 116,
     "triangleCount": 182,
-    "vertexByteOffset": 3673596,
-    "indexByteOffset": 3674988
+    "vertexByteOffset": 3662508,
+    "indexByteOffset": 3663900
    },
    "boundsMM": {
     "min": [
@@ -9086,14 +9086,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3677172,
-    "indexByteOffset": 3680112
+    "vertexByteOffset": 3666084,
+    "indexByteOffset": 3669024
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 486,
-    "vertexByteOffset": 3677172,
-    "indexByteOffset": 3680112
+    "vertexByteOffset": 3666084,
+    "indexByteOffset": 3669024
    },
    "boundsMM": {
     "min": [
@@ -9127,14 +9127,14 @@
    "compute": {
     "vertexCount": 116,
     "triangleCount": 182,
-    "vertexByteOffset": 3685944,
-    "indexByteOffset": 3687336
+    "vertexByteOffset": 3674856,
+    "indexByteOffset": 3676248
    },
    "display": {
     "vertexCount": 116,
     "triangleCount": 182,
-    "vertexByteOffset": 3685944,
-    "indexByteOffset": 3687336
+    "vertexByteOffset": 3674856,
+    "indexByteOffset": 3676248
    },
    "boundsMM": {
     "min": [
@@ -9168,14 +9168,14 @@
    "compute": {
     "vertexCount": 113,
     "triangleCount": 160,
-    "vertexByteOffset": 3689520,
-    "indexByteOffset": 3690876
+    "vertexByteOffset": 3678432,
+    "indexByteOffset": 3679788
    },
    "display": {
     "vertexCount": 113,
     "triangleCount": 160,
-    "vertexByteOffset": 3689520,
-    "indexByteOffset": 3690876
+    "vertexByteOffset": 3678432,
+    "indexByteOffset": 3679788
    },
    "boundsMM": {
     "min": [
@@ -9209,14 +9209,14 @@
    "compute": {
     "vertexCount": 107,
     "triangleCount": 160,
-    "vertexByteOffset": 3692796,
-    "indexByteOffset": 3694080
+    "vertexByteOffset": 3681708,
+    "indexByteOffset": 3682992
    },
    "display": {
     "vertexCount": 107,
     "triangleCount": 160,
-    "vertexByteOffset": 3692796,
-    "indexByteOffset": 3694080
+    "vertexByteOffset": 3681708,
+    "indexByteOffset": 3682992
    },
    "boundsMM": {
     "min": [
@@ -9250,14 +9250,14 @@
    "compute": {
     "vertexCount": 109,
     "triangleCount": 160,
-    "vertexByteOffset": 3696000,
-    "indexByteOffset": 3697308
+    "vertexByteOffset": 3684912,
+    "indexByteOffset": 3686220
    },
    "display": {
     "vertexCount": 109,
     "triangleCount": 160,
-    "vertexByteOffset": 3696000,
-    "indexByteOffset": 3697308
+    "vertexByteOffset": 3684912,
+    "indexByteOffset": 3686220
    },
    "boundsMM": {
     "min": [
@@ -9291,14 +9291,14 @@
    "compute": {
     "vertexCount": 109,
     "triangleCount": 160,
-    "vertexByteOffset": 3699228,
-    "indexByteOffset": 3700536
+    "vertexByteOffset": 3688140,
+    "indexByteOffset": 3689448
    },
    "display": {
     "vertexCount": 109,
     "triangleCount": 160,
-    "vertexByteOffset": 3699228,
-    "indexByteOffset": 3700536
+    "vertexByteOffset": 3688140,
+    "indexByteOffset": 3689448
    },
    "boundsMM": {
     "min": [
@@ -9332,14 +9332,14 @@
    "compute": {
     "vertexCount": 109,
     "triangleCount": 160,
-    "vertexByteOffset": 3702456,
-    "indexByteOffset": 3703764
+    "vertexByteOffset": 3691368,
+    "indexByteOffset": 3692676
    },
    "display": {
     "vertexCount": 109,
     "triangleCount": 160,
-    "vertexByteOffset": 3702456,
-    "indexByteOffset": 3703764
+    "vertexByteOffset": 3691368,
+    "indexByteOffset": 3692676
    },
    "boundsMM": {
     "min": [
@@ -9373,14 +9373,14 @@
    "compute": {
     "vertexCount": 103,
     "triangleCount": 160,
-    "vertexByteOffset": 3705684,
-    "indexByteOffset": 3706920
+    "vertexByteOffset": 3694596,
+    "indexByteOffset": 3695832
    },
    "display": {
     "vertexCount": 103,
     "triangleCount": 160,
-    "vertexByteOffset": 3705684,
-    "indexByteOffset": 3706920
+    "vertexByteOffset": 3694596,
+    "indexByteOffset": 3695832
    },
    "boundsMM": {
     "min": [
@@ -9414,14 +9414,14 @@
    "compute": {
     "vertexCount": 102,
     "triangleCount": 159,
-    "vertexByteOffset": 3708840,
-    "indexByteOffset": 3710064
+    "vertexByteOffset": 3697752,
+    "indexByteOffset": 3698976
    },
    "display": {
     "vertexCount": 102,
     "triangleCount": 159,
-    "vertexByteOffset": 3708840,
-    "indexByteOffset": 3710064
+    "vertexByteOffset": 3697752,
+    "indexByteOffset": 3698976
    },
    "boundsMM": {
     "min": [
@@ -9455,14 +9455,14 @@
    "compute": {
     "vertexCount": 105,
     "triangleCount": 160,
-    "vertexByteOffset": 3711972,
-    "indexByteOffset": 3713232
+    "vertexByteOffset": 3700884,
+    "indexByteOffset": 3702144
    },
    "display": {
     "vertexCount": 105,
     "triangleCount": 160,
-    "vertexByteOffset": 3711972,
-    "indexByteOffset": 3713232
+    "vertexByteOffset": 3700884,
+    "indexByteOffset": 3702144
    },
    "boundsMM": {
     "min": [
@@ -9496,14 +9496,14 @@
    "compute": {
     "vertexCount": 101,
     "triangleCount": 160,
-    "vertexByteOffset": 3715152,
-    "indexByteOffset": 3716364
+    "vertexByteOffset": 3704064,
+    "indexByteOffset": 3705276
    },
    "display": {
     "vertexCount": 101,
     "triangleCount": 160,
-    "vertexByteOffset": 3715152,
-    "indexByteOffset": 3716364
+    "vertexByteOffset": 3704064,
+    "indexByteOffset": 3705276
    },
    "boundsMM": {
     "min": [
@@ -9537,14 +9537,14 @@
    "compute": {
     "vertexCount": 91,
     "triangleCount": 178,
-    "vertexByteOffset": 3718284,
-    "indexByteOffset": 3719376
+    "vertexByteOffset": 3707196,
+    "indexByteOffset": 3708288
    },
    "display": {
     "vertexCount": 91,
     "triangleCount": 178,
-    "vertexByteOffset": 3718284,
-    "indexByteOffset": 3719376
+    "vertexByteOffset": 3707196,
+    "indexByteOffset": 3708288
    },
    "boundsMM": {
     "min": [
@@ -9578,14 +9578,14 @@
    "compute": {
     "vertexCount": 82,
     "triangleCount": 160,
-    "vertexByteOffset": 3721512,
-    "indexByteOffset": 3722496
+    "vertexByteOffset": 3710424,
+    "indexByteOffset": 3711408
    },
    "display": {
     "vertexCount": 82,
     "triangleCount": 160,
-    "vertexByteOffset": 3721512,
-    "indexByteOffset": 3722496
+    "vertexByteOffset": 3710424,
+    "indexByteOffset": 3711408
    },
    "boundsMM": {
     "min": [
@@ -9619,14 +9619,14 @@
    "compute": {
     "vertexCount": 99,
     "triangleCount": 194,
-    "vertexByteOffset": 3724416,
-    "indexByteOffset": 3725604
+    "vertexByteOffset": 3713328,
+    "indexByteOffset": 3714516
    },
    "display": {
     "vertexCount": 99,
     "triangleCount": 194,
-    "vertexByteOffset": 3724416,
-    "indexByteOffset": 3725604
+    "vertexByteOffset": 3713328,
+    "indexByteOffset": 3714516
    },
    "boundsMM": {
     "min": [
@@ -9660,14 +9660,14 @@
    "compute": {
     "vertexCount": 343,
     "triangleCount": 682,
-    "vertexByteOffset": 3727932,
-    "indexByteOffset": 3732048
+    "vertexByteOffset": 3716844,
+    "indexByteOffset": 3720960
    },
    "display": {
     "vertexCount": 343,
     "triangleCount": 682,
-    "vertexByteOffset": 3727932,
-    "indexByteOffset": 3732048
+    "vertexByteOffset": 3716844,
+    "indexByteOffset": 3720960
    },
    "boundsMM": {
     "min": [
@@ -9701,14 +9701,14 @@
    "compute": {
     "vertexCount": 82,
     "triangleCount": 160,
-    "vertexByteOffset": 3740232,
-    "indexByteOffset": 3741216
+    "vertexByteOffset": 3729144,
+    "indexByteOffset": 3730128
    },
    "display": {
     "vertexCount": 82,
     "triangleCount": 160,
-    "vertexByteOffset": 3740232,
-    "indexByteOffset": 3741216
+    "vertexByteOffset": 3729144,
+    "indexByteOffset": 3730128
    },
    "boundsMM": {
     "min": [
@@ -9742,14 +9742,14 @@
    "compute": {
     "vertexCount": 78,
     "triangleCount": 152,
-    "vertexByteOffset": 3743136,
-    "indexByteOffset": 3744072
+    "vertexByteOffset": 3732048,
+    "indexByteOffset": 3732984
    },
    "display": {
     "vertexCount": 78,
     "triangleCount": 152,
-    "vertexByteOffset": 3743136,
-    "indexByteOffset": 3744072
+    "vertexByteOffset": 3732048,
+    "indexByteOffset": 3732984
    },
    "boundsMM": {
     "min": [
@@ -9783,14 +9783,14 @@
    "compute": {
     "vertexCount": 287,
     "triangleCount": 570,
-    "vertexByteOffset": 3745896,
-    "indexByteOffset": 3749340
+    "vertexByteOffset": 3734808,
+    "indexByteOffset": 3738252
    },
    "display": {
     "vertexCount": 287,
     "triangleCount": 570,
-    "vertexByteOffset": 3745896,
-    "indexByteOffset": 3749340
+    "vertexByteOffset": 3734808,
+    "indexByteOffset": 3738252
    },
    "boundsMM": {
     "min": [
@@ -9824,14 +9824,14 @@
    "compute": {
     "vertexCount": 255,
     "triangleCount": 506,
-    "vertexByteOffset": 3756180,
-    "indexByteOffset": 3759240
+    "vertexByteOffset": 3745092,
+    "indexByteOffset": 3748152
    },
    "display": {
     "vertexCount": 255,
     "triangleCount": 506,
-    "vertexByteOffset": 3756180,
-    "indexByteOffset": 3759240
+    "vertexByteOffset": 3745092,
+    "indexByteOffset": 3748152
    },
    "boundsMM": {
     "min": [
@@ -9865,14 +9865,14 @@
    "compute": {
     "vertexCount": 107,
     "triangleCount": 210,
-    "vertexByteOffset": 3765312,
-    "indexByteOffset": 3766596
+    "vertexByteOffset": 3754224,
+    "indexByteOffset": 3755508
    },
    "display": {
     "vertexCount": 107,
     "triangleCount": 210,
-    "vertexByteOffset": 3765312,
-    "indexByteOffset": 3766596
+    "vertexByteOffset": 3754224,
+    "indexByteOffset": 3755508
    },
    "boundsMM": {
     "min": [
@@ -9906,14 +9906,14 @@
    "compute": {
     "vertexCount": 74,
     "triangleCount": 140,
-    "vertexByteOffset": 3769116,
-    "indexByteOffset": 3770004
+    "vertexByteOffset": 3758028,
+    "indexByteOffset": 3758916
    },
    "display": {
     "vertexCount": 74,
     "triangleCount": 140,
-    "vertexByteOffset": 3769116,
-    "indexByteOffset": 3770004
+    "vertexByteOffset": 3758028,
+    "indexByteOffset": 3758916
    },
    "boundsMM": {
     "min": [
@@ -9947,14 +9947,14 @@
    "compute": {
     "vertexCount": 240,
     "triangleCount": 452,
-    "vertexByteOffset": 3771684,
-    "indexByteOffset": 3774564
+    "vertexByteOffset": 3760596,
+    "indexByteOffset": 3763476
    },
    "display": {
     "vertexCount": 240,
     "triangleCount": 452,
-    "vertexByteOffset": 3771684,
-    "indexByteOffset": 3774564
+    "vertexByteOffset": 3760596,
+    "indexByteOffset": 3763476
    },
    "boundsMM": {
     "min": [
@@ -9988,14 +9988,14 @@
    "compute": {
     "vertexCount": 275,
     "triangleCount": 518,
-    "vertexByteOffset": 3779988,
-    "indexByteOffset": 3783288
+    "vertexByteOffset": 3768900,
+    "indexByteOffset": 3772200
    },
    "display": {
     "vertexCount": 275,
     "triangleCount": 518,
-    "vertexByteOffset": 3779988,
-    "indexByteOffset": 3783288
+    "vertexByteOffset": 3768900,
+    "indexByteOffset": 3772200
    },
    "boundsMM": {
     "min": [
@@ -10029,14 +10029,14 @@
    "compute": {
     "vertexCount": 137,
     "triangleCount": 258,
-    "vertexByteOffset": 3789504,
-    "indexByteOffset": 3791148
+    "vertexByteOffset": 3778416,
+    "indexByteOffset": 3780060
    },
    "display": {
     "vertexCount": 137,
     "triangleCount": 258,
-    "vertexByteOffset": 3789504,
-    "indexByteOffset": 3791148
+    "vertexByteOffset": 3778416,
+    "indexByteOffset": 3780060
    },
    "boundsMM": {
     "min": [
@@ -10070,14 +10070,14 @@
    "compute": {
     "vertexCount": 137,
     "triangleCount": 258,
-    "vertexByteOffset": 3794244,
-    "indexByteOffset": 3795888
+    "vertexByteOffset": 3783156,
+    "indexByteOffset": 3784800
    },
    "display": {
     "vertexCount": 137,
     "triangleCount": 258,
-    "vertexByteOffset": 3794244,
-    "indexByteOffset": 3795888
+    "vertexByteOffset": 3783156,
+    "indexByteOffset": 3784800
    },
    "boundsMM": {
     "min": [
@@ -10111,14 +10111,14 @@
    "compute": {
     "vertexCount": 137,
     "triangleCount": 258,
-    "vertexByteOffset": 3798984,
-    "indexByteOffset": 3800628
+    "vertexByteOffset": 3787896,
+    "indexByteOffset": 3789540
    },
    "display": {
     "vertexCount": 137,
     "triangleCount": 258,
-    "vertexByteOffset": 3798984,
-    "indexByteOffset": 3800628
+    "vertexByteOffset": 3787896,
+    "indexByteOffset": 3789540
    },
    "boundsMM": {
     "min": [
@@ -10152,14 +10152,14 @@
    "compute": {
     "vertexCount": 172,
     "triangleCount": 324,
-    "vertexByteOffset": 3803724,
-    "indexByteOffset": 3805788
+    "vertexByteOffset": 3792636,
+    "indexByteOffset": 3794700
    },
    "display": {
     "vertexCount": 172,
     "triangleCount": 324,
-    "vertexByteOffset": 3803724,
-    "indexByteOffset": 3805788
+    "vertexByteOffset": 3792636,
+    "indexByteOffset": 3794700
    },
    "boundsMM": {
     "min": [
@@ -10193,14 +10193,14 @@
    "compute": {
     "vertexCount": 206,
     "triangleCount": 388,
-    "vertexByteOffset": 3809676,
-    "indexByteOffset": 3812148
+    "vertexByteOffset": 3798588,
+    "indexByteOffset": 3801060
    },
    "display": {
     "vertexCount": 206,
     "triangleCount": 388,
-    "vertexByteOffset": 3809676,
-    "indexByteOffset": 3812148
+    "vertexByteOffset": 3798588,
+    "indexByteOffset": 3801060
    },
    "boundsMM": {
     "min": [
@@ -10234,14 +10234,14 @@
    "compute": {
     "vertexCount": 103,
     "triangleCount": 194,
-    "vertexByteOffset": 3816804,
-    "indexByteOffset": 3818040
+    "vertexByteOffset": 3805716,
+    "indexByteOffset": 3806952
    },
    "display": {
     "vertexCount": 103,
     "triangleCount": 194,
-    "vertexByteOffset": 3816804,
-    "indexByteOffset": 3818040
+    "vertexByteOffset": 3805716,
+    "indexByteOffset": 3806952
    },
    "boundsMM": {
     "min": [
@@ -10275,14 +10275,14 @@
    "compute": {
     "vertexCount": 137,
     "triangleCount": 258,
-    "vertexByteOffset": 3820368,
-    "indexByteOffset": 3822012
+    "vertexByteOffset": 3809280,
+    "indexByteOffset": 3810924
    },
    "display": {
     "vertexCount": 137,
     "triangleCount": 258,
-    "vertexByteOffset": 3820368,
-    "indexByteOffset": 3822012
+    "vertexByteOffset": 3809280,
+    "indexByteOffset": 3810924
    },
    "boundsMM": {
     "min": [
@@ -10316,14 +10316,14 @@
    "compute": {
     "vertexCount": 103,
     "triangleCount": 194,
-    "vertexByteOffset": 3825108,
-    "indexByteOffset": 3826344
+    "vertexByteOffset": 3814020,
+    "indexByteOffset": 3815256
    },
    "display": {
     "vertexCount": 103,
     "triangleCount": 194,
-    "vertexByteOffset": 3825108,
-    "indexByteOffset": 3826344
+    "vertexByteOffset": 3814020,
+    "indexByteOffset": 3815256
    },
    "boundsMM": {
     "min": [
@@ -10357,14 +10357,14 @@
    "compute": {
     "vertexCount": 74,
     "triangleCount": 140,
-    "vertexByteOffset": 3828672,
-    "indexByteOffset": 3829560
+    "vertexByteOffset": 3817584,
+    "indexByteOffset": 3818472
    },
    "display": {
     "vertexCount": 74,
     "triangleCount": 140,
-    "vertexByteOffset": 3828672,
-    "indexByteOffset": 3829560
+    "vertexByteOffset": 3817584,
+    "indexByteOffset": 3818472
    },
    "boundsMM": {
     "min": [
@@ -10398,14 +10398,14 @@
    "compute": {
     "vertexCount": 74,
     "triangleCount": 140,
-    "vertexByteOffset": 3831240,
-    "indexByteOffset": 3832128
+    "vertexByteOffset": 3820152,
+    "indexByteOffset": 3821040
    },
    "display": {
     "vertexCount": 74,
     "triangleCount": 140,
-    "vertexByteOffset": 3831240,
-    "indexByteOffset": 3832128
+    "vertexByteOffset": 3820152,
+    "indexByteOffset": 3821040
    },
    "boundsMM": {
     "min": [
@@ -10417,129 +10417,6 @@
      77.45,
      40.07,
      499.48
-    ]
-   }
-  },
-  {
-   "structureID": "a361:Testis.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "Testis.l"
-   ],
-   "nameEN": "Testis.l",
-   "nameJA": "左精巣",
-   "nameJAStatus": "source_kanji",
-   "tissueKind": "organ",
-   "tissueJA": "臓器",
-   "geometryKind": "solid",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Male internal genitalia",
-   "compute": {
-    "vertexCount": 263,
-    "triangleCount": 522,
-    "vertexByteOffset": 3833808,
-    "indexByteOffset": 3836964
-   },
-   "display": {
-    "vertexCount": 263,
-    "triangleCount": 522,
-    "vertexByteOffset": 3833808,
-    "indexByteOffset": 3836964
-   },
-   "boundsMM": {
-    "min": [
-     10.13,
-     -67.59,
-     726.61
-    ],
-    "max": [
-     31.26,
-     -44.79,
-     756.1
-    ]
-   }
-  },
-  {
-   "structureID": "a361:Epididymis.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "Epididymis.l"
-   ],
-   "nameEN": "Epididymis.l",
-   "nameJA": "左精巣上体",
-   "nameJAStatus": "source_kanji",
-   "tissueKind": "organ",
-   "tissueJA": "臓器",
-   "geometryKind": "solid",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Male internal genitalia",
-   "compute": {
-    "vertexCount": 85,
-    "triangleCount": 166,
-    "vertexByteOffset": 3843228,
-    "indexByteOffset": 3844248
-   },
-   "display": {
-    "vertexCount": 85,
-    "triangleCount": 166,
-    "vertexByteOffset": 3843228,
-    "indexByteOffset": 3844248
-   },
-   "boundsMM": {
-    "min": [
-     16.92,
-     -63.26,
-     737.66
-    ],
-    "max": [
-     25.85,
-     -44.17,
-     762.27
-    ]
-   }
-  },
-  {
-   "structureID": "a361:Ductus deferens.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "Ductus deferens.l"
-   ],
-   "nameEN": "Ductus deferens.l",
-   "nameJA": "左精管",
-   "nameJAStatus": "ai_translated_pending_review",
-   "tissueKind": "organ",
-   "tissueJA": "臓器",
-   "geometryKind": "solid",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Male internal genitalia",
-   "compute": {
-    "vertexCount": 956,
-    "triangleCount": 1888,
-    "vertexByteOffset": 3846240,
-    "indexByteOffset": 3857712
-   },
-   "display": {
-    "vertexCount": 956,
-    "triangleCount": 1888,
-    "vertexByteOffset": 3846240,
-    "indexByteOffset": 3857712
-   },
-   "boundsMM": {
-    "min": [
-     17.36,
-     -57.23,
-     732.98
-    ],
-    "max": [
-     56.15,
-     33.81,
-     892.05
     ]
    }
   },
@@ -10562,14 +10439,14 @@
    "compute": {
     "vertexCount": 71,
     "triangleCount": 138,
-    "vertexByteOffset": 3880368,
-    "indexByteOffset": 3881220
+    "vertexByteOffset": 3822720,
+    "indexByteOffset": 3823572
    },
    "display": {
     "vertexCount": 71,
     "triangleCount": 138,
-    "vertexByteOffset": 3880368,
-    "indexByteOffset": 3881220
+    "vertexByteOffset": 3822720,
+    "indexByteOffset": 3823572
    },
    "boundsMM": {
     "min": [
@@ -10603,14 +10480,14 @@
    "compute": {
     "vertexCount": 178,
     "triangleCount": 332,
-    "vertexByteOffset": 3882876,
-    "indexByteOffset": 3885012
+    "vertexByteOffset": 3825228,
+    "indexByteOffset": 3827364
    },
    "display": {
     "vertexCount": 178,
     "triangleCount": 332,
-    "vertexByteOffset": 3882876,
-    "indexByteOffset": 3885012
+    "vertexByteOffset": 3825228,
+    "indexByteOffset": 3827364
    },
    "boundsMM": {
     "min": [
@@ -10644,14 +10521,14 @@
    "compute": {
     "vertexCount": 488,
     "triangleCount": 828,
-    "vertexByteOffset": 3888996,
-    "indexByteOffset": 3894852
+    "vertexByteOffset": 3831348,
+    "indexByteOffset": 3837204
    },
    "display": {
     "vertexCount": 488,
     "triangleCount": 828,
-    "vertexByteOffset": 3888996,
-    "indexByteOffset": 3894852
+    "vertexByteOffset": 3831348,
+    "indexByteOffset": 3837204
    },
    "boundsMM": {
     "min": [
@@ -10685,14 +10562,14 @@
    "compute": {
     "vertexCount": 101,
     "triangleCount": 160,
-    "vertexByteOffset": 3904788,
-    "indexByteOffset": 3906000
+    "vertexByteOffset": 3847140,
+    "indexByteOffset": 3848352
    },
    "display": {
     "vertexCount": 101,
     "triangleCount": 160,
-    "vertexByteOffset": 3904788,
-    "indexByteOffset": 3906000
+    "vertexByteOffset": 3847140,
+    "indexByteOffset": 3848352
    },
    "boundsMM": {
     "min": [
@@ -10704,88 +10581,6 @@
      34.99,
      18.09,
      942.71
-    ]
-   }
-  },
-  {
-   "structureID": "a361:Deep artery of penis.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "Deep artery of penis.l"
-   ],
-   "nameEN": "Deep artery of penis.l",
-   "nameJA": "左陰茎深動脈",
-   "nameJAStatus": "ai_translated_pending_review",
-   "tissueKind": "artery",
-   "tissueJA": "動脈",
-   "geometryKind": "tubeSurface",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Internal pudendal artery.l",
-   "compute": {
-    "vertexCount": 85,
-    "triangleCount": 160,
-    "vertexByteOffset": 3907920,
-    "indexByteOffset": 3908940
-   },
-   "display": {
-    "vertexCount": 85,
-    "triangleCount": 160,
-    "vertexByteOffset": 3907920,
-    "indexByteOffset": 3908940
-   },
-   "boundsMM": {
-    "min": [
-     2.9,
-     -93.36,
-     773.37
-    ],
-    "max": [
-     7.82,
-     -38.96,
-     827.12
-    ]
-   }
-  },
-  {
-   "structureID": "a361:Dorsal artery of penis.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "Dorsal artery of penis.l"
-   ],
-   "nameEN": "Dorsal artery of penis.l",
-   "nameJA": "左陰核背動脈（♀）",
-   "nameJAStatus": "source_kanji",
-   "tissueKind": "artery",
-   "tissueJA": "動脈",
-   "geometryKind": "tubeSurface",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Internal pudendal artery.l",
-   "compute": {
-    "vertexCount": 327,
-    "triangleCount": 551,
-    "vertexByteOffset": 3910860,
-    "indexByteOffset": 3914784
-   },
-   "display": {
-    "vertexCount": 327,
-    "triangleCount": 551,
-    "vertexByteOffset": 3910860,
-    "indexByteOffset": 3914784
-   },
-   "boundsMM": {
-    "min": [
-     3.03,
-     -97.75,
-     778.45
-    ],
-    "max": [
-     37.28,
-     35.59,
-     828.63
     ]
    }
   },
@@ -10808,14 +10603,14 @@
    "compute": {
     "vertexCount": 101,
     "triangleCount": 178,
-    "vertexByteOffset": 3921396,
-    "indexByteOffset": 3922608
+    "vertexByteOffset": 3850272,
+    "indexByteOffset": 3851484
    },
    "display": {
     "vertexCount": 101,
     "triangleCount": 178,
-    "vertexByteOffset": 3921396,
-    "indexByteOffset": 3922608
+    "vertexByteOffset": 3850272,
+    "indexByteOffset": 3851484
    },
    "boundsMM": {
     "min": [
@@ -10849,14 +10644,14 @@
    "compute": {
     "vertexCount": 91,
     "triangleCount": 160,
-    "vertexByteOffset": 3924744,
-    "indexByteOffset": 3925836
+    "vertexByteOffset": 3853620,
+    "indexByteOffset": 3854712
    },
    "display": {
     "vertexCount": 91,
     "triangleCount": 160,
-    "vertexByteOffset": 3924744,
-    "indexByteOffset": 3925836
+    "vertexByteOffset": 3853620,
+    "indexByteOffset": 3854712
    },
    "boundsMM": {
     "min": [
@@ -10890,14 +10685,14 @@
    "compute": {
     "vertexCount": 92,
     "triangleCount": 160,
-    "vertexByteOffset": 3927756,
-    "indexByteOffset": 3928860
+    "vertexByteOffset": 3856632,
+    "indexByteOffset": 3857736
    },
    "display": {
     "vertexCount": 92,
     "triangleCount": 160,
-    "vertexByteOffset": 3927756,
-    "indexByteOffset": 3928860
+    "vertexByteOffset": 3856632,
+    "indexByteOffset": 3857736
    },
    "boundsMM": {
     "min": [
@@ -10931,14 +10726,14 @@
    "compute": {
     "vertexCount": 91,
     "triangleCount": 159,
-    "vertexByteOffset": 3930780,
-    "indexByteOffset": 3931872
+    "vertexByteOffset": 3859656,
+    "indexByteOffset": 3860748
    },
    "display": {
     "vertexCount": 91,
     "triangleCount": 159,
-    "vertexByteOffset": 3930780,
-    "indexByteOffset": 3931872
+    "vertexByteOffset": 3859656,
+    "indexByteOffset": 3860748
    },
    "boundsMM": {
     "min": [
@@ -10972,14 +10767,14 @@
    "compute": {
     "vertexCount": 84,
     "triangleCount": 160,
-    "vertexByteOffset": 3933780,
-    "indexByteOffset": 3934788
+    "vertexByteOffset": 3862656,
+    "indexByteOffset": 3863664
    },
    "display": {
     "vertexCount": 84,
     "triangleCount": 160,
-    "vertexByteOffset": 3933780,
-    "indexByteOffset": 3934788
+    "vertexByteOffset": 3862656,
+    "indexByteOffset": 3863664
    },
    "boundsMM": {
     "min": [
@@ -11013,14 +10808,14 @@
    "compute": {
     "vertexCount": 89,
     "triangleCount": 160,
-    "vertexByteOffset": 3936708,
-    "indexByteOffset": 3937776
+    "vertexByteOffset": 3865584,
+    "indexByteOffset": 3866652
    },
    "display": {
     "vertexCount": 89,
     "triangleCount": 160,
-    "vertexByteOffset": 3936708,
-    "indexByteOffset": 3937776
+    "vertexByteOffset": 3865584,
+    "indexByteOffset": 3866652
    },
    "boundsMM": {
     "min": [
@@ -11054,14 +10849,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 160,
-    "vertexByteOffset": 3939696,
-    "indexByteOffset": 3940716
+    "vertexByteOffset": 3868572,
+    "indexByteOffset": 3869592
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 160,
-    "vertexByteOffset": 3939696,
-    "indexByteOffset": 3940716
+    "vertexByteOffset": 3868572,
+    "indexByteOffset": 3869592
    },
    "boundsMM": {
     "min": [
@@ -11095,14 +10890,14 @@
    "compute": {
     "vertexCount": 84,
     "triangleCount": 159,
-    "vertexByteOffset": 3942636,
-    "indexByteOffset": 3943644
+    "vertexByteOffset": 3871512,
+    "indexByteOffset": 3872520
    },
    "display": {
     "vertexCount": 84,
     "triangleCount": 159,
-    "vertexByteOffset": 3942636,
-    "indexByteOffset": 3943644
+    "vertexByteOffset": 3871512,
+    "indexByteOffset": 3872520
    },
    "boundsMM": {
     "min": [
@@ -11136,14 +10931,14 @@
    "compute": {
     "vertexCount": 490,
     "triangleCount": 912,
-    "vertexByteOffset": 3945552,
-    "indexByteOffset": 3951432
+    "vertexByteOffset": 3874428,
+    "indexByteOffset": 3880308
    },
    "display": {
     "vertexCount": 490,
     "triangleCount": 912,
-    "vertexByteOffset": 3945552,
-    "indexByteOffset": 3951432
+    "vertexByteOffset": 3874428,
+    "indexByteOffset": 3880308
    },
    "boundsMM": {
     "min": [
@@ -11177,14 +10972,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 3962376,
-    "indexByteOffset": 3963396
+    "vertexByteOffset": 3891252,
+    "indexByteOffset": 3892272
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 3962376,
-    "indexByteOffset": 3963396
+    "vertexByteOffset": 3891252,
+    "indexByteOffset": 3892272
    },
    "boundsMM": {
     "min": [
@@ -11218,14 +11013,14 @@
    "compute": {
     "vertexCount": 87,
     "triangleCount": 160,
-    "vertexByteOffset": 3965304,
-    "indexByteOffset": 3966348
+    "vertexByteOffset": 3894180,
+    "indexByteOffset": 3895224
    },
    "display": {
     "vertexCount": 87,
     "triangleCount": 160,
-    "vertexByteOffset": 3965304,
-    "indexByteOffset": 3966348
+    "vertexByteOffset": 3894180,
+    "indexByteOffset": 3895224
    },
    "boundsMM": {
     "min": [
@@ -11259,14 +11054,14 @@
    "compute": {
     "vertexCount": 87,
     "triangleCount": 159,
-    "vertexByteOffset": 3968268,
-    "indexByteOffset": 3969312
+    "vertexByteOffset": 3897144,
+    "indexByteOffset": 3898188
    },
    "display": {
     "vertexCount": 87,
     "triangleCount": 159,
-    "vertexByteOffset": 3968268,
-    "indexByteOffset": 3969312
+    "vertexByteOffset": 3897144,
+    "indexByteOffset": 3898188
    },
    "boundsMM": {
     "min": [
@@ -11300,14 +11095,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 159,
-    "vertexByteOffset": 3971220,
-    "indexByteOffset": 3972252
+    "vertexByteOffset": 3900096,
+    "indexByteOffset": 3901128
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 159,
-    "vertexByteOffset": 3971220,
-    "indexByteOffset": 3972252
+    "vertexByteOffset": 3900096,
+    "indexByteOffset": 3901128
    },
    "boundsMM": {
     "min": [
@@ -11341,14 +11136,14 @@
    "compute": {
     "vertexCount": 107,
     "triangleCount": 206,
-    "vertexByteOffset": 3974160,
-    "indexByteOffset": 3975444
+    "vertexByteOffset": 3903036,
+    "indexByteOffset": 3904320
    },
    "display": {
     "vertexCount": 107,
     "triangleCount": 206,
-    "vertexByteOffset": 3974160,
-    "indexByteOffset": 3975444
+    "vertexByteOffset": 3903036,
+    "indexByteOffset": 3904320
    },
    "boundsMM": {
     "min": [
@@ -11382,14 +11177,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 160,
-    "vertexByteOffset": 3977916,
-    "indexByteOffset": 3978948
+    "vertexByteOffset": 3906792,
+    "indexByteOffset": 3907824
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 160,
-    "vertexByteOffset": 3977916,
-    "indexByteOffset": 3978948
+    "vertexByteOffset": 3906792,
+    "indexByteOffset": 3907824
    },
    "boundsMM": {
     "min": [
@@ -11423,14 +11218,14 @@
    "compute": {
     "vertexCount": 169,
     "triangleCount": 303,
-    "vertexByteOffset": 3980868,
-    "indexByteOffset": 3982896
+    "vertexByteOffset": 3909744,
+    "indexByteOffset": 3911772
    },
    "display": {
     "vertexCount": 169,
     "triangleCount": 303,
-    "vertexByteOffset": 3980868,
-    "indexByteOffset": 3982896
+    "vertexByteOffset": 3909744,
+    "indexByteOffset": 3911772
    },
    "boundsMM": {
     "min": [
@@ -11464,14 +11259,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 159,
-    "vertexByteOffset": 3986532,
-    "indexByteOffset": 3987564
+    "vertexByteOffset": 3915408,
+    "indexByteOffset": 3916440
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 159,
-    "vertexByteOffset": 3986532,
-    "indexByteOffset": 3987564
+    "vertexByteOffset": 3915408,
+    "indexByteOffset": 3916440
    },
    "boundsMM": {
     "min": [
@@ -11505,14 +11300,14 @@
    "compute": {
     "vertexCount": 87,
     "triangleCount": 160,
-    "vertexByteOffset": 3989472,
-    "indexByteOffset": 3990516
+    "vertexByteOffset": 3918348,
+    "indexByteOffset": 3919392
    },
    "display": {
     "vertexCount": 87,
     "triangleCount": 160,
-    "vertexByteOffset": 3989472,
-    "indexByteOffset": 3990516
+    "vertexByteOffset": 3918348,
+    "indexByteOffset": 3919392
    },
    "boundsMM": {
     "min": [
@@ -11546,14 +11341,14 @@
    "compute": {
     "vertexCount": 97,
     "triangleCount": 159,
-    "vertexByteOffset": 3992436,
-    "indexByteOffset": 3993600
+    "vertexByteOffset": 3921312,
+    "indexByteOffset": 3922476
    },
    "display": {
     "vertexCount": 97,
     "triangleCount": 159,
-    "vertexByteOffset": 3992436,
-    "indexByteOffset": 3993600
+    "vertexByteOffset": 3921312,
+    "indexByteOffset": 3922476
    },
    "boundsMM": {
     "min": [
@@ -11587,14 +11382,14 @@
    "compute": {
     "vertexCount": 451,
     "triangleCount": 828,
-    "vertexByteOffset": 3995508,
-    "indexByteOffset": 4000920
+    "vertexByteOffset": 3924384,
+    "indexByteOffset": 3929796
    },
    "display": {
     "vertexCount": 451,
     "triangleCount": 828,
-    "vertexByteOffset": 3995508,
-    "indexByteOffset": 4000920
+    "vertexByteOffset": 3924384,
+    "indexByteOffset": 3929796
    },
    "boundsMM": {
     "min": [
@@ -11628,14 +11423,14 @@
    "compute": {
     "vertexCount": 154,
     "triangleCount": 276,
-    "vertexByteOffset": 4010856,
-    "indexByteOffset": 4012704
+    "vertexByteOffset": 3939732,
+    "indexByteOffset": 3941580
    },
    "display": {
     "vertexCount": 154,
     "triangleCount": 276,
-    "vertexByteOffset": 4010856,
-    "indexByteOffset": 4012704
+    "vertexByteOffset": 3939732,
+    "indexByteOffset": 3941580
    },
    "boundsMM": {
     "min": [
@@ -11669,14 +11464,14 @@
    "compute": {
     "vertexCount": 117,
     "triangleCount": 160,
-    "vertexByteOffset": 4016016,
-    "indexByteOffset": 4017420
+    "vertexByteOffset": 3944892,
+    "indexByteOffset": 3946296
    },
    "display": {
     "vertexCount": 117,
     "triangleCount": 160,
-    "vertexByteOffset": 4016016,
-    "indexByteOffset": 4017420
+    "vertexByteOffset": 3944892,
+    "indexByteOffset": 3946296
    },
    "boundsMM": {
     "min": [
@@ -11710,14 +11505,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 160,
-    "vertexByteOffset": 4019340,
-    "indexByteOffset": 4020372
+    "vertexByteOffset": 3948216,
+    "indexByteOffset": 3949248
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 160,
-    "vertexByteOffset": 4019340,
-    "indexByteOffset": 4020372
+    "vertexByteOffset": 3948216,
+    "indexByteOffset": 3949248
    },
    "boundsMM": {
     "min": [
@@ -11751,14 +11546,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 159,
-    "vertexByteOffset": 4022292,
-    "indexByteOffset": 4023324
+    "vertexByteOffset": 3951168,
+    "indexByteOffset": 3952200
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 159,
-    "vertexByteOffset": 4022292,
-    "indexByteOffset": 4023324
+    "vertexByteOffset": 3951168,
+    "indexByteOffset": 3952200
    },
    "boundsMM": {
     "min": [
@@ -11792,14 +11587,14 @@
    "compute": {
     "vertexCount": 100,
     "triangleCount": 193,
-    "vertexByteOffset": 4025232,
-    "indexByteOffset": 4026432
+    "vertexByteOffset": 3954108,
+    "indexByteOffset": 3955308
    },
    "display": {
     "vertexCount": 100,
     "triangleCount": 193,
-    "vertexByteOffset": 4025232,
-    "indexByteOffset": 4026432
+    "vertexByteOffset": 3954108,
+    "indexByteOffset": 3955308
    },
    "boundsMM": {
     "min": [
@@ -11833,14 +11628,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 159,
-    "vertexByteOffset": 4028748,
-    "indexByteOffset": 4029780
+    "vertexByteOffset": 3957624,
+    "indexByteOffset": 3958656
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 159,
-    "vertexByteOffset": 4028748,
-    "indexByteOffset": 4029780
+    "vertexByteOffset": 3957624,
+    "indexByteOffset": 3958656
    },
    "boundsMM": {
     "min": [
@@ -11874,14 +11669,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4031688,
-    "indexByteOffset": 4032708
+    "vertexByteOffset": 3960564,
+    "indexByteOffset": 3961584
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4031688,
-    "indexByteOffset": 4032708
+    "vertexByteOffset": 3960564,
+    "indexByteOffset": 3961584
    },
    "boundsMM": {
     "min": [
@@ -11915,14 +11710,14 @@
    "compute": {
     "vertexCount": 128,
     "triangleCount": 234,
-    "vertexByteOffset": 4034616,
-    "indexByteOffset": 4036152
+    "vertexByteOffset": 3963492,
+    "indexByteOffset": 3965028
    },
    "display": {
     "vertexCount": 128,
     "triangleCount": 234,
-    "vertexByteOffset": 4034616,
-    "indexByteOffset": 4036152
+    "vertexByteOffset": 3963492,
+    "indexByteOffset": 3965028
    },
    "boundsMM": {
     "min": [
@@ -11956,14 +11751,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 160,
-    "vertexByteOffset": 4038960,
-    "indexByteOffset": 4039980
+    "vertexByteOffset": 3967836,
+    "indexByteOffset": 3968856
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 160,
-    "vertexByteOffset": 4038960,
-    "indexByteOffset": 4039980
+    "vertexByteOffset": 3967836,
+    "indexByteOffset": 3968856
    },
    "boundsMM": {
     "min": [
@@ -11997,14 +11792,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4041900,
-    "indexByteOffset": 4042920
+    "vertexByteOffset": 3970776,
+    "indexByteOffset": 3971796
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4041900,
-    "indexByteOffset": 4042920
+    "vertexByteOffset": 3970776,
+    "indexByteOffset": 3971796
    },
    "boundsMM": {
     "min": [
@@ -12038,14 +11833,14 @@
    "compute": {
     "vertexCount": 135,
     "triangleCount": 233,
-    "vertexByteOffset": 4044828,
-    "indexByteOffset": 4046448
+    "vertexByteOffset": 3973704,
+    "indexByteOffset": 3975324
    },
    "display": {
     "vertexCount": 135,
     "triangleCount": 233,
-    "vertexByteOffset": 4044828,
-    "indexByteOffset": 4046448
+    "vertexByteOffset": 3973704,
+    "indexByteOffset": 3975324
    },
    "boundsMM": {
     "min": [
@@ -12079,14 +11874,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 160,
-    "vertexByteOffset": 4049244,
-    "indexByteOffset": 4050264
+    "vertexByteOffset": 3978120,
+    "indexByteOffset": 3979140
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 160,
-    "vertexByteOffset": 4049244,
-    "indexByteOffset": 4050264
+    "vertexByteOffset": 3978120,
+    "indexByteOffset": 3979140
    },
    "boundsMM": {
     "min": [
@@ -12120,14 +11915,14 @@
    "compute": {
     "vertexCount": 245,
     "triangleCount": 455,
-    "vertexByteOffset": 4052184,
-    "indexByteOffset": 4055124
+    "vertexByteOffset": 3981060,
+    "indexByteOffset": 3984000
    },
    "display": {
     "vertexCount": 245,
     "triangleCount": 455,
-    "vertexByteOffset": 4052184,
-    "indexByteOffset": 4055124
+    "vertexByteOffset": 3981060,
+    "indexByteOffset": 3984000
    },
    "boundsMM": {
     "min": [
@@ -12161,14 +11956,14 @@
    "compute": {
     "vertexCount": 109,
     "triangleCount": 207,
-    "vertexByteOffset": 4060584,
-    "indexByteOffset": 4061892
+    "vertexByteOffset": 3989460,
+    "indexByteOffset": 3990768
    },
    "display": {
     "vertexCount": 109,
     "triangleCount": 207,
-    "vertexByteOffset": 4060584,
-    "indexByteOffset": 4061892
+    "vertexByteOffset": 3989460,
+    "indexByteOffset": 3990768
    },
    "boundsMM": {
     "min": [
@@ -12202,14 +11997,14 @@
    "compute": {
     "vertexCount": 103,
     "triangleCount": 192,
-    "vertexByteOffset": 4064376,
-    "indexByteOffset": 4065612
+    "vertexByteOffset": 3993252,
+    "indexByteOffset": 3994488
    },
    "display": {
     "vertexCount": 103,
     "triangleCount": 192,
-    "vertexByteOffset": 4064376,
-    "indexByteOffset": 4065612
+    "vertexByteOffset": 3993252,
+    "indexByteOffset": 3994488
    },
    "boundsMM": {
     "min": [
@@ -12243,14 +12038,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4067916,
-    "indexByteOffset": 4068936
+    "vertexByteOffset": 3996792,
+    "indexByteOffset": 3997812
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4067916,
-    "indexByteOffset": 4068936
+    "vertexByteOffset": 3996792,
+    "indexByteOffset": 3997812
    },
    "boundsMM": {
     "min": [
@@ -12284,14 +12079,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 165,
-    "vertexByteOffset": 4070844,
-    "indexByteOffset": 4071876
+    "vertexByteOffset": 3999720,
+    "indexByteOffset": 4000752
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 165,
-    "vertexByteOffset": 4070844,
-    "indexByteOffset": 4071876
+    "vertexByteOffset": 3999720,
+    "indexByteOffset": 4000752
    },
    "boundsMM": {
     "min": [
@@ -12325,14 +12120,14 @@
    "compute": {
     "vertexCount": 119,
     "triangleCount": 207,
-    "vertexByteOffset": 4073856,
-    "indexByteOffset": 4075284
+    "vertexByteOffset": 4002732,
+    "indexByteOffset": 4004160
    },
    "display": {
     "vertexCount": 119,
     "triangleCount": 207,
-    "vertexByteOffset": 4073856,
-    "indexByteOffset": 4075284
+    "vertexByteOffset": 4002732,
+    "indexByteOffset": 4004160
    },
    "boundsMM": {
     "min": [
@@ -12366,14 +12161,14 @@
    "compute": {
     "vertexCount": 91,
     "triangleCount": 160,
-    "vertexByteOffset": 4077768,
-    "indexByteOffset": 4078860
+    "vertexByteOffset": 4006644,
+    "indexByteOffset": 4007736
    },
    "display": {
     "vertexCount": 91,
     "triangleCount": 160,
-    "vertexByteOffset": 4077768,
-    "indexByteOffset": 4078860
+    "vertexByteOffset": 4006644,
+    "indexByteOffset": 4007736
    },
    "boundsMM": {
     "min": [
@@ -12407,14 +12202,14 @@
    "compute": {
     "vertexCount": 132,
     "triangleCount": 207,
-    "vertexByteOffset": 4080780,
-    "indexByteOffset": 4082364
+    "vertexByteOffset": 4009656,
+    "indexByteOffset": 4011240
    },
    "display": {
     "vertexCount": 132,
     "triangleCount": 207,
-    "vertexByteOffset": 4080780,
-    "indexByteOffset": 4082364
+    "vertexByteOffset": 4009656,
+    "indexByteOffset": 4011240
    },
    "boundsMM": {
     "min": [
@@ -12448,14 +12243,14 @@
    "compute": {
     "vertexCount": 88,
     "triangleCount": 159,
-    "vertexByteOffset": 4084848,
-    "indexByteOffset": 4085904
+    "vertexByteOffset": 4013724,
+    "indexByteOffset": 4014780
    },
    "display": {
     "vertexCount": 88,
     "triangleCount": 159,
-    "vertexByteOffset": 4084848,
-    "indexByteOffset": 4085904
+    "vertexByteOffset": 4013724,
+    "indexByteOffset": 4014780
    },
    "boundsMM": {
     "min": [
@@ -12489,14 +12284,14 @@
    "compute": {
     "vertexCount": 208,
     "triangleCount": 400,
-    "vertexByteOffset": 4087812,
-    "indexByteOffset": 4090308
+    "vertexByteOffset": 4016688,
+    "indexByteOffset": 4019184
    },
    "display": {
     "vertexCount": 208,
     "triangleCount": 400,
-    "vertexByteOffset": 4087812,
-    "indexByteOffset": 4090308
+    "vertexByteOffset": 4016688,
+    "indexByteOffset": 4019184
    },
    "boundsMM": {
     "min": [
@@ -12530,14 +12325,14 @@
    "compute": {
     "vertexCount": 187,
     "triangleCount": 345,
-    "vertexByteOffset": 4095108,
-    "indexByteOffset": 4097352
+    "vertexByteOffset": 4023984,
+    "indexByteOffset": 4026228
    },
    "display": {
     "vertexCount": 187,
     "triangleCount": 345,
-    "vertexByteOffset": 4095108,
-    "indexByteOffset": 4097352
+    "vertexByteOffset": 4023984,
+    "indexByteOffset": 4026228
    },
    "boundsMM": {
     "min": [
@@ -12571,14 +12366,14 @@
    "compute": {
     "vertexCount": 84,
     "triangleCount": 159,
-    "vertexByteOffset": 4101492,
-    "indexByteOffset": 4102500
+    "vertexByteOffset": 4030368,
+    "indexByteOffset": 4031376
    },
    "display": {
     "vertexCount": 84,
     "triangleCount": 159,
-    "vertexByteOffset": 4101492,
-    "indexByteOffset": 4102500
+    "vertexByteOffset": 4030368,
+    "indexByteOffset": 4031376
    },
    "boundsMM": {
     "min": [
@@ -12612,14 +12407,14 @@
    "compute": {
     "vertexCount": 114,
     "triangleCount": 220,
-    "vertexByteOffset": 4104408,
-    "indexByteOffset": 4105776
+    "vertexByteOffset": 4033284,
+    "indexByteOffset": 4034652
    },
    "display": {
     "vertexCount": 114,
     "triangleCount": 220,
-    "vertexByteOffset": 4104408,
-    "indexByteOffset": 4105776
+    "vertexByteOffset": 4033284,
+    "indexByteOffset": 4034652
    },
    "boundsMM": {
     "min": [
@@ -12653,14 +12448,14 @@
    "compute": {
     "vertexCount": 651,
     "triangleCount": 1216,
-    "vertexByteOffset": 4108416,
-    "indexByteOffset": 4116228
+    "vertexByteOffset": 4037292,
+    "indexByteOffset": 4045104
    },
    "display": {
     "vertexCount": 651,
     "triangleCount": 1216,
-    "vertexByteOffset": 4108416,
-    "indexByteOffset": 4116228
+    "vertexByteOffset": 4037292,
+    "indexByteOffset": 4045104
    },
    "boundsMM": {
     "min": [
@@ -12694,14 +12489,14 @@
    "compute": {
     "vertexCount": 223,
     "triangleCount": 413,
-    "vertexByteOffset": 4130820,
-    "indexByteOffset": 4133496
+    "vertexByteOffset": 4059696,
+    "indexByteOffset": 4062372
    },
    "display": {
     "vertexCount": 223,
     "triangleCount": 413,
-    "vertexByteOffset": 4130820,
-    "indexByteOffset": 4133496
+    "vertexByteOffset": 4059696,
+    "indexByteOffset": 4062372
    },
    "boundsMM": {
     "min": [
@@ -12735,14 +12530,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 160,
-    "vertexByteOffset": 4138452,
-    "indexByteOffset": 4139484
+    "vertexByteOffset": 4067328,
+    "indexByteOffset": 4068360
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 160,
-    "vertexByteOffset": 4138452,
-    "indexByteOffset": 4139484
+    "vertexByteOffset": 4067328,
+    "indexByteOffset": 4068360
    },
    "boundsMM": {
     "min": [
@@ -12776,14 +12571,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4141404,
-    "indexByteOffset": 4142424
+    "vertexByteOffset": 4070280,
+    "indexByteOffset": 4071300
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4141404,
-    "indexByteOffset": 4142424
+    "vertexByteOffset": 4070280,
+    "indexByteOffset": 4071300
    },
    "boundsMM": {
     "min": [
@@ -12817,14 +12612,14 @@
    "compute": {
     "vertexCount": 121,
     "triangleCount": 234,
-    "vertexByteOffset": 4144332,
-    "indexByteOffset": 4145784
+    "vertexByteOffset": 4073208,
+    "indexByteOffset": 4074660
    },
    "display": {
     "vertexCount": 121,
     "triangleCount": 234,
-    "vertexByteOffset": 4144332,
-    "indexByteOffset": 4145784
+    "vertexByteOffset": 4073208,
+    "indexByteOffset": 4074660
    },
    "boundsMM": {
     "min": [
@@ -12858,14 +12653,14 @@
    "compute": {
     "vertexCount": 84,
     "triangleCount": 160,
-    "vertexByteOffset": 4148592,
-    "indexByteOffset": 4149600
+    "vertexByteOffset": 4077468,
+    "indexByteOffset": 4078476
    },
    "display": {
     "vertexCount": 84,
     "triangleCount": 160,
-    "vertexByteOffset": 4148592,
-    "indexByteOffset": 4149600
+    "vertexByteOffset": 4077468,
+    "indexByteOffset": 4078476
    },
    "boundsMM": {
     "min": [
@@ -12899,14 +12694,14 @@
    "compute": {
     "vertexCount": 84,
     "triangleCount": 160,
-    "vertexByteOffset": 4151520,
-    "indexByteOffset": 4152528
+    "vertexByteOffset": 4080396,
+    "indexByteOffset": 4081404
    },
    "display": {
     "vertexCount": 84,
     "triangleCount": 160,
-    "vertexByteOffset": 4151520,
-    "indexByteOffset": 4152528
+    "vertexByteOffset": 4080396,
+    "indexByteOffset": 4081404
    },
    "boundsMM": {
     "min": [
@@ -12940,14 +12735,14 @@
    "compute": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4154448,
-    "indexByteOffset": 4155468
+    "vertexByteOffset": 4083324,
+    "indexByteOffset": 4084344
    },
    "display": {
     "vertexCount": 85,
     "triangleCount": 159,
-    "vertexByteOffset": 4154448,
-    "indexByteOffset": 4155468
+    "vertexByteOffset": 4083324,
+    "indexByteOffset": 4084344
    },
    "boundsMM": {
     "min": [
@@ -12981,14 +12776,14 @@
    "compute": {
     "vertexCount": 227,
     "triangleCount": 372,
-    "vertexByteOffset": 4157376,
-    "indexByteOffset": 4160100
+    "vertexByteOffset": 4086252,
+    "indexByteOffset": 4088976
    },
    "display": {
     "vertexCount": 227,
     "triangleCount": 372,
-    "vertexByteOffset": 4157376,
-    "indexByteOffset": 4160100
+    "vertexByteOffset": 4086252,
+    "indexByteOffset": 4088976
    },
    "boundsMM": {
     "min": [
@@ -13022,14 +12817,14 @@
    "compute": {
     "vertexCount": 143,
     "triangleCount": 276,
-    "vertexByteOffset": 4164564,
-    "indexByteOffset": 4166280
+    "vertexByteOffset": 4093440,
+    "indexByteOffset": 4095156
    },
    "display": {
     "vertexCount": 143,
     "triangleCount": 276,
-    "vertexByteOffset": 4164564,
-    "indexByteOffset": 4166280
+    "vertexByteOffset": 4093440,
+    "indexByteOffset": 4095156
    },
    "boundsMM": {
     "min": [
@@ -13063,14 +12858,14 @@
    "compute": {
     "vertexCount": 86,
     "triangleCount": 160,
-    "vertexByteOffset": 4169592,
-    "indexByteOffset": 4170624
+    "vertexByteOffset": 4098468,
+    "indexByteOffset": 4099500
    },
    "display": {
     "vertexCount": 86,
     "triangleCount": 160,
-    "vertexByteOffset": 4169592,
-    "indexByteOffset": 4170624
+    "vertexByteOffset": 4098468,
+    "indexByteOffset": 4099500
    },
    "boundsMM": {
     "min": [
@@ -13104,14 +12899,14 @@
    "compute": {
     "vertexCount": 256,
     "triangleCount": 482,
-    "vertexByteOffset": 4172544,
-    "indexByteOffset": 4175616
+    "vertexByteOffset": 4101420,
+    "indexByteOffset": 4104492
    },
    "display": {
     "vertexCount": 256,
     "triangleCount": 482,
-    "vertexByteOffset": 4172544,
-    "indexByteOffset": 4175616
+    "vertexByteOffset": 4101420,
+    "indexByteOffset": 4104492
    },
    "boundsMM": {
     "min": [
@@ -13145,14 +12940,14 @@
    "compute": {
     "vertexCount": 102,
     "triangleCount": 193,
-    "vertexByteOffset": 4181400,
-    "indexByteOffset": 4182624
+    "vertexByteOffset": 4110276,
+    "indexByteOffset": 4111500
    },
    "display": {
     "vertexCount": 102,
     "triangleCount": 193,
-    "vertexByteOffset": 4181400,
-    "indexByteOffset": 4182624
+    "vertexByteOffset": 4110276,
+    "indexByteOffset": 4111500
    },
    "boundsMM": {
     "min": [
@@ -13186,14 +12981,14 @@
    "compute": {
     "vertexCount": 88,
     "triangleCount": 160,
-    "vertexByteOffset": 4184940,
-    "indexByteOffset": 4185996
+    "vertexByteOffset": 4113816,
+    "indexByteOffset": 4114872
    },
    "display": {
     "vertexCount": 88,
     "triangleCount": 160,
-    "vertexByteOffset": 4184940,
-    "indexByteOffset": 4185996
+    "vertexByteOffset": 4113816,
+    "indexByteOffset": 4114872
    },
    "boundsMM": {
     "min": [
@@ -13227,14 +13022,14 @@
    "compute": {
     "vertexCount": 87,
     "triangleCount": 165,
-    "vertexByteOffset": 4187916,
-    "indexByteOffset": 4188960
+    "vertexByteOffset": 4116792,
+    "indexByteOffset": 4117836
    },
    "display": {
     "vertexCount": 87,
     "triangleCount": 165,
-    "vertexByteOffset": 4187916,
-    "indexByteOffset": 4188960
+    "vertexByteOffset": 4116792,
+    "indexByteOffset": 4117836
    },
    "boundsMM": {
     "min": [
@@ -13268,14 +13063,14 @@
    "compute": {
     "vertexCount": 94,
     "triangleCount": 159,
-    "vertexByteOffset": 4190940,
-    "indexByteOffset": 4192068
+    "vertexByteOffset": 4119816,
+    "indexByteOffset": 4120944
    },
    "display": {
     "vertexCount": 94,
     "triangleCount": 159,
-    "vertexByteOffset": 4190940,
-    "indexByteOffset": 4192068
+    "vertexByteOffset": 4119816,
+    "indexByteOffset": 4120944
    },
    "boundsMM": {
     "min": [
@@ -13309,14 +13104,14 @@
    "compute": {
     "vertexCount": 98,
     "triangleCount": 159,
-    "vertexByteOffset": 4193976,
-    "indexByteOffset": 4195152
+    "vertexByteOffset": 4122852,
+    "indexByteOffset": 4124028
    },
    "display": {
     "vertexCount": 98,
     "triangleCount": 159,
-    "vertexByteOffset": 4193976,
-    "indexByteOffset": 4195152
+    "vertexByteOffset": 4122852,
+    "indexByteOffset": 4124028
    },
    "boundsMM": {
     "min": [
@@ -13350,14 +13145,14 @@
    "compute": {
     "vertexCount": 199,
     "triangleCount": 385,
-    "vertexByteOffset": 4197060,
-    "indexByteOffset": 4199448
+    "vertexByteOffset": 4125936,
+    "indexByteOffset": 4128324
    },
    "display": {
     "vertexCount": 199,
     "triangleCount": 385,
-    "vertexByteOffset": 4197060,
-    "indexByteOffset": 4199448
+    "vertexByteOffset": 4125936,
+    "indexByteOffset": 4128324
    },
    "boundsMM": {
     "min": [
@@ -13391,14 +13186,14 @@
    "compute": {
     "vertexCount": 112,
     "triangleCount": 192,
-    "vertexByteOffset": 4204068,
-    "indexByteOffset": 4205412
+    "vertexByteOffset": 4132944,
+    "indexByteOffset": 4134288
    },
    "display": {
     "vertexCount": 112,
     "triangleCount": 192,
-    "vertexByteOffset": 4204068,
-    "indexByteOffset": 4205412
+    "vertexByteOffset": 4132944,
+    "indexByteOffset": 4134288
    },
    "boundsMM": {
     "min": [
@@ -13432,14 +13227,14 @@
    "compute": {
     "vertexCount": 143,
     "triangleCount": 248,
-    "vertexByteOffset": 4207716,
-    "indexByteOffset": 4209432
+    "vertexByteOffset": 4136592,
+    "indexByteOffset": 4138308
    },
    "display": {
     "vertexCount": 143,
     "triangleCount": 248,
-    "vertexByteOffset": 4207716,
-    "indexByteOffset": 4209432
+    "vertexByteOffset": 4136592,
+    "indexByteOffset": 4138308
    },
    "boundsMM": {
     "min": [
@@ -13473,14 +13268,14 @@
    "compute": {
     "vertexCount": 436,
     "triangleCount": 800,
-    "vertexByteOffset": 4212408,
-    "indexByteOffset": 4217640
+    "vertexByteOffset": 4141284,
+    "indexByteOffset": 4146516
    },
    "display": {
     "vertexCount": 436,
     "triangleCount": 800,
-    "vertexByteOffset": 4212408,
-    "indexByteOffset": 4217640
+    "vertexByteOffset": 4141284,
+    "indexByteOffset": 4146516
    },
    "boundsMM": {
     "min": [
@@ -13514,14 +13309,14 @@
    "compute": {
     "vertexCount": 92,
     "triangleCount": 160,
-    "vertexByteOffset": 4227240,
-    "indexByteOffset": 4228344
+    "vertexByteOffset": 4156116,
+    "indexByteOffset": 4157220
    },
    "display": {
     "vertexCount": 92,
     "triangleCount": 160,
-    "vertexByteOffset": 4227240,
-    "indexByteOffset": 4228344
+    "vertexByteOffset": 4156116,
+    "indexByteOffset": 4157220
    },
    "boundsMM": {
     "min": [
@@ -13555,14 +13350,14 @@
    "compute": {
     "vertexCount": 88,
     "triangleCount": 159,
-    "vertexByteOffset": 4230264,
-    "indexByteOffset": 4231320
+    "vertexByteOffset": 4159140,
+    "indexByteOffset": 4160196
    },
    "display": {
     "vertexCount": 88,
     "triangleCount": 159,
-    "vertexByteOffset": 4230264,
-    "indexByteOffset": 4231320
+    "vertexByteOffset": 4159140,
+    "indexByteOffset": 4160196
    },
    "boundsMM": {
     "min": [
@@ -13596,14 +13391,14 @@
    "compute": {
     "vertexCount": 89,
     "triangleCount": 159,
-    "vertexByteOffset": 4233228,
-    "indexByteOffset": 4234296
+    "vertexByteOffset": 4162104,
+    "indexByteOffset": 4163172
    },
    "display": {
     "vertexCount": 89,
     "triangleCount": 159,
-    "vertexByteOffset": 4233228,
-    "indexByteOffset": 4234296
+    "vertexByteOffset": 4162104,
+    "indexByteOffset": 4163172
    },
    "boundsMM": {
     "min": [
@@ -13615,129 +13410,6 @@
      62.2,
      26.41,
      975.02
-    ]
-   }
-  },
-  {
-   "structureID": "a361:External pudendal veins.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "External pudendal veins.l"
-   ],
-   "nameEN": "External pudendal veins.l",
-   "nameJA": "左外陰部静脈",
-   "nameJAStatus": "ai_translated_pending_review",
-   "tissueKind": "vein",
-   "tissueJA": "静脈",
-   "geometryKind": "tubeSurface",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Great saphenous vein.l",
-   "compute": {
-    "vertexCount": 86,
-    "triangleCount": 160,
-    "vertexByteOffset": 4236204,
-    "indexByteOffset": 4237236
-   },
-   "display": {
-    "vertexCount": 86,
-    "triangleCount": 160,
-    "vertexByteOffset": 4236204,
-    "indexByteOffset": 4237236
-   },
-   "boundsMM": {
-    "min": [
-     -0.87,
-     -67.49,
-     738.75
-    ],
-    "max": [
-     36.08,
-     -44.71,
-     840.44
-    ]
-   }
-  },
-  {
-   "structureID": "a361:Superficial external pudendal artery.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "Superficial external pudendal artery.l"
-   ],
-   "nameEN": "Superficial external pudendal artery.l",
-   "nameJA": "左浅外陰部動脈",
-   "nameJAStatus": "ai_translated_pending_review",
-   "tissueKind": "artery",
-   "tissueJA": "動脈",
-   "geometryKind": "tubeSurface",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Femoral artery.l",
-   "compute": {
-    "vertexCount": 96,
-    "triangleCount": 178,
-    "vertexByteOffset": 4239156,
-    "indexByteOffset": 4240308
-   },
-   "display": {
-    "vertexCount": 96,
-    "triangleCount": 178,
-    "vertexByteOffset": 4239156,
-    "indexByteOffset": 4240308
-   },
-   "boundsMM": {
-    "min": [
-     5.03,
-     -67.46,
-     737.25
-    ],
-    "max": [
-     52.89,
-     -45.33,
-     854.49
-    ]
-   }
-  },
-  {
-   "structureID": "a361:Deep external pudendal artery.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "Deep external pudendal artery.l"
-   ],
-   "nameEN": "Deep external pudendal artery.l",
-   "nameJA": "左深外陰部動脈",
-   "nameJAStatus": "ai_translated_pending_review",
-   "tissueKind": "artery",
-   "tissueJA": "動脈",
-   "geometryKind": "tubeSurface",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Femoral artery.l",
-   "compute": {
-    "vertexCount": 87,
-    "triangleCount": 160,
-    "vertexByteOffset": 4242444,
-    "indexByteOffset": 4243488
-   },
-   "display": {
-    "vertexCount": 87,
-    "triangleCount": 160,
-    "vertexByteOffset": 4242444,
-    "indexByteOffset": 4243488
-   },
-   "boundsMM": {
-    "min": [
-     30.33,
-     -52.52,
-     822.89
-    ],
-    "max": [
-     62.37,
-     -43.11,
-     837.11
     ]
    }
   },
@@ -13760,14 +13432,14 @@
    "compute": {
     "vertexCount": 84,
     "triangleCount": 159,
-    "vertexByteOffset": 4245408,
-    "indexByteOffset": 4246416
+    "vertexByteOffset": 4165080,
+    "indexByteOffset": 4166088
    },
    "display": {
     "vertexCount": 84,
     "triangleCount": 159,
-    "vertexByteOffset": 4245408,
-    "indexByteOffset": 4246416
+    "vertexByteOffset": 4165080,
+    "indexByteOffset": 4166088
    },
    "boundsMM": {
     "min": [
@@ -13801,14 +13473,14 @@
    "compute": {
     "vertexCount": 87,
     "triangleCount": 160,
-    "vertexByteOffset": 4248324,
-    "indexByteOffset": 4249368
+    "vertexByteOffset": 4167996,
+    "indexByteOffset": 4169040
    },
    "display": {
     "vertexCount": 87,
     "triangleCount": 160,
-    "vertexByteOffset": 4248324,
-    "indexByteOffset": 4249368
+    "vertexByteOffset": 4167996,
+    "indexByteOffset": 4169040
    },
    "boundsMM": {
     "min": [
@@ -13842,14 +13514,14 @@
    "compute": {
     "vertexCount": 641,
     "triangleCount": 1236,
-    "vertexByteOffset": 4251288,
-    "indexByteOffset": 4258980
+    "vertexByteOffset": 4170960,
+    "indexByteOffset": 4178652
    },
    "display": {
     "vertexCount": 641,
     "triangleCount": 1236,
-    "vertexByteOffset": 4251288,
-    "indexByteOffset": 4258980
+    "vertexByteOffset": 4170960,
+    "indexByteOffset": 4178652
    },
    "boundsMM": {
     "min": [
@@ -13883,14 +13555,14 @@
    "compute": {
     "vertexCount": 84,
     "triangleCount": 159,
-    "vertexByteOffset": 4273812,
-    "indexByteOffset": 4274820
+    "vertexByteOffset": 4193484,
+    "indexByteOffset": 4194492
    },
    "display": {
     "vertexCount": 84,
     "triangleCount": 159,
-    "vertexByteOffset": 4273812,
-    "indexByteOffset": 4274820
+    "vertexByteOffset": 4193484,
+    "indexByteOffset": 4194492
    },
    "boundsMM": {
     "min": [
@@ -13924,14 +13596,14 @@
    "compute": {
     "vertexCount": 393,
     "triangleCount": 751,
-    "vertexByteOffset": 4276728,
-    "indexByteOffset": 4281444
+    "vertexByteOffset": 4196400,
+    "indexByteOffset": 4201116
    },
    "display": {
     "vertexCount": 393,
     "triangleCount": 751,
-    "vertexByteOffset": 4276728,
-    "indexByteOffset": 4281444
+    "vertexByteOffset": 4196400,
+    "indexByteOffset": 4201116
    },
    "boundsMM": {
     "min": [
@@ -13965,14 +13637,14 @@
    "compute": {
     "vertexCount": 113,
     "triangleCount": 215,
-    "vertexByteOffset": 4290456,
-    "indexByteOffset": 4291812
+    "vertexByteOffset": 4210128,
+    "indexByteOffset": 4211484
    },
    "display": {
     "vertexCount": 113,
     "triangleCount": 215,
-    "vertexByteOffset": 4290456,
-    "indexByteOffset": 4291812
+    "vertexByteOffset": 4210128,
+    "indexByteOffset": 4211484
    },
    "boundsMM": {
     "min": [
@@ -14006,14 +13678,14 @@
    "compute": {
     "vertexCount": 87,
     "triangleCount": 160,
-    "vertexByteOffset": 4294392,
-    "indexByteOffset": 4295436
+    "vertexByteOffset": 4214064,
+    "indexByteOffset": 4215108
    },
    "display": {
     "vertexCount": 87,
     "triangleCount": 160,
-    "vertexByteOffset": 4294392,
-    "indexByteOffset": 4295436
+    "vertexByteOffset": 4214064,
+    "indexByteOffset": 4215108
    },
    "boundsMM": {
     "min": [
@@ -14047,14 +13719,14 @@
    "compute": {
     "vertexCount": 140,
     "triangleCount": 267,
-    "vertexByteOffset": 4297356,
-    "indexByteOffset": 4299036
+    "vertexByteOffset": 4217028,
+    "indexByteOffset": 4218708
    },
    "display": {
     "vertexCount": 140,
     "triangleCount": 267,
-    "vertexByteOffset": 4297356,
-    "indexByteOffset": 4299036
+    "vertexByteOffset": 4217028,
+    "indexByteOffset": 4218708
    },
    "boundsMM": {
     "min": [
@@ -14088,14 +13760,14 @@
    "compute": {
     "vertexCount": 389,
     "triangleCount": 751,
-    "vertexByteOffset": 4302240,
-    "indexByteOffset": 4306908
+    "vertexByteOffset": 4221912,
+    "indexByteOffset": 4226580
    },
    "display": {
     "vertexCount": 389,
     "triangleCount": 751,
-    "vertexByteOffset": 4302240,
-    "indexByteOffset": 4306908
+    "vertexByteOffset": 4221912,
+    "indexByteOffset": 4226580
    },
    "boundsMM": {
     "min": [
@@ -14129,14 +13801,14 @@
    "compute": {
     "vertexCount": 443,
     "triangleCount": 859,
-    "vertexByteOffset": 4315920,
-    "indexByteOffset": 4321236
+    "vertexByteOffset": 4235592,
+    "indexByteOffset": 4240908
    },
    "display": {
     "vertexCount": 443,
     "triangleCount": 859,
-    "vertexByteOffset": 4315920,
-    "indexByteOffset": 4321236
+    "vertexByteOffset": 4235592,
+    "indexByteOffset": 4240908
    },
    "boundsMM": {
     "min": [
@@ -14170,14 +13842,14 @@
    "compute": {
     "vertexCount": 337,
     "triangleCount": 645,
-    "vertexByteOffset": 4331544,
-    "indexByteOffset": 4335588
+    "vertexByteOffset": 4251216,
+    "indexByteOffset": 4255260
    },
    "display": {
     "vertexCount": 337,
     "triangleCount": 645,
-    "vertexByteOffset": 4331544,
-    "indexByteOffset": 4335588
+    "vertexByteOffset": 4251216,
+    "indexByteOffset": 4255260
    },
    "boundsMM": {
     "min": [
@@ -14211,14 +13883,14 @@
    "compute": {
     "vertexCount": 113,
     "triangleCount": 215,
-    "vertexByteOffset": 4343328,
-    "indexByteOffset": 4344684
+    "vertexByteOffset": 4263000,
+    "indexByteOffset": 4264356
    },
    "display": {
     "vertexCount": 113,
     "triangleCount": 215,
-    "vertexByteOffset": 4343328,
-    "indexByteOffset": 4344684
+    "vertexByteOffset": 4263000,
+    "indexByteOffset": 4264356
    },
    "boundsMM": {
     "min": [
@@ -14252,14 +13924,14 @@
    "compute": {
     "vertexCount": 167,
     "triangleCount": 322,
-    "vertexByteOffset": 4347264,
-    "indexByteOffset": 4349268
+    "vertexByteOffset": 4266936,
+    "indexByteOffset": 4268940
    },
    "display": {
     "vertexCount": 167,
     "triangleCount": 322,
-    "vertexByteOffset": 4347264,
-    "indexByteOffset": 4349268
+    "vertexByteOffset": 4266936,
+    "indexByteOffset": 4268940
    },
    "boundsMM": {
     "min": [
@@ -14293,14 +13965,14 @@
    "compute": {
     "vertexCount": 249,
     "triangleCount": 482,
-    "vertexByteOffset": 4353132,
-    "indexByteOffset": 4356120
+    "vertexByteOffset": 4272804,
+    "indexByteOffset": 4275792
    },
    "display": {
     "vertexCount": 249,
     "triangleCount": 482,
-    "vertexByteOffset": 4353132,
-    "indexByteOffset": 4356120
+    "vertexByteOffset": 4272804,
+    "indexByteOffset": 4275792
    },
    "boundsMM": {
     "min": [
@@ -14312,47 +13984,6 @@
      56.61,
      -19.61,
      1015.53
-    ]
-   }
-  },
-  {
-   "structureID": "a361:Genital branch of genitofemoral nerve.l",
-   "sourceID": "acu361",
-   "sourceAssetIDs": [
-    "Genital branch of genitofemoral nerve.l"
-   ],
-   "nameEN": "Genital branch of genitofemoral nerve.l",
-   "nameJA": "左陰部大腿神経の陰部枝",
-   "nameJAStatus": "curated_pending_review",
-   "tissueKind": "nerve",
-   "tissueJA": "神経",
-   "geometryKind": "tubeSurface",
-   "laterality": "left",
-   "positionStatus": "source",
-   "geometrySource": "acu361",
-   "zAnatomyGroup": "Genitofemoral nerve.l",
-   "compute": {
-    "vertexCount": 165,
-    "triangleCount": 321,
-    "vertexByteOffset": 4361904,
-    "indexByteOffset": 4363884
-   },
-   "display": {
-    "vertexCount": 165,
-    "triangleCount": 321,
-    "vertexByteOffset": 4361904,
-    "indexByteOffset": 4363884
-   },
-   "boundsMM": {
-    "min": [
-     16.25,
-     -53.61,
-     759.16
-    ],
-    "max": [
-     44.9,
-     -19.62,
-     1015.49
     ]
    }
   },
@@ -14375,14 +14006,14 @@
    "compute": {
     "vertexCount": 846,
     "triangleCount": 1558,
-    "vertexByteOffset": 4367736,
-    "indexByteOffset": 4377888
+    "vertexByteOffset": 4281576,
+    "indexByteOffset": 4291728
    },
    "display": {
     "vertexCount": 846,
     "triangleCount": 1558,
-    "vertexByteOffset": 4367736,
-    "indexByteOffset": 4377888
+    "vertexByteOffset": 4281576,
+    "indexByteOffset": 4291728
    },
    "boundsMM": {
     "min": [
@@ -14416,14 +14047,14 @@
    "compute": {
     "vertexCount": 303,
     "triangleCount": 591,
-    "vertexByteOffset": 4396584,
-    "indexByteOffset": 4400220
+    "vertexByteOffset": 4310424,
+    "indexByteOffset": 4314060
    },
    "display": {
     "vertexCount": 303,
     "triangleCount": 591,
-    "vertexByteOffset": 4396584,
-    "indexByteOffset": 4400220
+    "vertexByteOffset": 4310424,
+    "indexByteOffset": 4314060
    },
    "boundsMM": {
     "min": [
@@ -14457,14 +14088,14 @@
    "compute": {
     "vertexCount": 413,
     "triangleCount": 752,
-    "vertexByteOffset": 4407312,
-    "indexByteOffset": 4412268
+    "vertexByteOffset": 4321152,
+    "indexByteOffset": 4326108
    },
    "display": {
     "vertexCount": 413,
     "triangleCount": 752,
-    "vertexByteOffset": 4407312,
-    "indexByteOffset": 4412268
+    "vertexByteOffset": 4321152,
+    "indexByteOffset": 4326108
    },
    "boundsMM": {
     "min": [
@@ -14498,14 +14129,14 @@
    "compute": {
     "vertexCount": 254,
     "triangleCount": 482,
-    "vertexByteOffset": 4421292,
-    "indexByteOffset": 4424340
+    "vertexByteOffset": 4335132,
+    "indexByteOffset": 4338180
    },
    "display": {
     "vertexCount": 254,
     "triangleCount": 482,
-    "vertexByteOffset": 4421292,
-    "indexByteOffset": 4424340
+    "vertexByteOffset": 4335132,
+    "indexByteOffset": 4338180
    },
    "boundsMM": {
     "min": [
@@ -14539,14 +14170,14 @@
    "compute": {
     "vertexCount": 310,
     "triangleCount": 591,
-    "vertexByteOffset": 4430124,
-    "indexByteOffset": 4433844
+    "vertexByteOffset": 4343964,
+    "indexByteOffset": 4347684
    },
    "display": {
     "vertexCount": 310,
     "triangleCount": 591,
-    "vertexByteOffset": 4430124,
-    "indexByteOffset": 4433844
+    "vertexByteOffset": 4343964,
+    "indexByteOffset": 4347684
    },
    "boundsMM": {
     "min": [
@@ -14580,14 +14211,14 @@
    "compute": {
     "vertexCount": 91,
     "triangleCount": 161,
-    "vertexByteOffset": 4440936,
-    "indexByteOffset": 4442028
+    "vertexByteOffset": 4354776,
+    "indexByteOffset": 4355868
    },
    "display": {
     "vertexCount": 91,
     "triangleCount": 161,
-    "vertexByteOffset": 4440936,
-    "indexByteOffset": 4442028
+    "vertexByteOffset": 4354776,
+    "indexByteOffset": 4355868
    },
    "boundsMM": {
     "min": [
@@ -14621,14 +14252,14 @@
    "compute": {
     "vertexCount": 408,
     "triangleCount": 806,
-    "vertexByteOffset": 4443960,
-    "indexByteOffset": 4448856
+    "vertexByteOffset": 4357800,
+    "indexByteOffset": 4362696
    },
    "display": {
     "vertexCount": 408,
     "triangleCount": 806,
-    "vertexByteOffset": 4443960,
-    "indexByteOffset": 4448856
+    "vertexByteOffset": 4357800,
+    "indexByteOffset": 4362696
    },
    "boundsMM": {
     "min": [
@@ -14662,14 +14293,14 @@
    "compute": {
     "vertexCount": 480,
     "triangleCount": 912,
-    "vertexByteOffset": 4458528,
-    "indexByteOffset": 4464288
+    "vertexByteOffset": 4372368,
+    "indexByteOffset": 4378128
    },
    "display": {
     "vertexCount": 480,
     "triangleCount": 912,
-    "vertexByteOffset": 4458528,
-    "indexByteOffset": 4464288
+    "vertexByteOffset": 4372368,
+    "indexByteOffset": 4378128
    },
    "boundsMM": {
     "min": [
@@ -14703,14 +14334,14 @@
    "compute": {
     "vertexCount": 247,
     "triangleCount": 482,
-    "vertexByteOffset": 4475232,
-    "indexByteOffset": 4478196
+    "vertexByteOffset": 4389072,
+    "indexByteOffset": 4392036
    },
    "display": {
     "vertexCount": 247,
     "triangleCount": 482,
-    "vertexByteOffset": 4475232,
-    "indexByteOffset": 4478196
+    "vertexByteOffset": 4389072,
+    "indexByteOffset": 4392036
    },
    "boundsMM": {
     "min": [
@@ -14744,14 +14375,14 @@
    "compute": {
     "vertexCount": 627,
     "triangleCount": 1182,
-    "vertexByteOffset": 4483980,
-    "indexByteOffset": 4491504
+    "vertexByteOffset": 4397820,
+    "indexByteOffset": 4405344
    },
    "display": {
     "vertexCount": 627,
     "triangleCount": 1182,
-    "vertexByteOffset": 4483980,
-    "indexByteOffset": 4491504
+    "vertexByteOffset": 4397820,
+    "indexByteOffset": 4405344
    },
    "boundsMM": {
     "min": [
@@ -14785,14 +14416,14 @@
    "compute": {
     "vertexCount": 164,
     "triangleCount": 267,
-    "vertexByteOffset": 4505688,
-    "indexByteOffset": 4507656
+    "vertexByteOffset": 4419528,
+    "indexByteOffset": 4421496
    },
    "display": {
     "vertexCount": 164,
     "triangleCount": 267,
-    "vertexByteOffset": 4505688,
-    "indexByteOffset": 4507656
+    "vertexByteOffset": 4419528,
+    "indexByteOffset": 4421496
    },
    "boundsMM": {
     "min": [
@@ -14826,14 +14457,14 @@
    "compute": {
     "vertexCount": 113,
     "triangleCount": 214,
-    "vertexByteOffset": 4510860,
-    "indexByteOffset": 4512216
+    "vertexByteOffset": 4424700,
+    "indexByteOffset": 4426056
    },
    "display": {
     "vertexCount": 113,
     "triangleCount": 214,
-    "vertexByteOffset": 4510860,
-    "indexByteOffset": 4512216
+    "vertexByteOffset": 4424700,
+    "indexByteOffset": 4426056
    },
    "boundsMM": {
     "min": [
@@ -14867,14 +14498,14 @@
    "compute": {
     "vertexCount": 120,
     "triangleCount": 215,
-    "vertexByteOffset": 4514784,
-    "indexByteOffset": 4516224
+    "vertexByteOffset": 4428624,
+    "indexByteOffset": 4430064
    },
    "display": {
     "vertexCount": 120,
     "triangleCount": 215,
-    "vertexByteOffset": 4514784,
-    "indexByteOffset": 4516224
+    "vertexByteOffset": 4428624,
+    "indexByteOffset": 4430064
    },
    "boundsMM": {
     "min": [
@@ -14908,14 +14539,14 @@
    "compute": {
     "vertexCount": 193,
     "triangleCount": 376,
-    "vertexByteOffset": 4518804,
-    "indexByteOffset": 4521120
+    "vertexByteOffset": 4432644,
+    "indexByteOffset": 4434960
    },
    "display": {
     "vertexCount": 193,
     "triangleCount": 376,
-    "vertexByteOffset": 4518804,
-    "indexByteOffset": 4521120
+    "vertexByteOffset": 4432644,
+    "indexByteOffset": 4434960
    },
    "boundsMM": {
     "min": [
@@ -14949,14 +14580,14 @@
    "compute": {
     "vertexCount": 748,
     "triangleCount": 1396,
-    "vertexByteOffset": 4525632,
-    "indexByteOffset": 4534608
+    "vertexByteOffset": 4439472,
+    "indexByteOffset": 4448448
    },
    "display": {
     "vertexCount": 748,
     "triangleCount": 1396,
-    "vertexByteOffset": 4525632,
-    "indexByteOffset": 4534608
+    "vertexByteOffset": 4439472,
+    "indexByteOffset": 4448448
    },
    "boundsMM": {
     "min": [
@@ -14990,14 +14621,14 @@
    "compute": {
     "vertexCount": 180,
     "triangleCount": 321,
-    "vertexByteOffset": 4551360,
-    "indexByteOffset": 4553520
+    "vertexByteOffset": 4465200,
+    "indexByteOffset": 4467360
    },
    "display": {
     "vertexCount": 180,
     "triangleCount": 321,
-    "vertexByteOffset": 4551360,
-    "indexByteOffset": 4553520
+    "vertexByteOffset": 4465200,
+    "indexByteOffset": 4467360
    },
    "boundsMM": {
     "min": [
@@ -15031,14 +14662,14 @@
    "compute": {
     "vertexCount": 345,
     "triangleCount": 644,
-    "vertexByteOffset": 4557372,
-    "indexByteOffset": 4561512
+    "vertexByteOffset": 4471212,
+    "indexByteOffset": 4475352
    },
    "display": {
     "vertexCount": 345,
     "triangleCount": 644,
-    "vertexByteOffset": 4557372,
-    "indexByteOffset": 4561512
+    "vertexByteOffset": 4471212,
+    "indexByteOffset": 4475352
    },
    "boundsMM": {
     "min": [
@@ -15072,14 +14703,14 @@
    "compute": {
     "vertexCount": 148,
     "triangleCount": 268,
-    "vertexByteOffset": 4569240,
-    "indexByteOffset": 4571016
+    "vertexByteOffset": 4483080,
+    "indexByteOffset": 4484856
    },
    "display": {
     "vertexCount": 148,
     "triangleCount": 268,
-    "vertexByteOffset": 4569240,
-    "indexByteOffset": 4571016
+    "vertexByteOffset": 4483080,
+    "indexByteOffset": 4484856
    },
    "boundsMM": {
     "min": [
@@ -15113,14 +14744,14 @@
    "compute": {
     "vertexCount": 426,
     "triangleCount": 806,
-    "vertexByteOffset": 4574232,
-    "indexByteOffset": 4579344
+    "vertexByteOffset": 4488072,
+    "indexByteOffset": 4493184
    },
    "display": {
     "vertexCount": 426,
     "triangleCount": 806,
-    "vertexByteOffset": 4574232,
-    "indexByteOffset": 4579344
+    "vertexByteOffset": 4488072,
+    "indexByteOffset": 4493184
    },
    "boundsMM": {
     "min": [
@@ -15154,14 +14785,14 @@
    "compute": {
     "vertexCount": 395,
     "triangleCount": 751,
-    "vertexByteOffset": 4589016,
-    "indexByteOffset": 4593756
+    "vertexByteOffset": 4502856,
+    "indexByteOffset": 4507596
    },
    "display": {
     "vertexCount": 395,
     "triangleCount": 751,
-    "vertexByteOffset": 4589016,
-    "indexByteOffset": 4593756
+    "vertexByteOffset": 4502856,
+    "indexByteOffset": 4507596
    },
    "boundsMM": {
     "min": [
@@ -15195,14 +14826,14 @@
    "compute": {
     "vertexCount": 366,
     "triangleCount": 698,
-    "vertexByteOffset": 4602768,
-    "indexByteOffset": 4607160
+    "vertexByteOffset": 4516608,
+    "indexByteOffset": 4521000
    },
    "display": {
     "vertexCount": 366,
     "triangleCount": 698,
-    "vertexByteOffset": 4602768,
-    "indexByteOffset": 4607160
+    "vertexByteOffset": 4516608,
+    "indexByteOffset": 4521000
    },
    "boundsMM": {
     "min": [
@@ -15236,14 +14867,14 @@
    "compute": {
     "vertexCount": 261,
     "triangleCount": 482,
-    "vertexByteOffset": 4615536,
-    "indexByteOffset": 4618668
+    "vertexByteOffset": 4529376,
+    "indexByteOffset": 4532508
    },
    "display": {
     "vertexCount": 261,
     "triangleCount": 482,
-    "vertexByteOffset": 4615536,
-    "indexByteOffset": 4618668
+    "vertexByteOffset": 4529376,
+    "indexByteOffset": 4532508
    },
    "boundsMM": {
     "min": [
@@ -15277,14 +14908,14 @@
    "compute": {
     "vertexCount": 151,
     "triangleCount": 268,
-    "vertexByteOffset": 4624452,
-    "indexByteOffset": 4626264
+    "vertexByteOffset": 4538292,
+    "indexByteOffset": 4540104
    },
    "display": {
     "vertexCount": 151,
     "triangleCount": 268,
-    "vertexByteOffset": 4624452,
-    "indexByteOffset": 4626264
+    "vertexByteOffset": 4538292,
+    "indexByteOffset": 4540104
    },
    "boundsMM": {
     "min": [

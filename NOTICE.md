@@ -23,7 +23,7 @@ App Store で配布しているアプリの利用規約（Apple の標準 EULA�
 | BodyParts3D 4.0 から作ったホームの人体図 | `App/Resources/BodyMap/` | CC BY 4.0 | BodyParts3D © ライフサイエンス統合データベースセンター licensed under CC表示 4.0 国際 |
 | JICio/tcm-3d の経穴一覧 | `App/Resources/Acupoints/jicio-acupoints.json` など | MIT | `App/Resources/Acupoints/JIC-LICENSE.txt`、`JIC-NOTICE.txt` |
 
-Z-Anatomy のうち、腎臓（CC BY-NC 4.0）、内耳（CC BY-NC-SA 4.0）、肺葉（出所未確認）、脳（ライセンス不明）のモデルは含めていません。
+Z-Anatomy のうち、腎臓（CC BY-NC 4.0）、内耳（CC BY-NC-SA 4.0）、肺葉（出所未確認）、脳（ライセンス不明）のモデルは含めていません。男性外性器とそこへ向かう血管・神経も除き、その部分の皮膚は切り取って滑らかな面で塞いでいます。
 
 ## 含まれていないもの
 
